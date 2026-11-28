@@ -158,7 +158,8 @@
    "imageBg": "#000000",
    "body": 1,
    "prio": 2,
-   "crawled": 1795874902643
+   "crawled": 1795874902643,
+   "_imgTried": 1
   },
   {
    "id": "n27b7647f951a",
@@ -288,6 +289,26 @@
    "prio": 1,
    "crawled": 1795825928881,
    "_imgTried": 1
+  },
+  {
+   "id": "n4415999da0a0",
+   "type": "research",
+   "region": "intl",
+   "group": "Tạp chí khoa học",
+   "title": "Survival of Short Dental Implants (6 mm) Versus Matched Standard‐Length Implants: A Nationwide Retrospective Propensity‐Matched Cohort Study",
+   "url": "https://onlinelibrary.wiley.com/doi/10.1111/jcpe.70234?af=R",
+   "source": "J Clin Periodontol",
+   "date": "2026-11-27T00:06:05.000Z",
+   "summary": "ABSTRACT Aim To compare implant survival of short dental implants (6 mm) with propensity-matched standard-length implants in a nationwide real-world dental network. Materials and Methods This retrospective cohort study of electronic health records propensity-matched each 6-mm implant 1:2 to standard-length implants, exactly on FDI tooth code and smoking. Kaplan–Meier and matched-set Cox analyses were performed…",
+   "doi": "10.1111/jcpe.70234",
+   "image": "https://www.google.com/s2/favicons?sz=128&domain=onlinelibrary.wiley.com",
+   "video": "",
+   "videoPoster": "",
+   "imageKind": "logo",
+   "imageBg": "#ffffff",
+   "body": 1,
+   "prio": 1,
+   "crawled": 1795906079889
   },
   {
    "id": "ndf7bea19634e",
@@ -6986,6 +7007,21 @@
    "crawled": 1795874902643
   },
   {
+   "id": "n04a9eaec7761",
+   "type": "news",
+   "region": "intl",
+   "group": "Hiệp hội",
+   "title": "From displacement to dental leadership: an inspirational journey for dentists and their teams",
+   "url": "https://www.fdiworlddental.org/displacement-dental-leadership-inspirational-journey-dentists-and-their-teams",
+   "source": "FDI World Dental Federation",
+   "date": "2025-12-06T12:00:00.000Z",
+   "summary": "Read this article penned by Dr Nyachio James Johnston: “From Kenyan tea farms to global dental leadership, I’m proof that resilience builds change. We are smile soldiers.” Discover his inspiring journey to dental leadership.",
+   "image": "https://www.fdiworlddental.org/sites/default/files/styles/ino_plain_1x_xs/public/2025-06/story-photo.jpg?itok=cyq9fv1D",
+   "body": 1,
+   "prio": 1,
+   "crawled": 1795906079889
+  },
+  {
    "id": "n3dc0ce475261",
    "type": "news",
    "region": "intl",
@@ -7001,6 +7037,6 @@
    "crawled": 1794691573027
   }
  ],
- "updated": 1795874902643,
- "researchLast": "Int J Oral Maxillofac Surg"
+ "updated": 1795906079889,
+ "researchLast": "J Clin Periodontol"
 }
