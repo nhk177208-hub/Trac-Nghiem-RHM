@@ -1078,6 +1078,26 @@
    "crawled": 1795654838967
   },
   {
+   "id": "nf16fd434ded7",
+   "type": "research",
+   "region": "intl",
+   "group": "Tạp chí khoa học",
+   "title": "Effect of Different Irrigation Protocols on Postoperative Pain Following Regenerative Endodontic Treatment: A Randomized Clinical Trial",
+   "url": "https://www.jendodon.com/article/S0099-2399(26)00587-X/fulltext?rss=yes",
+   "source": "J Endodontics (JOE)",
+   "date": "2026-11-24T00:00:00.000Z",
+   "summary": "This randomized clinical trial compared short-term postoperative pain after regenerative endodontic treatment using 0.1% octenidine dihydrochloride (OCT) or 17% ethylenediaminetetraacetic acid (EDTA) in immature permanent teeth with apical periodontitis.",
+   "doi": "10.1016/j.joen.2026.11.004",
+   "image": "https://ars.els-cdn.com/content/image/1-s2.0-S009923992600587X-gr1.jpg",
+   "video": "",
+   "videoPoster": "",
+   "imageKind": "",
+   "imageBg": "",
+   "body": 1,
+   "prio": 1,
+   "crawled": 1795993672213
+  },
+  {
    "id": "nb32b8b27920a",
    "type": "news",
    "region": "intl",
@@ -5289,7 +5309,8 @@
    "imageBg": "#ffffff",
    "body": 1,
    "prio": 1,
-   "crawled": 1795961413909
+   "crawled": 1795961413909,
+   "_imgTried": 1
   },
   {
    "id": "n363bdf97e724",
@@ -7093,6 +7114,6 @@
    "crawled": 1794691573027
   }
  ],
- "updated": 1795961413909,
- "researchLast": "J Dent Res (JDR)"
+ "updated": 1795993672213,
+ "researchLast": "J Endodontics (JOE)"
 }
