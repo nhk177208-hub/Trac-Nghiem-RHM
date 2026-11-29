@@ -5272,6 +5272,26 @@
    "_imgTried": 1
   },
   {
+   "id": "n0c9112a10fd6",
+   "type": "research",
+   "region": "intl",
+   "group": "Tạp chí khoa học",
+   "title": "Letter to the Editor: “Deep Learning Enhances Failure Mode Analysis in Dental Adhesion Studies”",
+   "url": "https://journals.sagepub.com/doi/abs/10.1177/00220345261470359?ai=2b4&mi=ehikzz&af=R",
+   "source": "J Dent Res (JDR)",
+   "date": "2026-11-04T06:52:28.000Z",
+   "summary": "Journal of Dental Research, Ahead of Print.",
+   "doi": "10.1177/00220345261470359",
+   "image": "https://www.google.com/s2/favicons?sz=128&domain=journals.sagepub.com",
+   "video": "",
+   "videoPoster": "",
+   "imageKind": "logo",
+   "imageBg": "#ffffff",
+   "body": 1,
+   "prio": 1,
+   "crawled": 1795961413909
+  },
+  {
    "id": "n363bdf97e724",
    "type": "news",
    "region": "vn",
@@ -7073,6 +7093,6 @@
    "crawled": 1794691573027
   }
  ],
- "updated": 1795923861958,
- "researchLast": "J Dent (ScienceDirect)"
+ "updated": 1795961413909,
+ "researchLast": "J Dent Res (JDR)"
 }
