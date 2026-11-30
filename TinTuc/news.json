@@ -182,6 +182,26 @@
    "_imgTried": 1
   },
   {
+   "id": "nf92d9aebaf7f",
+   "type": "research",
+   "region": "intl",
+   "group": "Tạp chí khoa học",
+   "title": "Management of Kaposiform Hemangioendothelioma of the Oral and Maxillofacial Region: A Retrospective Series of Six Pediatric Patients",
+   "url": "https://www.sciencedirect.com/science/article/pii/S027823912601092X?dgcid=rss_sd_all",
+   "source": "J Oral Maxillofac Surg (ScienceDirect)",
+   "date": "2026-11-28T00:00:00.000Z",
+   "summary": "Publication date: Available online 28 November 2026 Source: Journal of Oral and Maxillofacial Surgery Author(s): Yang Jiang, Ying Liu, Guoxia Yu",
+   "doi": "10.1016/j.joms.2026.11.008",
+   "image": "https://ars.els-cdn.com/content/image/1-s2.0-S027823912601092X-gr1.jpg",
+   "video": "",
+   "videoPoster": "",
+   "imageKind": "",
+   "imageBg": "",
+   "body": 1,
+   "prio": 1,
+   "crawled": 1796011980519
+  },
+  {
    "id": "n27b7647f951a",
    "type": "news",
    "region": "intl",
@@ -7114,6 +7134,6 @@
    "crawled": 1794691573027
   }
  ],
- "updated": 1795993672213,
- "researchLast": "J Endodontics (JOE)"
+ "updated": 1796011980519,
+ "researchLast": "J Oral Maxillofac Surg (ScienceDirect)"
 }
