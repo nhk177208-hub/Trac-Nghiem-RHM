@@ -269,6 +269,44 @@
    "crawled": 1796057624622
   },
   {
+   "id": "n463654ac4b50",
+   "type": "news",
+   "region": "intl",
+   "group": "Tin tức & thương mại",
+   "title": "A night of celebration: mydentist Excellence Awards 2026",
+   "url": "https://dentistry.co.uk/2026/11/30/a-night-of-celebration-mydentist-excellence-awards-2026/",
+   "source": "Dentistry.co.uk",
+   "date": "2026-11-30T06:24:00.000Z",
+   "summary": "In October, mydentist celebrated the outstanding achievements of its clinicians and colleagues at its annual Excellence Awards, recognising the individuals and teams who make a difference across the organisation. On Friday 16 October, colleagues from across mydentist came together for an unforgettable evening of celebration at the mydentist Excellence Awards 2026. The annual event recognises the exceptional…",
+   "doi": "",
+   "image": "https://dentistry.co.uk/app/uploads/2026/11/mydentist.jpg",
+   "video": "",
+   "videoPoster": "",
+   "body": 1,
+   "prio": 2,
+   "crawled": 1796110972019
+  },
+  {
+   "id": "n89b3315a829d",
+   "type": "research",
+   "region": "intl",
+   "group": "Tạp chí khoa học",
+   "title": "Histologic, micro‐computed tomography, and immunofluorescence analysis of alveolar ridge preservation using a bioactive amnion‐chorion membrane: Secondary outcomes of a randomized controlled clinical study",
+   "url": "https://aap.onlinelibrary.wiley.com/doi/10.1002/jper.70232?af=R",
+   "source": "J Periodontol (Wiley)",
+   "date": "2026-11-28T11:20:55.000Z",
+   "summary": "Abstract Background Bioactive amnion-chorion membranes (B-ACM) possess angiogenic and regenerative properties. This study evaluated the effect of B-ACM on bone microarchitecture, histologic composition, and osteogenic marker expression 4 months after alveolar ridge preservation (ARP). Methods This study reports secondary outcomes of a randomized controlled clinical trial involving 30 patients requiring single-rooted…",
+   "doi": "10.1002/jper.70232",
+   "image": "https://www.google.com/s2/favicons?sz=128&domain=aap.onlinelibrary.wiley.com",
+   "video": "",
+   "videoPoster": "",
+   "imageKind": "logo",
+   "imageBg": "#ffffff",
+   "body": 1,
+   "prio": 1,
+   "crawled": 1796110972019
+  },
+  {
    "id": "n8dfac01cef68",
    "type": "news",
    "region": "intl",
@@ -7275,6 +7313,6 @@
    "crawled": 1794691573027
   }
  ],
- "updated": 1796057624622,
- "researchLast": "J Oral Rehabil (Wiley)"
+ "updated": 1796110972019,
+ "researchLast": "J Periodontol (Wiley)"
 }
