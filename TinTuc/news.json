@@ -121,6 +121,78 @@
    "crawled": 1794191950461
   },
   {
+   "id": "n8a6b0bf0b756",
+   "type": "news",
+   "region": "intl",
+   "group": "Tin tức & thương mại",
+   "title": "Digital smile design and The Wand",
+   "url": "https://dentistry.co.uk/2026/12/04/digital-smile-design-and-the-wand/",
+   "source": "Dentistry.co.uk",
+   "date": "2026-12-04T08:22:15.000Z",
+   "summary": "In recent years, advancements in aesthetic and restorative treatments have enabled minimally invasive procedures to achieve the appearance and function patients desire. Among these innovations, digital smile design (DSD) has emerged as a powerful, evidence-based approach to treatment planning and smile design (Babaei, 2025). By combining digital technology with clinical expertise, DSD helps clinicians achieve highly…",
+   "doi": "",
+   "image": "https://dentistry.co.uk/app/uploads/2026/12/wand.jpg",
+   "video": "",
+   "videoPoster": "",
+   "body": 1,
+   "prio": 2,
+   "crawled": 1796375520632
+  },
+  {
+   "id": "n4bbefd2a0210",
+   "type": "news",
+   "region": "intl",
+   "group": "Tin tức & thương mại",
+   "title": "ErgoZoom Loupes from Orascoptic Deliver Posture Support and Adjustable Magnification",
+   "url": "https://www.dentistrytoday.com/ergozoom-loupes-from-orascoptic-deliver-posture-support-and-adjustable-magnification/",
+   "source": "Dentistry Today",
+   "date": "2026-12-03T21:34:13.000Z",
+   "summary": "Orascoptic’s ErgoZoom loupes offer clinicians ergonomic posture support and adjustable magnification in a single, groundbreaking system. Clinicians just sit upright and adjust field of view in real time, without switching tools or shifting posture. ErgoZoom loupes offer dental professionals ergonomic posture support and adjustable magnification in one system. Comfortably breeze through prep work with the 3.5x…",
+   "doi": "",
+   "image": "https://www.dentistrytoday.com/wp-content/uploads/2026/12/ErgoZoom-Triumph-sapphire-Temple-14417.jpg",
+   "video": "",
+   "videoPoster": "",
+   "body": 1,
+   "prio": 2,
+   "crawled": 1796375520632
+  },
+  {
+   "id": "n969c222bd640",
+   "type": "news",
+   "region": "intl",
+   "group": "Tin tức & thương mại",
+   "title": "Clenchy Advantage Sports Mouthguard Protects Athletes with Braces, Aligners or No Orthodontic Appliances",
+   "url": "https://www.dentistrytoday.com/clenchy-advantage-sports-mouthguard-protects-athletes-with-braces-aligners-or-no-orthodontic-appliances/",
+   "source": "Dentistry Today",
+   "date": "2026-12-03T18:27:34.000Z",
+   "summary": "3DNA Dental and Clenchy enter exclusive agreement to launch the sports mouthguards. 3DNA Dental and Clenchy Ortho have partnered to launch the Clenchy Advantage Sports Mouthguard to dental and orthodontic practices, athletic programs, and the athletes they serve. The Clenchy Advantage Sports Mouthguard features Instant Fit Technology and requires no boiling or impressions. The agreement brings together 3DNA Dental’s…",
+   "doi": "",
+   "image": "https://www.dentistrytoday.com/wp-content/uploads/2026/12/Blue-Black-Football-Athlete.jpg",
+   "video": "",
+   "videoPoster": "",
+   "body": 1,
+   "prio": 2,
+   "crawled": 1796375520632
+  },
+  {
+   "id": "n7bab78fbce37",
+   "type": "news",
+   "region": "intl",
+   "group": "Tin tức & thương mại",
+   "title": "GC America’s Material Science Now on the Midas Digital Press",
+   "url": "https://www.dentistrytoday.com/gc-americas-material-science-now-on-the-midas-digital-press/",
+   "source": "Dentistry Today",
+   "date": "2026-12-03T16:14:15.000Z",
+   "summary": "GC GRADIA PREMi hybrid ceramic restorative resin joins SprintRay Midas Restore on the only platform where these dental materials can be pressed, not printed. SprintRay and GC America have joined forces on a restorative breakthrough as GC’s new hybrid ceramic restorative resin, GC GRADIA PREMi, is custom designed and engineered for the SprintRay Midas Digital Press. GC GRADIA PREMi arrives as a complete, predictable…",
+   "doi": "",
+   "image": "https://www.dentistrytoday.com/wp-content/uploads/2026/12/GC-America-GC-GRADIA-PREMi.jpg",
+   "video": "",
+   "videoPoster": "",
+   "body": 1,
+   "prio": 2,
+   "crawled": 1796375520632
+  },
+  {
    "id": "na95a6c816bfd",
    "type": "news",
    "region": "intl",
@@ -137,6 +209,25 @@
    "body": 1,
    "prio": 2,
    "crawled": 1796304019537
+  },
+  {
+   "id": "pmid:43132245",
+   "type": "research",
+   "region": "intl",
+   "group": "Cơ sở dữ liệu",
+   "title": "Junctional epithelium proteins as the first molecular barrier between periodontal dysbiosis and neuroinflammation: A comprehensive narrative review.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43132245/",
+   "source": "PubMed · International journal of biological macromolecules",
+   "date": "2026-12-03T12:00:00.000Z",
+   "authors": "Raza ML, Raza MA, Shah SSAM",
+   "doi": "10.1016/j.ijbiomac.2026.155520",
+   "summary": "The junctional epithelium (JE) is a specialized barrier positioned between the oral biofilm and deeper periodontal tissues. In addition to its structural role, it actively participates in host defense. New findings suggest that periodontal dysbiosis can alter junctional epithelial proteins, potentially weakening barrier function and promoting inflammatory signaling that may extend beyond the gingiva. This narrative review examines protein-level mechanisms occurring at the JE, and explores how these might connect to neuroinflammation. We highlight how periodontopathogens and their virulence factors can influence epithelial adhesion, modify permeability, and tune immune signaling pathways.…",
+   "image": "https://cdn.ncbi.nlm.nih.gov/coreutils/nwds/img/logos/AgencyLogo.svg",
+   "imageKind": "logo",
+   "imageBg": "#ffffff",
+   "body": 1,
+   "prio": 1,
+   "crawled": 1796375520632
   },
   {
    "id": "nf673a40c8d57",
@@ -175,6 +266,21 @@
    "crawled": 1796304019537
   },
   {
+   "id": "n42d5d3e06991",
+   "type": "news",
+   "region": "intl",
+   "group": "Hiệp hội",
+   "title": "ADA News to go fully digital in 2027",
+   "url": "https://adanews.ada.org/ada-news/2026/december/ada-news-to-go-fully-digital-in-2027/",
+   "source": "ADA News",
+   "date": "2026-12-03T00:00:00.000Z",
+   "summary": "The ADA News will transition from print and digital to completely digital starting in January 2027.",
+   "image": "https://adanews.ada.org/media/yevlrsfk/20261203_adanewsdigital.jpg",
+   "body": 1,
+   "prio": 1,
+   "crawled": 1796375520632
+  },
+  {
    "id": "ne0c86bcd7b2b",
    "type": "news",
    "region": "intl",
@@ -203,11 +309,11 @@
    "date": "2026-12-02T17:51:56.000Z",
    "summary": "HuFriedyGroup, a global leader in dental instrument manufacturing and infection prevention solutions, has completed its acquisition of Mectron’s dental business. Founded in Carasco, Italy, in 1979, Mectron pioneered piezoelectric bone surgery and has spent more than 45 years advancing ultrasonic scaling and air polishing. Today, those technologies, and the talented team behind them, join HuFriedyGroup as the…",
    "doi": "",
-   "image": "https://www.dentistrytoday.com/wp-content/uploads/2026/12/Reduced_HuFriedyGroup-Logo-Tagline-CMYK.jpg",
+   "image": "https://www.dentistrytoday.com/wp-content/uploads/2026/04/hufriedygroup.png",
    "video": "",
    "videoPoster": "",
-   "imageKind": "logo",
-   "imageBg": "#000000",
+   "imageKind": "",
+   "imageBg": "",
    "body": 1,
    "prio": 2,
    "crawled": 1796304019537
@@ -303,6 +409,21 @@
    "body": 1,
    "prio": 2,
    "crawled": 1796201639364
+  },
+  {
+   "id": "n5e20dd4e910c",
+   "type": "news",
+   "region": "intl",
+   "group": "Tin tức & thương mại",
+   "title": "Glidewell and Open Dental Partner to Integrate Digital Laboratory and Practice Management Workflows",
+   "url": "https://www.insidedentistry.net/news/?newsID=071c55fb-0083-4c5d-9a9b-90c21eef08f9",
+   "source": "Inside Dentistry",
+   "date": "2026-12-01T12:00:00.000Z",
+   "summary": "Glidewell has partnered with Open Dental Software to integrate digital dental laboratory workflows into Open Dental’s practice management system. The integration is designed to streamline case submiss...",
+   "image": "https://www.insidedentistry.net/media/bjng005y/1547225.png",
+   "body": 1,
+   "prio": 2,
+   "crawled": 1796375520632
   },
   {
    "id": "nf002d1293a5f",
@@ -7364,6 +7485,21 @@
    "crawled": 1795215971116
   },
   {
+   "id": "nbad0c99535bb",
+   "type": "news",
+   "region": "intl",
+   "group": "Hiệp hội",
+   "title": "Putting the mouth back into the body: join FDI's webinar exploring the links between oral and general health",
+   "url": "https://www.fdiworlddental.org/putting-mouth-back-body-join-fdis-webinar-exploring-links-between-oral-and-general-health",
+   "source": "FDI World Dental Federation",
+   "date": "2026-02-12T12:00:00.000Z",
+   "summary": "How does oral health affect the rest of the body? On Friday, 11 December 2026, FDI will host the webinar Putting the mouth back into the body:…",
+   "image": "https://www.fdiworlddental.org/sites/default/files/styles/ino_plain_1x_xs/public/2026-12/live_webinar-20261211.jpg?itok=kzTDt0i9",
+   "body": 1,
+   "prio": 1,
+   "crawled": 1796375520632
+  },
+  {
    "id": "na9e7a5a81fa8",
    "type": "news",
    "region": "intl",
@@ -7668,6 +7804,6 @@
    "crawled": 1794691573027
   }
  ],
- "updated": 1796304019537,
- "researchLast": "JADA"
+ "updated": 1796375520632,
+ "researchLast": "PubMed"
 }
