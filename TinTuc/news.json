@@ -638,6 +638,24 @@
    "crawled": 1796201639364
   },
   {
+   "id": "n9c4b643ead0a",
+   "type": "research",
+   "region": "intl",
+   "group": "Tạp chí khoa học",
+   "title": "Survival, Failure Timing, and Restoration‐Related Risk in 3.3‐mm Narrow‐Diameter Implants: A Routine‐Care Cohort Study",
+   "url": "https://onlinelibrary.wiley.com/doi/10.1111/cid.70204?af=R",
+   "source": "Clin Implant Dent Relat Res (Wiley)",
+   "date": "2026-12-02T02:41:14.000Z",
+   "summary": "Among 17 378 narrow-diameter (3.3-mm) implants placed in routine care, survival was 96.8% at 5 years, and 72.5% of failures occurred within the first year. Immediate implant placement, 10-mm implant length, and current smoking were associated with higher failure hazard, whereas regular periodontal maintenance and, once in place, fixed restoration were associated with lower hazard. ABSTRACT Objectives To estimate…",
+   "doi": "10.1111/cid.70204",
+   "image": "https://onlinelibrary.wiley.com/cms/asset/75cd22c0-66e8-4606-8673-62ce987c09cd/cid70204-toc-0001-m.png",
+   "video": "",
+   "videoPoster": "",
+   "body": 1,
+   "prio": 2,
+   "crawled": 1796512140298
+  },
+  {
    "id": "n060949806886",
    "type": "research",
    "region": "intl",
@@ -8107,6 +8125,6 @@
    "crawled": 1794691573027
   }
  ],
- "updated": 1796480163482,
- "researchLast": "British Dental Journal"
+ "updated": 1796512140298,
+ "researchLast": "Clin Implant Dent Relat Res (Wiley)"
 }
