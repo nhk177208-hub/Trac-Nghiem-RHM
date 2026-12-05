@@ -1,6 +1,26 @@
 {
  "items": [
   {
+   "id": "n4900612c2c4a",
+   "type": "research",
+   "region": "intl",
+   "group": "Tạp chí khoa học",
+   "title": "The translational gap in phage therapy for oral diseases, from preclinical evidence to clinical application: A narrative review",
+   "url": "https://www.sciencedirect.com/science/article/pii/S0003996926003249?dgcid=rss_sd_all",
+   "source": "Arch Oral Biol (ScienceDirect)",
+   "date": "2027-02-01T00:00:00.000Z",
+   "summary": "Publication date: February 2027 Source: Archives of Oral Biology, Volume 194 Author(s): Fabián González-Martínez, Sandra Perez-Tobar, Benjamín Flores-González, Mario Castillo-Ruiz, Mauricio Bittner",
+   "doi": "10.1016/j.archoralbio.2026.106816",
+   "image": "https://ars.els-cdn.com/content/image/1-s2.0-S0003996926003249-gr1.jpg",
+   "video": "",
+   "videoPoster": "",
+   "imageKind": "",
+   "imageBg": "",
+   "body": 1,
+   "prio": 2,
+   "crawled": 1796444243898
+  },
+  {
    "id": "nc7773467893d",
    "type": "research",
    "region": "intl",
@@ -121,6 +141,24 @@
    "crawled": 1794191950461
   },
   {
+   "id": "nb010eaff9f02",
+   "type": "news",
+   "region": "intl",
+   "group": "Tin tức & thương mại",
+   "title": "Burst and MAGNA-TILES Offer Limited-Edition Sonic Toothbrush Set",
+   "url": "https://www.dentistrytoday.com/burst-and-magna-tiles-offer-limited-edition-sonic-toothbrush-set/",
+   "source": "Dentistry Today",
+   "date": "2026-12-04T19:55:39.000Z",
+   "summary": "The set brings together 2 trusted brands, and brings meaningful play and healthy habit-building to an everyday brushing routine. What better way to build a healthy habit of brushing than to combine a toothbrush with a popular hands-on learning toy? That’s exactly what Burst and MAGNA-TILES are doing. The collaboration pairs Burst’s clinically backed toothbrush with the time-honored, hands-on learning that…",
+   "doi": "",
+   "image": "https://www.dentistrytoday.com/wp-content/uploads/2026/12/reduced_Burst_Scene-1-Living-Room-1177.jpg",
+   "video": "",
+   "videoPoster": "",
+   "body": 1,
+   "prio": 2,
+   "crawled": 1796444243898
+  },
+  {
    "id": "nd55c3208b20a",
    "type": "news",
    "region": "intl",
@@ -193,6 +231,24 @@
    "crawled": 1796413476666
   },
   {
+   "id": "nf281b35d3e9f",
+   "type": "news",
+   "region": "intl",
+   "group": "Tin tức & thương mại",
+   "title": "Synergy Dental Partners Acquires Unified Smiles",
+   "url": "https://www.dentistrytoday.com/synergy-dental-partners-acquires-unified-smiles/",
+   "source": "Dentistry Today",
+   "date": "2026-12-04T12:50:46.000Z",
+   "summary": "Two leading dental group purchasing organizations (GPOs), Synergy Dental Partners and Unified Smiles, are joining forces following Synergy Dental Partners’ acquisition of Unified Smiles. The combined organization will represent more than 6,500 independent dental practices nationwide, creating greater purchasing power and new opportunities to deliver value to members. Both organizations have built their businesses…",
+   "doi": "",
+   "image": "https://www.dentistrytoday.com/wp-content/uploads/2026/12/Screenshot-2026-12-04-at-9.50.11-AM.png",
+   "video": "",
+   "videoPoster": "",
+   "body": 1,
+   "prio": 2,
+   "crawled": 1796444243898
+  },
+  {
    "id": "n5dedf0746461",
    "type": "news",
    "region": "intl",
@@ -245,6 +301,24 @@
    "body": 1,
    "prio": 2,
    "crawled": 1796413476666
+  },
+  {
+   "id": "n7c38defa978b",
+   "type": "news",
+   "region": "intl",
+   "group": "Tin tức & thương mại",
+   "title": "Peak Dental Services Names First Chief Medical Officer",
+   "url": "https://www.dentistrytoday.com/peak-dental-services-names-first-chief-medical-officer/",
+   "source": "Dentistry Today",
+   "date": "2026-12-04T07:11:41.000Z",
+   "summary": "Peak Dental Services, a growing, people-focused dental services organization, has appointed Michael Woodbeck, DMD, MD, an oral and maxillofacial surgeon, as its first chief medical officer. Woodbeck, who stepped into the role in October, supports Peak’s clinical strategy of connecting oral health to overall health. “Peak has never had a chief medical officer. Appointing one sends a message to both the dental and…",
+   "doi": "",
+   "image": "https://www.dentistrytoday.com/wp-content/uploads/2026/12/Screenshot-2026-12-04-at-8.50.33-AM.png",
+   "video": "",
+   "videoPoster": "",
+   "body": 1,
+   "prio": 2,
+   "crawled": 1796444243898
   },
   {
    "id": "nd636bcba0ab6",
@@ -7980,6 +8054,6 @@
    "crawled": 1794691573027
   }
  ],
- "updated": 1796413476666,
- "researchLast": "AJODO"
+ "updated": 1796444243898,
+ "researchLast": "Arch Oral Biol (ScienceDirect)"
 }
