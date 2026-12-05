@@ -141,6 +141,39 @@
    "crawled": 1794191950461
   },
   {
+   "id": "n708aa3b67fb8",
+   "type": "news",
+   "region": "vn",
+   "group": "Trường đại học",
+   "title": "Hoạt động Hue-UMP | Hội nghị khoa học sau đại học Trường Đại học Y",
+   "url": "https://huemed-univ.edu.vn/tin-tuc/hoat-dong-hue-ump/hoi-nghi-khoa-hoc-sau-dai-hoc-truong-dai-hoc-y-duoc--dai-hoc-hue-lan-thu-xv-nam-2026-3667",
+   "source": "ĐH Y Dược Huế",
+   "date": "2026-12-05T12:00:00.000Z",
+   "summary": "Trường Đại học Y - Dược, Đại học Huế",
+   "image": "https://huemed-univ.edu.vn/uploads/News/pic/bia_HN_1_6b1409c3672e3.jpg",
+   "body": 1,
+   "prio": 2,
+   "crawled": 1796480163482
+  },
+  {
+   "id": "n7d0697de4d2d",
+   "type": "news",
+   "region": "intl",
+   "group": "Tin tức & thương mại",
+   "title": "MHRA registration fee increase reduced, though experts ‘remain concerned’",
+   "url": "https://dentistry.co.uk/2026/12/05/mhra-registration-fee-increase-reduced-though-experts-remain-concerned/",
+   "source": "Dentistry.co.uk",
+   "date": "2026-12-05T11:42:00.000Z",
+   "summary": "This week in dentistry, the Medicines and Healthcare products Regulatory Agency (MHRA) confirmed a lower-than-proposed increase to its registration fee –",
+   "doi": "",
+   "image": "https://dentistry.co.uk/app/uploads/2026/07/This-Week-in-Dentistry-HERO-2.png",
+   "video": "",
+   "videoPoster": "",
+   "body": 1,
+   "prio": 2,
+   "crawled": 1796480163482
+  },
+  {
    "id": "nb010eaff9f02",
    "type": "news",
    "region": "intl",
@@ -319,6 +352,26 @@
    "body": 1,
    "prio": 2,
    "crawled": 1796444243898
+  },
+  {
+   "id": "ne7df58556101",
+   "type": "research",
+   "region": "intl",
+   "group": "Tạp chí khoa học",
+   "title": "Public Partnerships in iterative co-design of smartphone intra-oral photography guidelines: processes, opportunities, and challenges in practice",
+   "url": "https://www.nature.com/articles/s41415-026-0253-z",
+   "source": "British Dental Journal",
+   "date": "2026-12-04T00:00:00.000Z",
+   "summary": "British Dental Journal, Published online: 04 December 2026; doi:10.1038/s41415-026-0253-z Public Partnerships in iterative co-design of smartphone intra-oral photography guidelines: processes, opportunities, and challenges in practice",
+   "doi": "10.1038/s41415-026-0253-z",
+   "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41415-026-0253-z/MediaObjects/41415_2026_253_Fig1_HTML.jpg",
+   "video": "",
+   "videoPoster": "",
+   "imageKind": "",
+   "imageBg": "",
+   "body": 1,
+   "prio": 1,
+   "crawled": 1796480163482
   },
   {
    "id": "nd636bcba0ab6",
@@ -8054,6 +8107,6 @@
    "crawled": 1794691573027
   }
  ],
- "updated": 1796444243898,
- "researchLast": "Arch Oral Biol (ScienceDirect)"
+ "updated": 1796480163482,
+ "researchLast": "British Dental Journal"
 }
