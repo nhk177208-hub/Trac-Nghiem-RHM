@@ -890,7 +890,28 @@
    "imageBg": "#ffffff",
    "body": 1,
    "prio": 2,
-   "crawled": 1796566973580
+   "crawled": 1796566973580,
+   "_imgTried": 1
+  },
+  {
+   "id": "ne7ce1e384b5f",
+   "type": "research",
+   "region": "intl",
+   "group": "Tạp chí khoa học",
+   "title": "Development and performance evaluation of novel preformed primary tooth crowns based on glass fiber-reinforced vinyl-epoxy polymer",
+   "url": "https://www.sciencedirect.com/science/article/pii/S0109564126003738?dgcid=rss_sd_all",
+   "source": "Dental Materials (ScienceDirect)",
+   "date": "2026-12-01T00:00:00.000Z",
+   "summary": "Publication date: December 2026 Source: Dental Materials, Volume 42, Issue 12 Author(s): Yi Zhang, Cheng Li, Jing Gao, Zhiqiang Liu, Zuomin Wang",
+   "doi": "10.1016/j.dental.2026.06.021",
+   "image": "https://ars.els-cdn.com/content/image/1-s2.0-S0109564126003738-gr1.jpg",
+   "video": "",
+   "videoPoster": "",
+   "imageKind": "",
+   "imageBg": "",
+   "body": 1,
+   "prio": 1,
+   "crawled": 1796599088263
   },
   {
    "id": "nf2a4dd870e7c",
@@ -8166,6 +8187,6 @@
    "crawled": 1794691573027
   }
  ],
- "updated": 1796566973580,
- "researchLast": "Community Dent Oral Epidemiol (Wiley)"
+ "updated": 1796599088263,
+ "researchLast": "Dental Materials (ScienceDirect)"
 }
