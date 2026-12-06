@@ -263,7 +263,8 @@
    "imageBg": "#ffffff",
    "body": 1,
    "prio": 1,
-   "crawled": 1796529412609
+   "crawled": 1796529412609,
+   "_imgTried": 1
   },
   {
    "id": "na642efadb37e",
@@ -870,6 +871,26 @@
    "body": 1,
    "prio": 2,
    "crawled": 1796201639364
+  },
+  {
+   "id": "n5e80c89ae7f2",
+   "type": "research",
+   "region": "intl",
+   "group": "Tạp chí khoa học",
+   "title": "Consensus‐Driven Oral Health Research Priorities for Nigeria: A Mixed‐Methods Study",
+   "url": "https://onlinelibrary.wiley.com/doi/10.1111/cdoe.70159?af=R",
+   "source": "Community Dent Oral Epidemiol (Wiley)",
+   "date": "2026-12-01T05:18:45.000Z",
+   "summary": "ABSTRACT Background Oral diseases contribute significantly to morbidity in Nigeria. However, national oral health research priorities remain fragmented and poorly aligned with needs. This study aimed to identify and prioritize Nigeria's oral health research needs using a structured, consensus-driven, multi-stakeholder process. Methods This Nigeria-specific convergent mixed-methods study was nested within a broader…",
+   "doi": "10.1111/cdoe.70159",
+   "image": "https://www.google.com/s2/favicons?sz=128&domain=onlinelibrary.wiley.com",
+   "video": "",
+   "videoPoster": "",
+   "imageKind": "logo",
+   "imageBg": "#ffffff",
+   "body": 1,
+   "prio": 2,
+   "crawled": 1796566973580
   },
   {
    "id": "nf2a4dd870e7c",
@@ -8145,6 +8166,6 @@
    "crawled": 1794691573027
   }
  ],
- "updated": 1796529412609,
- "researchLast": "Clin Oral Implants Res"
+ "updated": 1796566973580,
+ "researchLast": "Community Dent Oral Epidemiol (Wiley)"
 }
