@@ -246,6 +246,26 @@
    "crawled": 1796413476666
   },
   {
+   "id": "n006232d6f56f",
+   "type": "research",
+   "region": "intl",
+   "group": "Tạp chí khoa học",
+   "title": "Masseter Muscle Volume and Cross‐Sectional Area as Risk Factors for Late Mechanical Dental Implant Failure: A Matched Case–Control Study",
+   "url": "https://onlinelibrary.wiley.com/doi/10.1111/clr.70188?af=R",
+   "source": "Clin Oral Implants Res",
+   "date": "2026-12-04T13:10:15.000Z",
+   "summary": "ABSTRACT Objectives This study aimed to investigate whether three-dimensional (3D) masseter muscle morphology—volume and cross-sectional area (CSA)—is associated with the risk of late mechanical dental implant failure and to derive preliminary cut-off values for risk stratification. Material and Methods This 1:4 matched case–control study investigated 23 cases of late mechanical failure (fixture fracture, screw…",
+   "doi": "10.1111/clr.70188",
+   "image": "https://www.google.com/s2/favicons?sz=128&domain=onlinelibrary.wiley.com",
+   "video": "",
+   "videoPoster": "",
+   "imageKind": "logo",
+   "imageBg": "#ffffff",
+   "body": 1,
+   "prio": 1,
+   "crawled": 1796529412609
+  },
+  {
    "id": "na642efadb37e",
    "type": "news",
    "region": "intl",
@@ -8125,6 +8145,6 @@
    "crawled": 1794691573027
   }
  ],
- "updated": 1796512140298,
- "researchLast": "Clin Implant Dent Relat Res (Wiley)"
+ "updated": 1796529412609,
+ "researchLast": "Clin Oral Implants Res"
 }
