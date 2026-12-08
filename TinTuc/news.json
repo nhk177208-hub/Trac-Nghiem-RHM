@@ -213,6 +213,36 @@
    "crawled": 1796662517421
   },
   {
+   "id": "n9c15490e2cf7",
+   "type": "news",
+   "region": "intl",
+   "group": "Tin tức & thương mại",
+   "title": "Synergy Dental Partners Acquires Unified Smiles, Combining Two Dental GPO Networks",
+   "url": "https://www.insidedentistry.net/news/?newsID=1956f2fa-b14e-4315-8459-7af4c50f38a0",
+   "source": "Inside Dentistry",
+   "date": "2026-12-07T12:00:00.000Z",
+   "summary": "Synergy Dental Partners has acquired Unified Smiles, bringing the two dental group purchasing organizations (GPOs) together in a combination that will represent more than 6,500 independent dental prac...",
+   "image": "https://www.facebook.com/tr?id=3272569282894917&ev=PageView&noscript=1",
+   "body": 1,
+   "prio": 2,
+   "crawled": 1796708491312
+  },
+  {
+   "id": "n87a1870ffbcd",
+   "type": "news",
+   "region": "intl",
+   "group": "Tin tức & thương mại",
+   "title": "Standard Dental Labs Closes Sheen Dental Acquisition, Launches Bridge DNA",
+   "url": "https://www.insidedentistry.net/news/?newsID=7cbdae17-6f5c-4bd6-a1a5-d5394f60df9e",
+   "source": "Inside Dentistry",
+   "date": "2026-12-07T12:00:00.000Z",
+   "summary": "Standard Dental Labs Inc. (SDL) has completed its acquisition of the operating assets of Dr. Tooth, LLC, which include Sheen Dental and Hansen Incarnati laboratory operations. The company also announc...",
+   "image": "https://www.facebook.com/tr?id=3272569282894917&ev=PageView&noscript=1",
+   "body": 1,
+   "prio": 2,
+   "crawled": 1796708491312
+  },
+  {
    "id": "n5efe092372ad",
    "type": "news",
    "region": "intl",
@@ -285,6 +315,42 @@
    "crawled": 1796662517421
   },
   {
+   "id": "naafeec3c5d08",
+   "type": "news",
+   "region": "intl",
+   "group": "Tin tức & thương mại",
+   "title": "42 North Dental Launches Case Notes Podcast",
+   "url": "https://www.dentistrytoday.com/42-north-dental-launches-case-notes-podcast/",
+   "source": "Dentistry Today",
+   "date": "2026-12-07T07:01:17.000Z",
+   "summary": "Inaugural episode explores clinical autonomy, practice ownership, and the evolving dental support organization landscape. 42 North Dental, a leading dental support organization supporting dental practices across the Northeast, has launched Case Notes , a new podcast featuring candid conversations with dental professionals about their careers, clinical experiences, and the evolving landscape of dentistry. Hosted by…",
+   "doi": "",
+   "image": "https://www.dentistrytoday.com/wp-content/uploads/2026/12/andnowprojekt-microphone-5046876_1280.jpg",
+   "video": "",
+   "videoPoster": "",
+   "body": 1,
+   "prio": 2,
+   "crawled": 1796708491312
+  },
+  {
+   "id": "n5aa60e9f8e3b",
+   "type": "news",
+   "region": "intl",
+   "group": "Tin tức & thương mại",
+   "title": "SomnoMed Launches Virtus Oral Appliance for Sleep Apnea",
+   "url": "https://www.dentistrytoday.com/somnomed-launches-virtus-oral-appliance-for-sleep-apnea/",
+   "source": "Dentistry Today",
+   "date": "2026-12-07T06:05:08.000Z",
+   "summary": "Purpose-built for patients with obstructive sleep apnea (OSA), including those who grind or clench during sleep, Virtus combines validated strength, proven comfort technology, and intuitive titration to address a significant unmet patient need. Virtus: A Next-Generation Oral Appliance for Obstructive Sleep Apnea SomnoMed Limited (ASX: SOM), a global leader in oral appliance therapy (OAT) for obstructive sleep apnea…",
+   "doi": "",
+   "image": "https://www.dentistrytoday.com/wp-content/uploads/2026/12/20261206234218EST_image_1-2048x1354.jpg",
+   "video": "",
+   "videoPoster": "",
+   "body": 1,
+   "prio": 2,
+   "crawled": 1796708491312
+  },
+  {
    "id": "n7911afb1e421",
    "type": "news",
    "region": "vn",
@@ -301,6 +367,51 @@
    "body": 1,
    "prio": 1,
    "crawled": 1796662517421
+  },
+  {
+   "id": "neaae96fdd485",
+   "type": "news",
+   "region": "intl",
+   "group": "Hiệp hội",
+   "title": "Governance and Organizational Workgroup, Vista Cova review input from town hall",
+   "url": "https://adanews.ada.org/ada-news/2026/december/governance-and-organizational-workgroup-vista-cova-review-input-from-town-hall/",
+   "source": "ADA News",
+   "date": "2026-12-07T00:00:00.000Z",
+   "summary": "The town hall collected more than 3,300 comments from the over 600 stakeholders who attended.",
+   "image": "https://adanews.ada.org/media/lnvbngg1/20261010_governanceevaltownhall.jpg",
+   "body": 1,
+   "prio": 1,
+   "crawled": 1796708491312
+  },
+  {
+   "id": "n35a76f65ba92",
+   "type": "news",
+   "region": "intl",
+   "group": "Hiệp hội",
+   "title": "ADA Dental Content Committee seeks applicants",
+   "url": "https://adanews.ada.org/ada-news/2026/december/ada-dental-content-committee-seeks-applicants/",
+   "source": "ADA News",
+   "date": "2026-12-07T00:00:00.000Z",
+   "summary": "The ADA Council on Dental Benefit Programs consults the committee when it is considering changes to the ADA Dental Claim Form.",
+   "image": "https://adanews.ada.org/media/atypl4bs/20261207_deccmembership.png",
+   "body": 1,
+   "prio": 1,
+   "crawled": 1796708491312
+  },
+  {
+   "id": "n5d935c1fe438",
+   "type": "news",
+   "region": "intl",
+   "group": "Hiệp hội",
+   "title": "December JADA outlines oral healthcare’s role in promoting environmental sustainability",
+   "url": "https://adanews.ada.org/ada-news/2026/december/december-jada-outlines-oral-healthcares-role-in-promoting-environmental-sustainability/",
+   "source": "ADA News",
+   "date": "2026-12-07T00:00:00.000Z",
+   "summary": "The narrative review calls on the global oral health community to help promote environmental sustainability.",
+   "image": "https://adanews.ada.org/media/oeeey20p/20261207_decemberjada.jpg",
+   "body": 1,
+   "prio": 1,
+   "crawled": 1796708491312
   },
   {
    "id": "n708aa3b67fb8",
@@ -447,6 +558,24 @@
    "crawled": 1796413476666
   },
   {
+   "id": "n89196ffed40a",
+   "type": "news",
+   "region": "intl",
+   "group": "Tin tức & thương mại",
+   "title": "Kuraray America and BIOCLEAR Announce Educational Partnership",
+   "url": "https://www.dentistrytoday.com/kuraray-america-and-bioclear-announce-educational-partnership/",
+   "source": "Dentistry Today",
+   "date": "2026-12-04T12:54:26.000Z",
+   "summary": "Kuraray America, Inc. and BIOCLEAR Matrix Systems LLC reached an agreement on October 1, 2026, that will recognize CLEARFIL MAJESTY™ composites and bonding agents as the official educational partner of the Bioclear Method. The agreement states that Kuraray America, Inc. will be recognized in all lectures and that CLEARFIL MAJESTY™ ES Flow is the official composite of the Bioclear Method through sponsorship of the…",
+   "doi": "",
+   "image": "https://www.dentistrytoday.com/wp-content/uploads/2026/12/Kuraray-BioClear_image-1-2048x1365.jpg",
+   "video": "",
+   "videoPoster": "",
+   "body": 1,
+   "prio": 2,
+   "crawled": 1796708491312
+  },
+  {
    "id": "nf281b35d3e9f",
    "type": "news",
    "region": "intl",
@@ -535,6 +664,26 @@
    "body": 1,
    "prio": 2,
    "crawled": 1796444243898
+  },
+  {
+   "id": "n40d1eed75c4c",
+   "type": "research",
+   "region": "intl",
+   "group": "Tạp chí khoa học",
+   "title": "Comparison of injectable platelet-rich fibrin and corticosteroid injections in the treatment of internal temporomandibular joint disorders",
+   "url": "https://www.ijoms.com/article/S0901-5027(26)00522-9/fulltext?rss=yes",
+   "source": "Int J Oral Maxillofac Surg",
+   "date": "2026-12-04T00:00:00.000Z",
+   "summary": "Temporomandibular joint disorders with disc displacement with reduction are common causes of orofacial pain and functional limitation. Conventional treatments such as occlusal splints and physiotherapy are often effective, but some patients require intra-articular interventions. Corticosteroid (CS) injections provide rapid anti-inflammatory effects but may carry risks of cartilage degeneration. Injectable…",
+   "doi": "10.1016/j.ijom.2026.11.027",
+   "image": "https://ars.els-cdn.com/content/image/1-s2.0-S0901502726005229-gr1.jpg",
+   "video": "",
+   "videoPoster": "",
+   "imageKind": "",
+   "imageBg": "",
+   "body": 1,
+   "prio": 1,
+   "crawled": 1796708491312
   },
   {
    "id": "ne7df58556101",
@@ -643,7 +792,8 @@
    "imageBg": "#ffffff",
    "body": 1,
    "prio": 1,
-   "crawled": 1796662517421
+   "crawled": 1796662517421,
+   "_imgTried": 1
   },
   {
    "id": "n406fd704492c",
@@ -8417,6 +8567,6 @@
    "crawled": 1794691573027
   }
  ],
- "updated": 1796662517421,
- "researchLast": "Int Endod J (Wiley)"
+ "updated": 1796708491312,
+ "researchLast": "Int J Oral Maxillofac Surg"
 }
