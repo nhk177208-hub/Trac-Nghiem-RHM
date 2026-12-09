@@ -1,6 +1,26 @@
 {
  "items": [
   {
+   "id": "n376810fb93bd",
+   "type": "research",
+   "region": "intl",
+   "group": "Tạp chí khoa học",
+   "title": "A self‑healing dental composite with anti‑adhesion, metabolic inhibition, and enhanced antibacterial performance",
+   "url": "https://www.sciencedirect.com/science/article/pii/S0300571226008894?dgcid=rss_sd_all",
+   "source": "J Dent (ScienceDirect)",
+   "date": "2027-02-01T00:00:00.000Z",
+   "summary": "Publication date: February 2027 Source: Journal of Dentistry, Volume 177 Author(s): Qinyan Zhu, Xingyi Wu, Yannan Yu, Yizhang Yang, Yuanyuan Guo, Hulun Fu, Zhaozhao Yu, Dan Lin, Gang Yang, Yanyan Han",
+   "doi": "10.1016/j.jdent.2026.107220",
+   "image": "https://ars.els-cdn.com/content/image/1-s2.0-S0300571226008894-ga1.jpg",
+   "video": "",
+   "videoPoster": "",
+   "imageKind": "",
+   "imageBg": "",
+   "body": 1,
+   "prio": 1,
+   "crawled": 1796802076031
+  },
+  {
    "id": "n4900612c2c4a",
    "type": "research",
    "region": "intl",
@@ -213,6 +233,24 @@
    "crawled": 1796768521775
   },
   {
+   "id": "ne76b126d291d",
+   "type": "news",
+   "region": "intl",
+   "group": "Tin tức & thương mại",
+   "title": "Solomon Family Dentistry Partners With Revelstoke Capital",
+   "url": "https://www.dentistrytoday.com/solomon-family-dentistry-partners-with-revelstoke-capital/",
+   "source": "Dentistry Today",
+   "date": "2026-12-08T14:49:58.000Z",
+   "summary": "Partnership to Support Continued Growth of Clinician-Driven, Multi-Specialty Dental Group in Charleston Revelstoke Capital Partners (“Revelstoke”), a healthcare-focused private equity firm, announced today that it has made a significant investment in the management company of Solomon Family Dentistry (“Solomon Dental” or the “Company”), a provider of general and specialty dental care headquartered in Charleston,…",
+   "doi": "",
+   "image": "https://www.dentistrytoday.com/wp-content/uploads/2026/12/Screenshot-2026-12-08-at-9.49.19-AM.png",
+   "video": "",
+   "videoPoster": "",
+   "body": 1,
+   "prio": 2,
+   "crawled": 1796802076031
+  },
+  {
    "id": "n43b48f651ec9",
    "type": "news",
    "region": "intl",
@@ -267,6 +305,42 @@
    "crawled": 1796768521775
   },
   {
+   "id": "n729f4bdf5422",
+   "type": "news",
+   "region": "intl",
+   "group": "Tin tức & thương mại",
+   "title": "GDC warns of continued fitness to practise delays despite £4m investment",
+   "url": "https://dentistry.co.uk/2026/12/08/gdc-fitness-to-practise-delays-2027/",
+   "source": "Dentistry.co.uk",
+   "date": "2026-12-08T10:33:46.000Z",
+   "summary": "The General Dental Council (GDC) said it did not expect improvements in fitness to practise timeliness or significant caseload reductions in 2027, despite allocating £4.07m to increased demand and improvements. The regulator’s council meets on Thursday 10 December in Birmingham to discuss its latest performance report. Members will also consider approval of a replacement for the Standards for the Dental Team and…",
+   "doi": "",
+   "image": "https://dentistry.co.uk/app/uploads/2026/12/fitness_practisw.jpg",
+   "video": "",
+   "videoPoster": "",
+   "body": 1,
+   "prio": 2,
+   "crawled": 1796802076031
+  },
+  {
+   "id": "n30c831e8612a",
+   "type": "news",
+   "region": "intl",
+   "group": "Tin tức & thương mại",
+   "title": "Mental health in dentistry: why clinicians feel unable to step back",
+   "url": "https://dentistry.co.uk/2026/12/08/mental-health-in-dentistry-why-clinicians-feel-unable-to-step-back/",
+   "source": "Dentistry.co.uk",
+   "date": "2026-12-08T09:14:00.000Z",
+   "summary": "Dentists spend their careers caring for everyone else’s wellbeing, yet many still feel unable to talk openly about their own. Walk into a dental surgery at eight in the morning and you will often see the same calm composure. Dentists steady anxious patients, make complex clinical decisions under time pressure and maintain a reassuring presence regardless of what is happening in their personal lives. To patients and…",
+   "doi": "",
+   "image": "https://dentistry.co.uk/app/uploads/2026/12/Eyes-Problemtired-Hero-1024x682.jpg",
+   "video": "",
+   "videoPoster": "",
+   "body": 1,
+   "prio": 2,
+   "crawled": 1796802076031
+  },
+  {
    "id": "nb5d14f6e24e2",
    "type": "news",
    "region": "intl",
@@ -283,6 +357,24 @@
    "body": 1,
    "prio": 2,
    "crawled": 1796768521775
+  },
+  {
+   "id": "n932212d4e262",
+   "type": "news",
+   "region": "intl",
+   "group": "Tin tức & thương mại",
+   "title": "Dr. Jeffrey Gurian on Dentistry, Comedy, and Finding Happiness | GNYDM 2026",
+   "url": "https://www.dentistrytoday.com/dr-jeffrey-gurian-on-dentistry-comedy-and-finding-happiness-gnydm-2026/",
+   "source": "Dentistry Today",
+   "date": "2026-12-08T05:33:00.000Z",
+   "summary": "Dentistry Today Editor-in-Chief Dr. Paul Feuerstein sits down with Dr. Jeffrey Gurian at the Greater New York Dental Meeting 2026 for a fun and wide-ranging conversation about dentistry, comedy, wellness, and finding happiness both inside and outside the dental profession. A practicing dentist turned comedian, motivational speaker, author, and television personality, Dr. Gurian shares stories from his decades in…",
+   "doi": "",
+   "image": "https://www.dentistrytoday.com/wp-content/uploads/2026/12/Unknown-5.png",
+   "video": "https://www.youtube.com/embed/ogv-sApjoH0?feature=oembed&enablejsapi=1",
+   "videoPoster": "https://i.ytimg.com/vi/ogv-sApjoH0/hqdefault.jpg",
+   "body": 1,
+   "prio": 2,
+   "crawled": 1796802076031
   },
   {
    "id": "n0ca26baa3cee",
@@ -302,7 +394,23 @@
    "imageBg": "#ffffff",
    "body": 1,
    "prio": 1,
-   "crawled": 1796768521775
+   "crawled": 1796768521775,
+   "_imgTried": 1
+  },
+  {
+   "id": "n1ecd07e665bb",
+   "type": "news",
+   "region": "intl",
+   "group": "Tin tức & thương mại",
+   "title": "Untreated Decay Linked to Poorer Developmental Health in Children Ages 2 to 11",
+   "url": "https://www.dentaltown.com/news/details/15607/untreated-decay-linked-to-poorer-developmental-health-in-children-ages-2-to-11",
+   "source": "Dentaltown",
+   "date": "2026-12-08T00:00:00.000Z",
+   "summary": "Untreated caries, abscesses, and gingivitis were linked to poorer developmental health, school absences, and lower academic performance in children 2 to 11.",
+   "image": "https://prod.cdn.dentaltown.com/images/dentaltown/pressreleases/67caafb8-d6c8-482c-9f5d-7077d52f527b.jpg",
+   "body": 1,
+   "prio": 3,
+   "crawled": 1796802076031
   },
   {
    "id": "n34fca8c2e11b",
@@ -8764,6 +8872,6 @@
    "crawled": 1794691573027
   }
  ],
- "updated": 1796768521775,
- "researchLast": "J Clin Periodontol"
+ "updated": 1796802076031,
+ "researchLast": "J Dent (ScienceDirect)"
 }
