@@ -161,6 +161,42 @@
    "crawled": 1794191950461
   },
   {
+   "id": "n61327a2f515b",
+   "type": "news",
+   "region": "intl",
+   "group": "Tin tức & thương mại",
+   "title": "Beyond technology: building bridges through dentistry in South Africa",
+   "url": "https://dentistry.co.uk/2026/12/11/beyond-technology-building-bridges-through-dentistry-in-south-africa/",
+   "source": "Dentistry.co.uk",
+   "date": "2026-12-11T06:43:00.000Z",
+   "summary": "Four days in Cape Town, where shared knowledge, new perspectives and meaningful connections brought the vision of Vatech Bridge Africa to life. Some journeys begin with a destination. Others begin with a shared belief in what we can achieve together. As the leading global dental imaging company, Vatech believes that access to advanced technology can make a meaningful difference in people’s lives. Through donations…",
+   "doi": "",
+   "image": "https://dentistry.co.uk/app/uploads/2026/12/2-2.png",
+   "video": "https://www.youtube.com/embed/P7H6me8lPtU?start=177&feature=oembed",
+   "videoPoster": "https://i.ytimg.com/vi/P7H6me8lPtU/hqdefault.jpg",
+   "body": 1,
+   "prio": 2,
+   "crawled": 1796990571893
+  },
+  {
+   "id": "n69c2934f4b98",
+   "type": "news",
+   "region": "intl",
+   "group": "Tin tức & thương mại",
+   "title": "Food Banks Nationwide Receiving Funding from United Concordia Dental",
+   "url": "https://www.dentistrytoday.com/food-banks-nationwide-receiving-funding-from-united-concordia-dental/",
+   "source": "Dentistry Today",
+   "date": "2026-12-10T21:05:32.000Z",
+   "summary": "Food banks in 9 U.S. states are receiving $130,000 from the United Concordia Dental Charitable Fund, continuing its longstanding investment in organizations working to address hunger. This year’s contributions will provide up to $10,000 to each food bank supporting the company’s efforts to help individuals and families experiencing food insecurity in the local communities it serves. Since 2020, United Concordia…",
+   "doi": "",
+   "image": "https://www.dentistrytoday.com/wp-content/uploads/2026/12/Unknown-3.png",
+   "video": "",
+   "videoPoster": "",
+   "body": 1,
+   "prio": 2,
+   "crawled": 1796990571893
+  },
+  {
    "id": "n4fcc65cd10cd",
    "type": "news",
    "region": "intl",
@@ -213,6 +249,42 @@
    "body": 1,
    "prio": 2,
    "crawled": 1796935759149
+  },
+  {
+   "id": "nf03420dff9cc",
+   "type": "news",
+   "region": "intl",
+   "group": "Tin tức & thương mại",
+   "title": "RevenueWell Launches New Dental Practice Growth Platform",
+   "url": "https://www.dentistrytoday.com/revenuewell-launches-new-dental-practice-growth-platform/",
+   "source": "Dentistry Today",
+   "date": "2026-12-10T15:26:03.000Z",
+   "summary": "Instead of leaving dental teams to hunt for what needs their attention, the platform surfaces it, ranks it, and takes them straight to where they can act, so more of the day goes to keeping schedules full and patients coming back. RevenueWell, a dental practice growth software company serving more than 11,200 dental practices, recently announced the launch of its new Practice Growth Platform. Traditional patient…",
+   "doi": "",
+   "image": "https://www.dentistrytoday.com/wp-content/uploads/2025/05/revenuewell.png",
+   "video": "",
+   "videoPoster": "",
+   "body": 1,
+   "prio": 2,
+   "crawled": 1796990571893
+  },
+  {
+   "id": "n8a39d84b5d40",
+   "type": "news",
+   "region": "intl",
+   "group": "Tin tức & thương mại",
+   "title": "Henry Schein Names Cameron Carr Chief Strategy Officer",
+   "url": "https://www.dentistrytoday.com/henry-schein-names-cameron-carr-chief-strategy-officer/",
+   "source": "Dentistry Today",
+   "date": "2026-12-10T15:19:08.000Z",
+   "summary": "Former Flex Chief Strategy Officer brings more than 20 years of experience in corporate strategy, transformation, and technology-led growth Appointment effective January 4, 2027, fills previously announced leadership role Henry Schein, Inc. (Nasdaq: HSIC) announced today that Cameron Carr has been named the Company’s Senior Vice President, Chief Strategy and Transformation Officer, effective January 4, 2027. Mr.…",
+   "doi": "",
+   "image": "https://www.dentistrytoday.com/wp-content/uploads/2026/12/Cameron_Carr-scaled.jpg",
+   "video": "",
+   "videoPoster": "",
+   "body": 1,
+   "prio": 2,
+   "crawled": 1796990571893
   },
   {
    "id": "ne4a16ae96bbd",
@@ -269,6 +341,26 @@
    "crawled": 1796935759149
   },
   {
+   "id": "nb1d1d971cc19",
+   "type": "research",
+   "region": "intl",
+   "group": "Tạp chí khoa học",
+   "title": "Accuracy of a Simplified Tooth–Bone-Borne Repositioning Guide Compared with a Conventional Intermediate Wafer: An Ambispective Cohort in Le Fort I Orthognathic Surgery",
+   "url": "https://www.sciencedirect.com/science/article/pii/S0278239126011390?dgcid=rss_sd_all",
+   "source": "J Oral Maxillofac Surg (ScienceDirect)",
+   "date": "2026-12-10T00:00:00.000Z",
+   "summary": "Publication date: Available online 10 December 2026 Source: Journal of Oral and Maxillofacial Surgery Author(s): Ker Jia Cheryl Lee, Leonardo Saigo, Chee Weng Yong, Tan Suat Li, Yijin Ren, Ming Tak Chew",
+   "doi": "10.1016/j.joms.2026.12.002",
+   "image": "https://ars.els-cdn.com/content/image/1-s2.0-S0278239126011390-gr1.jpg",
+   "video": "",
+   "videoPoster": "",
+   "imageKind": "",
+   "imageBg": "",
+   "body": 1,
+   "prio": 1,
+   "crawled": 1796990571893
+  },
+  {
    "id": "n2d52c7755a0f",
    "type": "news",
    "region": "intl",
@@ -277,7 +369,7 @@
    "url": "https://adanews.ada.org/ada-news/2026/december/federal-rule-revises-independent-contractor-classification/",
    "source": "ADA News",
    "date": "2026-12-10T00:00:00.000Z",
-   "summary": "Dental practices that engage dentists as independent contractors should review those arrangements in light of a revised DOL rule.",
+   "summary": "Dental practices that engage dentists as independent contractors should review those arrangements in light of a revised DOL rule.",
    "image": "https://adanews.ada.org/media/q1upv2ur/independent-contractor-clipboard-writing.jpeg",
    "body": 1,
    "prio": 1,
@@ -444,6 +536,21 @@
    "body": 1,
    "prio": 2,
    "crawled": 1796866157146
+  },
+  {
+   "id": "nb0e45dc3a088",
+   "type": "news",
+   "region": "intl",
+   "group": "Tin tức & thương mại",
+   "title": "No Significant Difference Between Regenerative and Conventional Retreatment at Four Years",
+   "url": "https://www.dentaltown.com/news/details/15613/no-significant-difference-between-regenerative-and-conventional-retreatment-at-four-years",
+   "source": "Dentaltown",
+   "date": "2026-12-09T00:00:00.000Z",
+   "summary": "A 60-patient RCT found no significant 4-year difference between blood-clot regenerative retreatment and conventional retreatment of failed root canals.",
+   "image": "https://prod.cdn.dentaltown.com/images/dentaltown/pressreleases/72937c6f-b358-4777-85f4-6428f5895c11.jpg",
+   "body": 1,
+   "prio": 3,
+   "crawled": 1796990571893
   },
   {
    "id": "n95393a6f8232",
@@ -9243,6 +9350,6 @@
    "crawled": 1794691573027
   }
  ],
- "updated": 1796935759149,
- "researchLast": "J Endodontics (JOE)"
+ "updated": 1796990571893,
+ "researchLast": "J Oral Maxillofac Surg (ScienceDirect)"
 }
