@@ -178,7 +178,28 @@
    "imageBg": "#ffffff",
    "body": 1,
    "prio": 1,
-   "crawled": 1797130132135
+   "crawled": 1797130132135,
+   "_imgTried": 1
+  },
+  {
+   "id": "n8d05ea39884e",
+   "type": "research",
+   "region": "intl",
+   "group": "Tạp chí khoa học",
+   "title": "Comments on \"Three-dimensional micro-displacement of teeth adjacent to dental implants: A pilot study\"",
+   "url": "https://www.thejpd.org/article/S0022-3913(26)00755-9/fulltext?rss=yes",
+   "source": "J Prosthet Dent (JPD)",
+   "date": "2026-12-12T00:00:00.000Z",
+   "summary": "Dear Editor:",
+   "doi": "10.1016/j.prosdent.2026.09.036",
+   "image": "https://www.google.com/s2/favicons?sz=128&domain=www.thejpd.org",
+   "video": "",
+   "videoPoster": "",
+   "imageKind": "logo",
+   "imageBg": "#ffffff",
+   "body": 1,
+   "prio": 1,
+   "crawled": 1797191687185
   },
   {
    "id": "n9982fa98707c",
@@ -305,6 +326,21 @@
    "body": 1,
    "prio": 2,
    "crawled": 1797130132135
+  },
+  {
+   "id": "ndcb8733ee010",
+   "type": "news",
+   "region": "intl",
+   "group": "Tin tức & thương mại",
+   "title": "Blocked $57 Bitcoin Payment Leads to Federal CSAM Charges for Michigan Pediatric Dentist",
+   "url": "https://www.dentaltown.com/news/details/15641/blocked-57-bitcoin-payment-leads-to-federal-csam-charges-for-michigan-pediatric-dentist",
+   "source": "Dentaltown",
+   "date": "2026-12-11T00:00:00.000Z",
+   "summary": "A blocked $57 Bitcoin payment led federal agents to a Michigan pediatric sedation dentist, now charged with attempting to buy child sexual abuse material.",
+   "image": "https://prod.cdn.dentaltown.com/images/dentaltown/pressreleases/22e0c23a-40ad-496d-86e1-be240f2bfffa.jpg",
+   "body": 1,
+   "prio": 3,
+   "crawled": 1797191687185
   },
   {
    "id": "n38a2cde874cf",
@@ -9541,6 +9577,6 @@
    "crawled": 1794691573027
   }
  ],
- "updated": 1797130132135,
- "researchLast": "J Periodontol (Wiley)"
+ "updated": 1797191687185,
+ "researchLast": "J Prosthet Dent (JPD)"
 }
