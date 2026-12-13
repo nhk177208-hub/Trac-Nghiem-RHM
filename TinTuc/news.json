@@ -161,6 +161,26 @@
    "crawled": 1794191950461
   },
   {
+   "id": "n94703bcc1f35",
+   "type": "research",
+   "region": "intl",
+   "group": "Tạp chí khoa học",
+   "title": "Correspondence regarding the article “Graças et al., Grade C molar‐incisor pattern periodontitis classification and its challenges” (J Periodontol. 2026)",
+   "url": "https://aap.onlinelibrary.wiley.com/doi/10.1002/jper.70227?af=R",
+   "source": "J Periodontol (Wiley)",
+   "date": "2026-12-12T04:57:24.000Z",
+   "summary": "Journal of Periodontology, EarlyView.",
+   "doi": "10.1002/jper.70227",
+   "image": "https://www.google.com/s2/favicons?sz=128&domain=aap.onlinelibrary.wiley.com",
+   "video": "",
+   "videoPoster": "",
+   "imageKind": "logo",
+   "imageBg": "#ffffff",
+   "body": 1,
+   "prio": 1,
+   "crawled": 1797130132135
+  },
+  {
    "id": "n9982fa98707c",
    "type": "news",
    "region": "intl",
@@ -267,6 +287,39 @@
    "body": 1,
    "prio": 2,
    "crawled": 1797065113868
+  },
+  {
+   "id": "n88751547a06e",
+   "type": "news",
+   "region": "intl",
+   "group": "Tin tức & thương mại",
+   "title": "Ronald Murphy Dentistry Celebrates 15 Years of Toys for Tots",
+   "url": "https://www.dentistrytoday.com/ronald-murphy-dentistry-celebrates-15-years-of-toys-for-tots/",
+   "source": "Dentistry Today",
+   "date": "2026-12-11T05:25:43.000Z",
+   "summary": "Ronald Murphy Dentistry is proud to celebrate 15 years of supporting the Marine Toys for Tots program. Since beginning this annual tradition in 2011, Dr. Ronald Murphy and his team have been dedicated to bringing joy, hope, and smiles to children in need during the holiday season. Ronald Murphy Dentistry is proud to celebrate 15 years of supporting the Marine Toys for Tots program. Since beginning this annual…",
+   "doi": "",
+   "image": "https://www.dentistrytoday.com/wp-content/uploads/2026/12/Ronald-A-Murphy-DMD-Image.jpg",
+   "video": "",
+   "videoPoster": "",
+   "body": 1,
+   "prio": 2,
+   "crawled": 1797130132135
+  },
+  {
+   "id": "n38a2cde874cf",
+   "type": "news",
+   "region": "intl",
+   "group": "Tin tức & thương mại",
+   "title": "Choosing a Dental Specialty: Which Career Path Best Fits Your Personality and Interests?",
+   "url": "https://www.dentaltown.com/news/details/15640/choosing-a-dental-specialty-which-career-path-best-fits-your-personality-and-interests",
+   "source": "Dentaltown",
+   "date": "2026-12-11T00:00:00.000Z",
+   "summary": "Matching the 12 recognized dental specialties, from oral surgery to public health, to your interest in hands-on care, patient contact and data analysis.",
+   "image": "https://prod.cdn.dentaltown.com/images/dentaltown/pressreleases/ef071c2e-23c6-4f1d-9bd7-0018cab198e2.jpg",
+   "body": 1,
+   "prio": 3,
+   "crawled": 1797130132135
   },
   {
    "id": "n877faf22095a",
@@ -9488,6 +9541,6 @@
    "crawled": 1794691573027
   }
  ],
- "updated": 1797065113868,
- "researchLast": "J Oral Rehabil (Wiley)"
+ "updated": 1797130132135,
+ "researchLast": "J Periodontol (Wiley)"
 }
