@@ -161,6 +161,90 @@
    "crawled": 1794191950461
   },
   {
+   "id": "n42f025821e98",
+   "type": "news",
+   "region": "intl",
+   "group": "Hiệp hội",
+   "title": "Advancing periodontal and implant care in Athens",
+   "url": "https://www.efp.org/news-events/news/advancing-periodontal-and-implant-care-in-athens/",
+   "source": "EFP",
+   "date": "2026-12-14T10:58:00.000Z",
+   "summary": "",
+   "doi": "",
+   "image": "https://www.efp.org/fileadmin/_processed_/0/3/csm_15th_Symposium-DAY1_2316_837616588d.jpg",
+   "video": "",
+   "videoPoster": "",
+   "body": 1,
+   "prio": 1,
+   "crawled": 1797244950265
+  },
+  {
+   "id": "n50a9d6da4041",
+   "type": "news",
+   "region": "intl",
+   "group": "Tin tức & thương mại",
+   "title": "CMA interim report – can patients really behave like consumers?",
+   "url": "https://dentistry.co.uk/2026/12/14/cma-interim-report-can-patients-really-behave-like-consumers/",
+   "source": "Dentistry.co.uk",
+   "date": "2026-12-14T08:11:00.000Z",
+   "summary": "Nigel Jones, Simon Thackeray and Eddie Crouch discuss the CMA (Competition and Markets Authority) interim report into private dentistry. In a recent webinar hosted by Practice Plan Director, Nigel Jones, and guests practice owner and president of the BAPD (British Association of Private Dentistry) Simon Thackeray and BDA chair Eddie Crouch, offered their initial impressions of the CMA (Competition and Markets…",
+   "doi": "",
+   "image": "https://dentistry.co.uk/app/uploads/2026/12/cma.jpg",
+   "video": "",
+   "videoPoster": "",
+   "body": 1,
+   "prio": 2,
+   "crawled": 1797244950265
+  },
+  {
+   "id": "n56e10186baec",
+   "type": "news",
+   "region": "intl",
+   "group": "Tin tức & thương mại",
+   "title": "Treeline Dental Care celebrates launch of new Lincoln Suite",
+   "url": "https://dentistry.co.uk/2026/12/14/treeline-dental-care-celebrates-launch-of-new-lincoln-suite/",
+   "source": "Dentistry.co.uk",
+   "date": "2026-12-14T07:05:00.000Z",
+   "summary": "Treeline Dental Group has officially opened its new Lincoln Suite, marking another milestone for the growing dental provider, which now operates 15 practices across the East Midlands and South Yorkshire. The group welcomed around 30 guests to the official launch on Friday 4 September, including Lincoln MP Hamish Falconer , the Mayor of Lincoln, representatives from the local council, delegates from the University of…",
+   "doi": "",
+   "image": "https://dentistry.co.uk/app/uploads/2026/12/treeline.jpg",
+   "video": "",
+   "videoPoster": "",
+   "body": 1,
+   "prio": 2,
+   "crawled": 1797244950265
+  },
+  {
+   "id": "n289866f3f77c",
+   "type": "news",
+   "region": "intl",
+   "group": "Tin tức & thương mại",
+   "title": "Oral Surgeons Outperformed AI Chatbots on 180 Diagnostic Cases in Vignette Study",
+   "url": "https://www.dentaltown.com/news/details/15647/oral-surgeons-outperformed-ai-chatbots-on-180-diagnostic-cases-in-vignette-study",
+   "source": "Dentaltown",
+   "date": "2026-12-14T00:00:00.000Z",
+   "summary": "Board-certified oral surgeons out-diagnosed four large language models on 180 case vignettes, with the models making more critical errors in malignant cases.",
+   "image": "https://prod.cdn.dentaltown.com/images/dentaltown/pressreleases/7e00a07c-d454-4f0e-afbc-2d1082dc7178.jpg",
+   "body": 1,
+   "prio": 3,
+   "crawled": 1797244950265
+  },
+  {
+   "id": "n2f33fa4f8308",
+   "type": "news",
+   "region": "vn",
+   "group": "Trường đại học",
+   "title": "413 Lưu Học sinh Lào, Campuchia: Những nhịp cầu tri thức Y khoa tại PNTU",
+   "url": "https://pnt.edu.vn/vi/su-kien-hoat-dong/413-luu-hoc-sinh-lao-campuchia-nhung-nhip-cau-tri-thuc-y-khoa-tai-pntu",
+   "source": "ĐH Y khoa Phạm Ngọc Thạch",
+   "date": "2026-12-12T12:00:00.000Z",
+   "summary": "blank page",
+   "image": "https://pnt.edu.vn/Resources/Images/SubDomain/HomePage/Sukien-Hoatdong/2026/Th%C3%A1ng%2012/12/2.JPG",
+   "body": 1,
+   "prio": 2,
+   "crawled": 1797244950265
+  },
+  {
    "id": "n94703bcc1f35",
    "type": "research",
    "region": "intl",
@@ -199,7 +283,8 @@
    "imageBg": "#ffffff",
    "body": 1,
    "prio": 1,
-   "crawled": 1797191687185
+   "crawled": 1797191687185,
+   "_imgTried": 1
   },
   {
    "id": "n9982fa98707c",
@@ -551,6 +636,26 @@
    "body": 1,
    "prio": 2,
    "crawled": 1797065113868
+  },
+  {
+   "id": "nf1057129aeca",
+   "type": "research",
+   "region": "intl",
+   "group": "Tạp chí khoa học",
+   "title": "An infiltrative mandibular angle lesion",
+   "url": "https://jada.ada.org/article/S0002-8177(26)00571-4/fulltext?rss=yes",
+   "source": "JADA",
+   "date": "2026-12-10T00:00:00.000Z",
+   "summary": "A 38-year-old woman with no notable past medical history sought evaluation of a left mandibular angle lesion. The lesion was discovered incidentally on a panoramic radiograph during a routine dental visit. The patient was unaware of the finding and denied associated symptoms, including pain, swelling, or neurosensory disturbances. She was a nonsmoker, reported occasional social alcohol use, and denied using…",
+   "doi": "10.1016/j.adaj.2026.08.020",
+   "image": "https://ars.els-cdn.com/content/image/1-s2.0-S0002817726005714-gr1.jpg",
+   "video": "",
+   "videoPoster": "",
+   "imageKind": "",
+   "imageBg": "",
+   "body": 1,
+   "prio": 1,
+   "crawled": 1797244950265
   },
   {
    "id": "nb1d1d971cc19",
@@ -9577,6 +9682,6 @@
    "crawled": 1794691573027
   }
  ],
- "updated": 1797191687185,
- "researchLast": "J Prosthet Dent (JPD)"
+ "updated": 1797244950265,
+ "researchLast": "JADA"
 }
