@@ -1,6 +1,26 @@
 {
  "items": [
   {
+   "id": "n7710a05aa637",
+   "type": "research",
+   "region": "intl",
+   "group": "Tạp chí khoa học",
+   "title": "BMP-2-loaded calcium phosphate cement promotes osteogenesis in an in vitro diabetic mouse model through a Socs1-associated M2 macrophage polarization mechanism",
+   "url": "https://www.sciencedirect.com/science/article/pii/S0003996926003377?dgcid=rss_sd_all",
+   "source": "Arch Oral Biol (ScienceDirect)",
+   "date": "2027-02-01T00:00:00.000Z",
+   "summary": "Publication date: February 2027 Source: Archives of Oral Biology, Volume 194 Author(s): Pengfei You, Wen Zhang, Jun Lu, Xiaoli Xu",
+   "doi": "10.1016/j.archoralbio.2026.106829",
+   "image": "https://ars.els-cdn.com/content/image/1-s2.0-S0003996926003377-ga1.jpg",
+   "video": "",
+   "videoPoster": "",
+   "imageKind": "",
+   "imageBg": "",
+   "body": 1,
+   "prio": 2,
+   "crawled": 1797463695377
+  },
+  {
    "id": "n376810fb93bd",
    "type": "research",
    "region": "intl",
@@ -161,6 +181,42 @@
    "crawled": 1794191950461
   },
   {
+   "id": "n38c4b0abd352",
+   "type": "news",
+   "region": "intl",
+   "group": "Tin tức & thương mại",
+   "title": "Alien Milling Offering Lower Zirconia Prices and Year-End Volume Discounts",
+   "url": "https://www.dentistrytoday.com/alien-milling-offering-lower-zirconia-prices-and-year-end-volume-discounts/",
+   "source": "Dentistry Today",
+   "date": "2026-12-16T18:10:08.000Z",
+   "summary": "Alien Milling Technologies is introducing new lower list prices and tiered volume discounts, providing more flexibility to stock up for next year. Finish the year with savings on the zirconia your lab uses every day, with these year-end volume discounts. The Alien Zirconia family includes Alien HT, Multi-Layer 2.0, Extreme, and STARDUST, giving dental professionals a range of options within one product lineup.…",
+   "doi": "",
+   "image": "https://www.dentistrytoday.com/wp-content/uploads/2026/12/Reduced-Alien126-tile.jpg",
+   "video": "",
+   "videoPoster": "",
+   "body": 1,
+   "prio": 2,
+   "crawled": 1797463695377
+  },
+  {
+   "id": "nc3746d6061ad",
+   "type": "news",
+   "region": "intl",
+   "group": "Tin tức & thương mại",
+   "title": "Do NHS fees cover the cost of care? Government survey leaves question unanswered",
+   "url": "https://dentistry.co.uk/2026/12/16/do-nhs-fees-cover-the-cost-of-care-government-survey-leaves-question-unanswered/",
+   "source": "Dentistry.co.uk",
+   "date": "2026-12-16T16:41:03.000Z",
+   "summary": "Dental experts warn that a new government analysis of dental costs leaves ministers unable to say whether NHS patient fees cover the cost of delivering treatment in England. The government’s dentistry cost survey found that overall income exceeded reported costs at 89% of practices. However, the British Dental Association (BDA) noted that, as the survey combines NHS and private income, there is no evidence on…",
+   "doi": "",
+   "image": "https://dentistry.co.uk/app/uploads/2026/12/cost.jpg",
+   "video": "",
+   "videoPoster": "",
+   "body": 1,
+   "prio": 2,
+   "crawled": 1797463695377
+  },
+  {
    "id": "n56480352e086",
    "type": "news",
    "region": "intl",
@@ -249,6 +305,24 @@
    "body": 1,
    "prio": 2,
    "crawled": 1797436705391
+  },
+  {
+   "id": "nb4aed60e1e87",
+   "type": "news",
+   "region": "intl",
+   "group": "Tin tức & thương mại",
+   "title": "When brushing can leave plaque behind",
+   "url": "https://dentistry.co.uk/2026/12/16/when-brushing-can-leave-plaque-behind/",
+   "source": "Dentistry.co.uk",
+   "date": "2026-12-16T06:55:00.000Z",
+   "summary": "Twice-daily brushing is well established, yet current oral health data highlight the continuing challenge of achieving effective plaque management through self-care. Brushing at least twice a day remains a cornerstone of oral hygiene advice and, according to the most recent Adult Oral Health Survey (2025), 71% of dentate adults in England report doing so. However, clinical findings from the same survey show that…",
+   "doi": "",
+   "image": "https://dentistry.co.uk/app/uploads/2026/12/listerine.jpg",
+   "video": "",
+   "videoPoster": "",
+   "body": 1,
+   "prio": 2,
+   "crawled": 1797463695377
   },
   {
    "id": "n655d4bc4899e",
@@ -514,6 +588,24 @@
    "body": 1,
    "prio": 3,
    "crawled": 1797397408047
+  },
+  {
+   "id": "n92ee984cb828",
+   "type": "news",
+   "region": "intl",
+   "group": "Tin tức & thương mại",
+   "title": "Does stannous fluoride actually stain teeth?",
+   "url": "https://www.dentistryiq.com/clinical/article/55425054/does-stannous-fluoride-stain-teeth",
+   "source": "DentistryIQ",
+   "date": "2026-12-14T20:20:28.000Z",
+   "summary": "Stannous fluoride has a longstanding reputation for staining teeth, but toothpaste chemistry has evolved. Understanding how different formulations behave can help dental professionals evaluate staining and make better-informed product recommendations.",
+   "doi": "",
+   "image": "https://img.dentistryiq.com/files/base/ebm/diq/image/2026/12/6b204f308cdaff3a9ca9eb4a-gettyimages2268032450.png?auto=format,compress&fit=fill&fill=blur&q=45&w=250&width=250",
+   "video": "",
+   "videoPoster": "",
+   "body": 1,
+   "prio": 3,
+   "crawled": 1797463695377
   },
   {
    "id": "n42f025821e98",
@@ -10181,6 +10273,6 @@
    "crawled": 1794691573027
   }
  ],
- "updated": 1797436705391,
- "researchLast": "AJODO"
+ "updated": 1797463695377,
+ "researchLast": "Arch Oral Biol (ScienceDirect)"
 }
