@@ -181,6 +181,60 @@
    "crawled": 1794191950461
   },
   {
+   "id": "n11fb9a2c54e1",
+   "type": "news",
+   "region": "intl",
+   "group": "Tin tức & thương mại",
+   "title": "42 North Dental Appoints Three Senior Vice Presidents",
+   "url": "https://www.dentistrytoday.com/42-north-dental-appoints-three-senior-vice-presidents/",
+   "source": "Dentistry Today",
+   "date": "2026-12-17T16:07:43.000Z",
+   "summary": "New senior vice presidents in finance, operations, and business development bring extensive experience to strengthen organizational performance and strategic growth. 42 North Dental, a leading dental support organization (DSO) supporting affiliated dental practices across the Northeast, has announced the appointment of three senior vice presidents to strengthen its leadership team and support the organization’s…",
+   "doi": "",
+   "image": "https://www.dentistrytoday.com/wp-content/uploads/2026/12/WecomeEmilyPhillips_42N_Leadership.png",
+   "video": "",
+   "videoPoster": "",
+   "body": 1,
+   "prio": 2,
+   "crawled": 1797541877689
+  },
+  {
+   "id": "n98317d8b46f6",
+   "type": "news",
+   "region": "intl",
+   "group": "Tin tức & thương mại",
+   "title": "Colgate-Palmolive’s hello Brand Debuts New Whitening Toothpaste",
+   "url": "https://www.dentistrytoday.com/colgate-palmolives-hello-brand-debuts-new-whitening-toothpaste/",
+   "source": "Dentistry Today",
+   "date": "2026-12-17T15:36:29.000Z",
+   "summary": "Made with hydroxyapatite, the primary mineral found in tooth enamel. With farm-grown mint and counter-worthy packaging, hello’s latest toothpaste delivers a good, clean, magical brushing experience. hello hydroxyapatite & whitening fluoride-free toothpaste is available now in natural mint flavor. Say hello to your sink’s newest obsession. hello®, the oral care brand dedicated to adding a touch of magic to everyday…",
+   "doi": "",
+   "image": "https://www.dentistrytoday.com/wp-content/uploads/2026/12/Hello-Products-Product-Image-2048x1638.jpg",
+   "video": "",
+   "videoPoster": "",
+   "body": 1,
+   "prio": 2,
+   "crawled": 1797541877689
+  },
+  {
+   "id": "n86f831366f92",
+   "type": "news",
+   "region": "intl",
+   "group": "Tin tức & thương mại",
+   "title": "Davids Launches Hydroxyapatite Whitening Toothpaste",
+   "url": "https://www.dentistrytoday.com/davids-launches-hydroxyapatite-whitening-toothpaste/",
+   "source": "Dentistry Today",
+   "date": "2026-12-17T15:34:25.000Z",
+   "summary": "As interest in nano-hydroxyapatite toothpaste surges 342% year over year, Davids combines bold triple-mint freshness, advanced enamel care, and clean ingredients in a new everyday essential. Davids Health Sciences , Inc., a leader in premium naturally derived oral care, today announced the launch of Davids Hydroxi™ Fresh Breath + Whitening Extra Bold Mint Toothpaste , a new fluoride-free formula that delivers an…",
+   "doi": "",
+   "image": "https://www.dentistrytoday.com/wp-content/uploads/2026/12/Hydroxi_ExtraBoldMint_Blue_400-2048x2048.jpg",
+   "video": "",
+   "videoPoster": "",
+   "body": 1,
+   "prio": 2,
+   "crawled": 1797541877689
+  },
+  {
    "id": "nd996d65cc0ed",
    "type": "news",
    "region": "intl",
@@ -233,6 +287,39 @@
    "body": 1,
    "prio": 2,
    "crawled": 1797507563282
+  },
+  {
+   "id": "n699c2c4bfd12",
+   "type": "news",
+   "region": "intl",
+   "group": "Tin tức & thương mại",
+   "title": "AI in dental education: “Students are moving faster than their curricula”",
+   "url": "https://www.dental-tribune.com/news/ai-in-dental-education-students-are-moving-faster-than-their-curricula/",
+   "source": "Dental Tribune",
+   "date": "2026-12-17T06:15:39.000Z",
+   "summary": "As artificial intelligence (AI) is becoming increasingly prevalent in dentistry, questions are arising about whether dental education is adequately preparing students to use the technology responsibly. In a project involving 86 survey respondents and student focus groups, Dr Sarima Faith Chinda, a dentist and public health academic, explored barriers to and enablers of AI literacy and digital inclusion among medical…",
+   "doi": "",
+   "image": "https://cdn.dental-tribune.com/dti/0001/56bee5e0/cmVzaXplLWNyb3Aodz0zODQwO2g9MjE2MCk6c2hhcnBlbihsZXZlbD0wKTpvdXRwdXQoZm9ybWF0PWpwZWcp/up/dt/2026/11/AI-in-dental-education_Students-are-moving-faster-than-their-curricula.jpg",
+   "video": "",
+   "videoPoster": "",
+   "body": 1,
+   "prio": 2,
+   "crawled": 1797541877689
+  },
+  {
+   "id": "n646282f5ac92",
+   "type": "news",
+   "region": "intl",
+   "group": "Tin tức & thương mại",
+   "title": "Dental Groups Urge Appropriators to Protect Oral Health, Training, and Research Funds",
+   "url": "https://www.dentaltown.com/news/details/15676/dental-groups-urge-appropriators-to-protect-oral-health-training-and-research-funds",
+   "source": "Dentaltown",
+   "date": "2026-12-17T00:00:00.000Z",
+   "summary": "The ADA and three dental groups urged Congress to fund the CDC Division of Oral Health, Title VII dental training, and NIDCR in the final fiscal 2027 bill.",
+   "image": "https://prod.cdn.dentaltown.com/images/dentaltown/pressreleases/b250de5e-1b17-4677-a3ee-885b9baf965c.jpg",
+   "body": 1,
+   "prio": 3,
+   "crawled": 1797541877689
   },
   {
    "id": "nb922f1b3cb5d",
@@ -446,6 +533,24 @@
    "body": 1,
    "prio": 2,
    "crawled": 1797436705391
+  },
+  {
+   "id": "n319b5e703538",
+   "type": "research",
+   "region": "intl",
+   "group": "Tạp chí khoa học",
+   "title": "Semi‐Rigid Three‐Dimensional Collagen Membrane Versus Titanium Mesh in Three‐Wall Mandibular Defects: Preclinical Study",
+   "url": "https://onlinelibrary.wiley.com/doi/10.1111/cid.70206?af=R",
+   "source": "Clin Implant Dent Relat Res (Wiley)",
+   "date": "2026-12-16T06:07:11.000Z",
+   "summary": "This preclinical study compared two mixed grafts and three membrane protocols for guided bone regeneration in three-wall mandibular defects. The semi-rigid three-dimensional collagen membrane achieved greater final vertical ridge height than the collagen membrane. Buccolingual length was greater with titanium mesh combined with collagen membrane and with the semi-rigid membrane than with collagen membrane alone. No…",
+   "doi": "10.1111/cid.70206",
+   "image": "https://onlinelibrary.wiley.com/cms/asset/74641a81-18c0-40cc-b0f9-3b3603e29165/cid70206-toc-0001-m.png",
+   "video": "",
+   "videoPoster": "",
+   "body": 1,
+   "prio": 2,
+   "crawled": 1797541877689
   },
   {
    "id": "n66c2dffac145",
@@ -1106,7 +1211,8 @@
    "imageBg": "#ffffff",
    "body": 1,
    "prio": 1,
-   "crawled": 1797507563282
+   "crawled": 1797507563282,
+   "_imgTried": 1
   },
   {
    "id": "ndcb8733ee010",
@@ -10398,6 +10504,6 @@
    "crawled": 1794691573027
   }
  ],
- "updated": 1797507563282,
- "researchLast": "British Dental Journal"
+ "updated": 1797541877689,
+ "researchLast": "Clin Implant Dent Relat Res (Wiley)"
 }
