@@ -181,6 +181,93 @@
    "crawled": 1794191950461
   },
   {
+   "id": "n21a4877eab57",
+   "type": "news",
+   "region": "intl",
+   "group": "Tin tức & thương mại",
+   "title": "GDC misses fitness to practise timeliness standard for ninth successive year",
+   "url": "https://dentistry.co.uk/2026/12/18/gdc-psa-review-2026-fitness-to-practise-delays/",
+   "source": "Dentistry.co.uk",
+   "date": "2026-12-18T10:38:10.000Z",
+   "summary": "The General Dental Council (GDC) failed to meet the standard for fitness to practise timeliness for the ninth successive year, prompting the Professional Standards Authority (PSA) to write again to the health secretary about continuing delays and older open cases. The PSA’s review, covering 1 October 2025 to 30 September 2026, found that the GDC met 16 of its 18 Standards of Good Regulation, including every standard…",
+   "doi": "",
+   "image": "https://dentistry.co.uk/app/uploads/2026/12/Aligner-Dental-Dec-18-ALT-1.jpg",
+   "video": "",
+   "videoPoster": "",
+   "body": 1,
+   "prio": 2,
+   "crawled": 1797592442189
+  },
+  {
+   "id": "nc730aebaea4b",
+   "type": "news",
+   "region": "intl",
+   "group": "Tin tức & thương mại",
+   "title": "Dental practice design inspiration for 2027",
+   "url": "https://dentistry.co.uk/2026/12/18/dental-practice-design-inspiration-for-2027/",
+   "source": "Dentistry.co.uk",
+   "date": "2026-12-18T09:17:00.000Z",
+   "summary": "Katie Thomas explores how dental practice design can shape the patient experience, from a more welcoming reception to interiors built to last. Few dental practices retain the traditional white walls, clinical lighting and expanses of grey. As expectations for healthcare environments evolve, more practice owners are drawing on hospitality, residential and wellness spaces to create interiors that feel more individual…",
+   "doi": "",
+   "image": "https://dentistry.co.uk/app/uploads/2026/11/KT.jpg",
+   "video": "",
+   "videoPoster": "",
+   "body": 1,
+   "prio": 2,
+   "crawled": 1797592442189
+  },
+  {
+   "id": "nfc8b33514153",
+   "type": "news",
+   "region": "intl",
+   "group": "Tin tức & thương mại",
+   "title": "Digital endodontics: Better planning can make treatment safer and faster for patients",
+   "url": "https://www.dental-tribune.com/news/digital-endodontics-better-planning-can-make-treatment-safer-and-faster-for-patients/",
+   "source": "Dental Tribune",
+   "date": "2026-12-18T08:59:57.000Z",
+   "summary": "Dentsply Sirona brought DS World UK back to Birmingham in October for its second edition. At the event, endodontists Drs Jon Cowie and Luca Moranzoni discussed anatomically driven endodontics and how digital technologies can improve treatment planning and streamline endodontic workflows. In this interview, the two speakers explain where these technologies can add clinical value, including in case assessment, dentine…",
+   "doi": "",
+   "image": "https://cdn.dental-tribune.com/dti/0001/ae55a8d2/cmVzaXplLWNyb3Aodz04MDA7aD04MDApOnNoYXJwZW4obGV2ZWw9MCk6b3V0cHV0KGZvcm1hdD1naWYp/wp-content/themes/dt/images/dt-user.gif",
+   "video": "",
+   "videoPoster": "",
+   "body": 1,
+   "prio": 2,
+   "crawled": 1797592442189
+  },
+  {
+   "id": "nc637a2ec3669",
+   "type": "news",
+   "region": "intl",
+   "group": "Tin tức & thương mại",
+   "title": "Why the right partners make dental practice software work harder",
+   "url": "https://dentistry.co.uk/2026/12/18/why-the-right-partners-make-dental-practice-software-work-harder/",
+   "source": "Dentistry.co.uk",
+   "date": "2026-12-18T07:50:00.000Z",
+   "summary": "Dentally explains how four dental software partners can help your team follow up missed calls, manage patient recalls and track practice performance without retyping details or building reports by hand. Most practices run on a patchwork of tools. A phone system here, a messaging app there, a reporting package and a spreadsheet for everything else. Each one does its job, but none of them talk to each other, so your…",
+   "doi": "",
+   "image": "https://dentistry.co.uk/app/uploads/2026/12/dental_software_partners.jpg",
+   "video": "",
+   "videoPoster": "",
+   "body": 1,
+   "prio": 2,
+   "crawled": 1797592442189
+  },
+  {
+   "id": "n716b0e24818e",
+   "type": "news",
+   "region": "intl",
+   "group": "Tin tức & thương mại",
+   "title": "Fixed Appliances Finished Faster Than Invisalign in Adolescent Extraction RCT",
+   "url": "https://www.dentaltown.com/news/details/15681/fixed-appliances-finished-faster-than-invisalign-in-adolescent-extraction-rct",
+   "source": "Dentaltown",
+   "date": "2026-12-18T00:00:00.000Z",
+   "summary": "In a 57-patient RCT of adolescent four-premolar extraction cases, fixed appliances matched Invisalign on overall ABO scores but finished treatment faster.",
+   "image": "https://prod.cdn.dentaltown.com/images/dentaltown/pressreleases/58b6476a-0ade-463a-83e0-107431558de7.jpg",
+   "body": 1,
+   "prio": 3,
+   "crawled": 1797592442189
+  },
+  {
    "id": "nf505be401e0d",
    "type": "news",
    "region": "intl",
@@ -640,6 +727,26 @@
    "crawled": 1797436705391
   },
   {
+   "id": "n43b6ee2c7d39",
+   "type": "research",
+   "region": "intl",
+   "group": "Tạp chí khoa học",
+   "title": "Global Oral Health: A World of Challenges",
+   "url": "https://onlinelibrary.wiley.com/doi/10.1111/cdoe.70152?af=R",
+   "source": "Community Dent Oral Epidemiol (Wiley)",
+   "date": "2026-12-16T04:35:30.000Z",
+   "summary": "ABSTRACT Objectives This Special Issue aims to discuss Global Oral Health (GOH), understanding that it rests on three interconnected pillars: transnational collaboration; structural determinants of inequity; and solutions that cannot be achieved locally or by Dentistry alone. Methods Critical reading of publications in the special issue. Results Political epidemiology should occupy a central position because…",
+   "doi": "10.1111/cdoe.70152",
+   "image": "https://www.google.com/s2/favicons?sz=128&domain=onlinelibrary.wiley.com",
+   "video": "",
+   "videoPoster": "",
+   "imageKind": "logo",
+   "imageBg": "#ffffff",
+   "body": 1,
+   "prio": 2,
+   "crawled": 1797592442189
+  },
+  {
    "id": "n30d534772c86",
    "type": "news",
    "region": "intl",
@@ -886,7 +993,8 @@
    "imageBg": "#ffffff",
    "body": 1,
    "prio": 1,
-   "crawled": 1797559833709
+   "crawled": 1797559833709,
+   "_imgTried": 1
   },
   {
    "id": "n42f025821e98",
@@ -10593,6 +10701,6 @@
    "crawled": 1794691573027
   }
  ],
- "updated": 1797559833709,
- "researchLast": "Clin Oral Implants Res"
+ "updated": 1797592442189,
+ "researchLast": "Community Dent Oral Epidemiol (Wiley)"
 }
