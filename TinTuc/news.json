@@ -181,6 +181,42 @@
    "crawled": 1794191950461
   },
   {
+   "id": "nf505be401e0d",
+   "type": "news",
+   "region": "intl",
+   "group": "Tin tức & thương mại",
+   "title": "TAO Clean Unveils New Colorways for Its Sonic Toothbrushes Including a Holiday Collection",
+   "url": "https://www.dentistrytoday.com/tao-clean-unveils-new-colorways-for-its-sonic-toothbrushes-including-a-holiday-collection/",
+   "source": "Dentistry Today",
+   "date": "2026-12-17T22:27:43.000Z",
+   "summary": "Some gifts are beautiful. Others are genuinely useful. This holiday season, why not give something that does both? TAO Clean , maker of “The World’s Cleanest Toothbrush”, is introducing 5 new limited edition colorways of its UMMA Diamond Sonic Toothbrush across 2 collections: the Monochrome Collection, and the Holiday Collection, each launched last month. Both collections are available at taoclean.com. The Holiday…",
+   "doi": "",
+   "image": "https://www.dentistrytoday.com/wp-content/uploads/2026/12/Reduced_PajeVictroriaxTAOxCandyCane-5.jpg",
+   "video": "",
+   "videoPoster": "",
+   "body": 1,
+   "prio": 2,
+   "crawled": 1797559833709
+  },
+  {
+   "id": "n1f020b5dd7e5",
+   "type": "news",
+   "region": "intl",
+   "group": "Tin tức & thương mại",
+   "title": "Slate Electric Flosser Available in Three Models",
+   "url": "https://www.dentistrytoday.com/slate-electric-flosser-available-in-three-models/",
+   "source": "Dentistry Today",
+   "date": "2026-12-17T21:57:38.000Z",
+   "summary": "Dentist-invented brand Slate Flosser, widely known for its 3-in-1 flossing technology, has three different flossing products available, including the Slate Pro Electric Flosser. Slate Flosser electric flossers make flossing easy and effective. Slate Flosser was invented by a dentist and co-founded by a woman, and they are focused on making flossing easier, more consistent, and more approachable through…",
+   "doi": "",
+   "image": "https://www.dentistrytoday.com/wp-content/uploads/2026/12/reduced_white-flosser-box.jpg",
+   "video": "",
+   "videoPoster": "",
+   "body": 1,
+   "prio": 2,
+   "crawled": 1797559833709
+  },
+  {
    "id": "n11fb9a2c54e1",
    "type": "news",
    "region": "intl",
@@ -271,6 +307,24 @@
    "crawled": 1797507563282
   },
   {
+   "id": "nc038cb317a20",
+   "type": "news",
+   "region": "intl",
+   "group": "Tin tức & thương mại",
+   "title": "Tend Expands Dental Membership Plan to 33 Studios",
+   "url": "https://www.dentistrytoday.com/tend-expands-dental-membership-plan-to-33-studios/",
+   "source": "Dentistry Today",
+   "date": "2026-12-17T06:50:00.000Z",
+   "summary": "",
+   "doi": "",
+   "image": "https://www.dentistrytoday.com/wp-content/uploads/2022/05/tend.png",
+   "video": "",
+   "videoPoster": "",
+   "body": 1,
+   "prio": 2,
+   "crawled": 1797559833709
+  },
+  {
    "id": "na96300340c81",
    "type": "news",
    "region": "intl",
@@ -305,6 +359,21 @@
    "body": 1,
    "prio": 2,
    "crawled": 1797541877689
+  },
+  {
+   "id": "ne7aad85ee788",
+   "type": "news",
+   "region": "intl",
+   "group": "Tin tức & thương mại",
+   "title": "Hyaluronic Acid Rinse Beat Chlorhexidine on Peri",
+   "url": "https://www.dentaltown.com/news/details/15679/hyaluronic-acid-rinse-beat-chlorhexidine-on-peri-implant-mucositis-measures-in-rct",
+   "source": "Dentaltown",
+   "date": "2026-12-17T00:00:00.000Z",
+   "summary": "In a 60-patient RCT, hyaluronic acid mouthwash outperformed 0.20% chlorhexidine on probing depth, plaque, and bleeding as an adjunct for peri-implant mucositis.",
+   "image": "https://prod.cdn.dentaltown.com/images/dentaltown/pressreleases/17f1d2b9038f46b6964aa34b03318c3c.jpg",
+   "body": 1,
+   "prio": 3,
+   "crawled": 1797559833709
   },
   {
    "id": "n646282f5ac92",
@@ -798,6 +867,26 @@
    "body": 1,
    "prio": 3,
    "crawled": 1797463695377
+  },
+  {
+   "id": "nefbdcab6d3a7",
+   "type": "research",
+   "region": "intl",
+   "group": "Tạp chí khoa học",
+   "title": "Evaluation of Microleakage at the Implant–Abutment Interface in Two Implant‐Supported Prosthetic Configurations With Engaging and Non‐engaging Abutments: An In Vitro Study",
+   "url": "https://onlinelibrary.wiley.com/doi/10.1111/clr.70213?af=R",
+   "source": "Clin Oral Implants Res",
+   "date": "2026-12-14T11:37:06.000Z",
+   "summary": "ABSTRACT Objective To compare bacterial microleakage and dye penetration at the implant–abutment interface between two implant-supported fixed partial prosthetic configurations with engaging and non-engaging abutments. Materials and Methods Sixty titanium implants with an internal conical–hex connection were embedded in 30 PMMA blocks randomly allocated to two configurations (15 blocks each): engaging…",
+   "doi": "10.1111/clr.70213",
+   "image": "https://www.google.com/s2/favicons?sz=128&domain=onlinelibrary.wiley.com",
+   "video": "",
+   "videoPoster": "",
+   "imageKind": "logo",
+   "imageBg": "#ffffff",
+   "body": 1,
+   "prio": 1,
+   "crawled": 1797559833709
   },
   {
    "id": "n42f025821e98",
@@ -10504,6 +10593,6 @@
    "crawled": 1794691573027
   }
  ],
- "updated": 1797541877689,
- "researchLast": "Clin Implant Dent Relat Res (Wiley)"
+ "updated": 1797559833709,
+ "researchLast": "Clin Oral Implants Res"
 }
