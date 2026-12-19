@@ -347,6 +347,21 @@
    "crawled": 1797628061898
   },
   {
+   "id": "n88b3ff8401c0",
+   "type": "news",
+   "region": "intl",
+   "group": "Tin tức & thương mại",
+   "title": "Luxembourg Dentist Who May Never Have Studied Dentistry Treated About 1,900 Patients",
+   "url": "https://www.dentaltown.com/news/details/15697/luxembourg-dentist-who-may-never-have-studied-dentistry-treated-about-1900-patients",
+   "source": "Dentaltown",
+   "date": "2026-12-18T00:00:00.000Z",
+   "summary": "Prosecutors suspect a Luxembourg dentist used forged diplomas to get licensed and never finished dental school. Some 1,900 patients went to his practice.",
+   "image": "https://prod.cdn.dentaltown.com/images/dentaltown/pressreleases/d7652b10-743a-42ec-b524-73a091676037.jpg",
+   "body": 1,
+   "prio": 3,
+   "crawled": 1797676968362
+  },
+  {
    "id": "n9a69a86ffeec",
    "type": "news",
    "region": "intl",
@@ -559,7 +574,8 @@
    "imageBg": "#ffffff",
    "body": 1,
    "prio": 1,
-   "crawled": 1797645785498
+   "crawled": 1797645785498,
+   "_imgTried": 1
   },
   {
    "id": "nd996d65cc0ed",
@@ -650,6 +666,26 @@
    "body": 1,
    "prio": 2,
    "crawled": 1797541877689
+  },
+  {
+   "id": "n568ccb3b9587",
+   "type": "research",
+   "region": "intl",
+   "group": "Tạp chí khoa học",
+   "title": "Exploring the concept of superficial oral tongue carcinoma: local recurrence risk and implications for surgical management",
+   "url": "https://www.ijoms.com/article/S0901-5027(26)00536-9/fulltext?rss=yes",
+   "source": "Int J Oral Maxillofac Surg",
+   "date": "2026-12-17T00:00:00.000Z",
+   "summary": "The concept of superficial oral cancer has not been clearly defined. The aim of this study was to categorize superficial tongue cancer based on the correlation between depth of invasion and regional metastasis, and to evaluate the status of margins and recurrence risk in patients. This study included 136 patients, seen over a period over 10 years, with Tis, -1, -2 tongue cancer, which was surgically resected at the…",
+   "doi": "10.1016/j.ijom.2026.12.012",
+   "image": "https://ars.els-cdn.com/content/image/1-s2.0-S0901502726005369-gr1.jpg",
+   "video": "",
+   "videoPoster": "",
+   "imageKind": "",
+   "imageBg": "",
+   "body": 1,
+   "prio": 1,
+   "crawled": 1797676968362
   },
   {
    "id": "ne7aad85ee788",
@@ -10906,6 +10942,6 @@
    "crawled": 1794691573027
   }
  ],
- "updated": 1797645785498,
- "researchLast": "Int Endod J (Wiley)"
+ "updated": 1797676968362,
+ "researchLast": "Int J Oral Maxillofac Surg"
 }
