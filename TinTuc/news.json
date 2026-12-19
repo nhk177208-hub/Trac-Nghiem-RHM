@@ -1,6 +1,26 @@
 {
  "items": [
   {
+   "id": "nc113c61d9cd7",
+   "type": "research",
+   "region": "intl",
+   "group": "Tạp chí khoa học",
+   "title": "Regenerative endodontic procedures versus conventional endodontic retreatment for failed root canals in mature adolescent maxillary incisors: A 4-year randomized controlled trial",
+   "url": "https://www.sciencedirect.com/science/article/pii/S0300571226008870?dgcid=rss_sd_all",
+   "source": "J Dent (ScienceDirect)",
+   "date": "2027-03-01T00:00:00.000Z",
+   "summary": "Publication date: March 2027 Source: Journal of Dentistry, Volume 178 Author(s): Ahmad Abdel Hamid Elheeny, Norhan Khaled Omar Wahba, Mahmoud Ahmed Abdelmotelb, Yassmin Mohamed ElMakawi, Eman Farouk Ahmed, Kareem Mohamed Eissawy, Osama Seif-Elnasr Hussien",
+   "doi": "10.1016/j.jdent.2026.107218",
+   "image": "https://ars.els-cdn.com/content/image/1-s2.0-S0300571226008870-gr1.jpg",
+   "video": "",
+   "videoPoster": "",
+   "imageKind": "",
+   "imageBg": "",
+   "body": 1,
+   "prio": 1,
+   "crawled": 1797711319813
+  },
+  {
    "id": "n7710a05aa637",
    "type": "research",
    "region": "intl",
@@ -499,7 +519,8 @@
    "imageBg": "#ffffff",
    "body": 1,
    "prio": 1,
-   "crawled": 1797695673728
+   "crawled": 1797695673728,
+   "_imgTried": 1
   },
   {
    "id": "nf505be401e0d",
@@ -1021,6 +1042,21 @@
    "prio": 2,
    "crawled": 1797592442189,
    "_imgTried": 1
+  },
+  {
+   "id": "nd750dfe8523f",
+   "type": "news",
+   "region": "intl",
+   "group": "Tin tức & thương mại",
+   "title": "European Periodontology Group Issues First S3 Guideline for Managing Gingivitis",
+   "url": "https://www.dentaltown.com/news/details/15672/european-periodontology-group-issues-first-s3-guideline-for-managing-gingivitis",
+   "source": "Dentaltown",
+   "date": "2026-12-16T00:00:00.000Z",
+   "summary": "The EFP's first S3-level gingivitis guideline makes 15 recommendations, backing supported oral self-care and plaque removal over routine mouth rinse use.",
+   "image": "https://prod.cdn.dentaltown.com/images/dentaltown/pressreleases/8e530433-02b5-49df-b6d8-249b6d7fcd10.jpg",
+   "body": 1,
+   "prio": 3,
+   "crawled": 1797711319813
   },
   {
    "id": "n30d534772c86",
@@ -10977,6 +11013,6 @@
    "crawled": 1794691573027
   }
  ],
- "updated": 1797695673728,
- "researchLast": "J Clin Periodontol"
+ "updated": 1797711319813,
+ "researchLast": "J Dent (ScienceDirect)"
 }
