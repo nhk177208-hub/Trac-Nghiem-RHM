@@ -319,11 +319,11 @@
    "date": "2026-12-18T04:52:39.000Z",
    "summary": "Integrated cloud communications and patient engagement solution connects leading electronic health record and practice management systems to enhance the patient experience, reduce administrative workloads, and streamline front-office operations. FirstComm, a leading provider of advanced communications and managed technology services, today announced the launch of NexHealth with FirstComm AscendOne, a cloud-based…",
    "doi": "",
-   "image": "https://www.google.com/s2/favicons?sz=128&domain=www.dentistrytoday.com",
+   "image": "https://www.dentistrytoday.com/wp-content/uploads/2026/12/explorerbob-dentist-3528684_640-1.jpg",
    "video": "",
    "videoPoster": "",
-   "imageKind": "logo",
-   "imageBg": "#000000",
+   "imageKind": "",
+   "imageBg": "",
    "body": 1,
    "prio": 2,
    "crawled": 1797628061898
@@ -345,6 +345,36 @@
    "body": 1,
    "prio": 2,
    "crawled": 1797628061898
+  },
+  {
+   "id": "n9a69a86ffeec",
+   "type": "news",
+   "region": "intl",
+   "group": "Hiệp hội",
+   "title": "ADA urges centralized credentialing for Medicare Advantage provider directories",
+   "url": "https://adanews.ada.org/ada-news/2026/december/ada-urges-centralized-credentialing-for-medicare-advantage-provider-directories/",
+   "source": "ADA News",
+   "date": "2026-12-18T00:00:00.000Z",
+   "summary": "The ADA is urging CMS to implement centralized credentialing for Medicare Advantage provider directories.",
+   "image": "https://adanews.ada.org/media/zb4ly3j3/medicare-advantage.jpg",
+   "body": 1,
+   "prio": 1,
+   "crawled": 1797645785498
+  },
+  {
+   "id": "nef08c6f38aa3",
+   "type": "news",
+   "region": "intl",
+   "group": "Tin tức & thương mại",
+   "title": "Baseline Periodontal Pathogen Levels Did Not Predict Nonsurgical Therapy Success",
+   "url": "https://www.dentaltown.com/news/details/15684/baseline-periodontal-pathogen-levels-did-not-predict-nonsurgical-therapy-success",
+   "source": "Dentaltown",
+   "date": "2026-12-18T00:00:00.000Z",
+   "summary": "Intake levels of eight periodontal pathogens did not predict treatment success after nonsurgical periodontal therapy without antibiotics in 183 patients.",
+   "image": "https://prod.cdn.dentaltown.com/images/dentaltown/pressreleases/fe17baa6-b052-4a0a-ba47-04181189afad.jpg",
+   "body": 1,
+   "prio": 3,
+   "crawled": 1797645785498
   },
   {
    "id": "nd1fad331ec5e",
@@ -510,6 +540,26 @@
    "body": 1,
    "prio": 2,
    "crawled": 1797541877689
+  },
+  {
+   "id": "nd310e6e5ce8a",
+   "type": "research",
+   "region": "intl",
+   "group": "Tạp chí khoa học",
+   "title": "Stage‐Specific Regulation of Odontoblast Differentiation by C/EBPβ: Early H2A.Z‐Associated Chromatin Changes and Late‐Stage Transcriptional Activation",
+   "url": "https://onlinelibrary.wiley.com/doi/10.1111/iej.70324?af=R",
+   "source": "Int Endod J (Wiley)",
+   "date": "2026-12-17T12:20:16.000Z",
+   "summary": "ABSTRACT Aim Early chromatin opening is a defining feature of odontoblast differentiation. The epigenetic mechanisms by which basic leucine zipper transcription factors participate in this process remain unclear. This study tested the hypothesis that CCAAT/enhancer-binding protein beta (C/EBPβ) promotes odontoblast differentiation by examining the relationship between histone variant H2A.Z enrichment and chromatin…",
+   "doi": "10.1111/iej.70324",
+   "image": "https://www.google.com/s2/favicons?sz=128&domain=onlinelibrary.wiley.com",
+   "video": "",
+   "videoPoster": "",
+   "imageKind": "logo",
+   "imageBg": "#ffffff",
+   "body": 1,
+   "prio": 1,
+   "crawled": 1797645785498
   },
   {
    "id": "nd996d65cc0ed",
@@ -10856,6 +10906,6 @@
    "crawled": 1794691573027
   }
  ],
- "updated": 1797628061898,
- "researchLast": "Dental Materials (ScienceDirect)"
+ "updated": 1797645785498,
+ "researchLast": "Int Endod J (Wiley)"
 }
