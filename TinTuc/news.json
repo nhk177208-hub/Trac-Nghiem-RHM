@@ -347,6 +347,21 @@
    "crawled": 1797628061898
   },
   {
+   "id": "ncbd0a36774da",
+   "type": "news",
+   "region": "intl",
+   "group": "Tin tức & thương mại",
+   "title": "ASI Dental Specialties Adds Mobility Upgrade to GliderUltra Surgical Delivery System",
+   "url": "https://www.dentaltown.com/news/details/15696/asi-dental-specialties-adds-mobility-upgrade-to-gliderultra-surgical-delivery-system",
+   "source": "Dentaltown",
+   "date": "2026-12-18T00:00:00.000Z",
+   "summary": "ASI Dental Specialties has added redesigned angled legs and five-inch precision casters to its GliderUltra surgical delivery system, with a retrofit available for existing units.",
+   "image": "https://prod.cdn.dentaltown.com/images/dentaltown/pressreleases/b5817cb27e8c40199c0c5dccf33a89c6.jpg",
+   "body": 1,
+   "prio": 3,
+   "crawled": 1797695673728
+  },
+  {
    "id": "n88b3ff8401c0",
    "type": "news",
    "region": "intl",
@@ -465,6 +480,26 @@
    "body": 1,
    "prio": 3,
    "crawled": 1797592442189
+  },
+  {
+   "id": "nac79368f6c5f",
+   "type": "research",
+   "region": "intl",
+   "group": "Tạp chí khoa học",
+   "title": "Cross‐Sectional Associations Between Long‐Term Exposure to Ambient Air Pollution and Periodontitis: Results From the German National Cohort (NAKO)",
+   "url": "https://onlinelibrary.wiley.com/doi/10.1111/jcpe.70239?af=R",
+   "source": "J Clin Periodontol",
+   "date": "2026-12-17T23:11:34.000Z",
+   "summary": "ABSTRACT Aims To investigate the association between long-term exposure to ambient air pollution and periodontitis in adults. Materials and Methods We used cross-sectional baseline data from the population-based German National Cohort (NAKO; age 19–74). We analysed full-mouth tooth counts and self-reported items (bleeding gums during tooth brushing, presence of loose teeth) in the whole study population (Level 1; N…",
+   "doi": "10.1111/jcpe.70239",
+   "image": "https://www.google.com/s2/favicons?sz=128&domain=onlinelibrary.wiley.com",
+   "video": "",
+   "videoPoster": "",
+   "imageKind": "logo",
+   "imageBg": "#ffffff",
+   "body": 1,
+   "prio": 1,
+   "crawled": 1797695673728
   },
   {
    "id": "nf505be401e0d",
@@ -10942,6 +10977,6 @@
    "crawled": 1794691573027
   }
  ],
- "updated": 1797676968362,
- "researchLast": "Int J Oral Maxillofac Surg"
+ "updated": 1797695673728,
+ "researchLast": "J Clin Periodontol"
 }
