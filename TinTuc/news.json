@@ -221,6 +221,24 @@
    "crawled": 1794191950461
   },
   {
+   "id": "nb92544818a30",
+   "type": "research",
+   "region": "intl",
+   "group": "Tạp chí khoa học",
+   "title": "Pain Catastrophizing and Hypervigilance in Patients With Temporomandibular Disorders: A Two‐Center Cross‐Sectional Study",
+   "url": "https://onlinelibrary.wiley.com/doi/10.1111/joor.70408?af=R",
+   "source": "J Oral Rehabil (Wiley)",
+   "date": "2026-12-19T04:57:23.000Z",
+   "summary": "Pain hypervigilance and catastrophizing were both higher in patients with temporomandibular disorders (TMD) than in controls, but only catastrophizing differentiated painful from non-painful TMD. Neither construct was linked to a specific diagnosis, and the clinical value of assessing them remains to be established. ABSTRACT Background Pain catastrophizing and hypervigilance may contribute to temporomandibular…",
+   "doi": "10.1111/joor.70408",
+   "image": "https://onlinelibrary.wiley.com/cms/asset/1e4cde63-3fb1-41a7-9be7-1a3362b3bffe/joor70408-toc-0001-m.png",
+   "video": "",
+   "videoPoster": "",
+   "body": 1,
+   "prio": 2,
+   "crawled": 1797798981220
+  },
+  {
    "id": "n67098996ab97",
    "type": "news",
    "region": "intl",
@@ -1324,6 +1342,21 @@
    "body": 1,
    "prio": 2,
    "crawled": 1797323962483
+  },
+  {
+   "id": "n0a3d4a5d80f4",
+   "type": "news",
+   "region": "intl",
+   "group": "Tin tức & thương mại",
+   "title": "3DDX Launches AI Implant Planning Service With Dentist Review",
+   "url": "https://www.dentaltown.com/news/details/15664/3ddx-launches-ai-implant-planning-service-with-dentist-review",
+   "source": "Dentaltown",
+   "date": "2026-12-15T00:00:00.000Z",
+   "summary": "3DDX has launched 3DDX AI Planning, an implant planning service that pairs AI-generated plans with review by in-house dentists.",
+   "image": "https://prod.cdn.dentaltown.com/images/dentaltown/pressreleases/29f04555e33e42749c268602beff7c92.jpg",
+   "body": 1,
+   "prio": 3,
+   "crawled": 1797798981220
   },
   {
    "id": "n34263950c8b6",
@@ -11119,6 +11152,6 @@
    "crawled": 1794691573027
   }
  ],
- "updated": 1797782859536,
- "researchLast": "J Oral Maxillofac Surg (ScienceDirect)"
+ "updated": 1797798981220,
+ "researchLast": "J Oral Rehabil (Wiley)"
 }
