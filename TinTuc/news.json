@@ -346,7 +346,8 @@
    "imageBg": "#ffffff",
    "body": 1,
    "prio": 1,
-   "crawled": 1797731608680
+   "crawled": 1797731608680,
+   "_imgTried": 1
   },
   {
    "id": "n4321a1eeff37",
@@ -1064,6 +1065,21 @@
    "_imgTried": 1
   },
   {
+   "id": "ncfee30c6b154",
+   "type": "news",
+   "region": "intl",
+   "group": "Tin tức & thương mại",
+   "title": "New York Law Will Let Certified Hygienists Administer Block Anesthesia in 2027",
+   "url": "https://www.dentaltown.com/news/details/15669/new-york-law-will-let-certified-hygienists-administer-block-anesthesia-in-2027",
+   "source": "Dentaltown",
+   "date": "2026-12-16T00:00:00.000Z",
+   "summary": "New York will let hygienists with a new certificate give local block anesthesia under a dentist’s personal supervision once the law takes effect Nov. 20, 2027.",
+   "image": "https://prod.cdn.dentaltown.com/images/dentaltown/pressreleases/30a13c96-3fa2-4bfe-88a7-28ac94b87b29.jpg",
+   "body": 1,
+   "prio": 3,
+   "crawled": 1797763665961
+  },
+  {
    "id": "n98a3ceab1781",
    "type": "news",
    "region": "intl",
@@ -1288,6 +1304,26 @@
    "body": 1,
    "prio": 2,
    "crawled": 1797323962483
+  },
+  {
+   "id": "nd8ca016b3ee7",
+   "type": "research",
+   "region": "intl",
+   "group": "Tạp chí khoa học",
+   "title": "Digital Volumetric Assessment of Residual Tooth Structure as a Predictor of Restoration and Tooth Survival in Endodontically Treated Posterior Teeth: A 6-Year Longitudinal Study",
+   "url": "https://www.jendodon.com/article/S0099-2399(26)00673-4/fulltext?rss=yes",
+   "source": "J Endodontics (JOE)",
+   "date": "2026-12-15T00:00:00.000Z",
+   "summary": "To evaluate the association between residual tooth structure and the survival of endodontically treated posterior teeth and their nanohybrid ceramic-resin CAD/CAM restorations (Cerasmart, GC Europe) using intraoral scanner-based volumetric assessment.",
+   "doi": "10.1016/j.joen.2026.12.005",
+   "image": "https://ars.els-cdn.com/content/image/1-s2.0-S0099239926006734-gr1.jpg",
+   "video": "",
+   "videoPoster": "",
+   "imageKind": "",
+   "imageBg": "",
+   "body": 1,
+   "prio": 1,
+   "crawled": 1797763665961
   },
   {
    "id": "n24c18aa052b4",
@@ -11048,6 +11084,6 @@
    "crawled": 1794691573027
   }
  ],
- "updated": 1797731608680,
- "researchLast": "J Dent Res (JDR)"
+ "updated": 1797763665961,
+ "researchLast": "J Endodontics (JOE)"
 }
