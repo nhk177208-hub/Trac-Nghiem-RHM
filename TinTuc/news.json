@@ -329,6 +329,26 @@
    "crawled": 1797628061898
   },
   {
+   "id": "n88fb2d7cec7a",
+   "type": "research",
+   "region": "intl",
+   "group": "Tạp chí khoa học",
+   "title": "Periodontitis Accelerates Skeletal Muscle Aging in Mice",
+   "url": "https://journals.sagepub.com/doi/abs/10.1177/00220345261510715?ai=2b4&mi=ehikzz&af=R",
+   "source": "J Dent Res (JDR)",
+   "date": "2026-12-18T05:28:29.000Z",
+   "summary": "Journal of Dental Research, Ahead of Print. Biological aging drives progressive skeletal muscle dysfunction, and middle age represents a vulnerable window where elevated inflammatory stress accelerates muscular deterioration. Periodontitis, a prevalent systemic inflammatory disorder, is ...",
+   "doi": "10.1177/00220345261510715",
+   "image": "https://www.google.com/s2/favicons?sz=128&domain=journals.sagepub.com",
+   "video": "",
+   "videoPoster": "",
+   "imageKind": "logo",
+   "imageBg": "#ffffff",
+   "body": 1,
+   "prio": 1,
+   "crawled": 1797731608680
+  },
+  {
    "id": "n4321a1eeff37",
    "type": "news",
    "region": "intl",
@@ -1042,6 +1062,21 @@
    "prio": 2,
    "crawled": 1797592442189,
    "_imgTried": 1
+  },
+  {
+   "id": "n98a3ceab1781",
+   "type": "news",
+   "region": "intl",
+   "group": "Tin tức & thương mại",
+   "title": "Surgical Guides Raised Residents' Miniscrew Success to 84.5% vs. 68.3% in RCT",
+   "url": "https://www.dentaltown.com/news/details/15675/surgical-guides-raised-residents-miniscrew-success-to-845-vs-683-in-rct",
+   "source": "Dentaltown",
+   "date": "2026-12-16T00:00:00.000Z",
+   "summary": "Orthodontic residents using in-office 3D-printed surgical guides had 84.5% miniscrew success at 6 months vs. 68.3% with freehand placement in a 60-patient RCT.",
+   "image": "https://prod.cdn.dentaltown.com/images/dentaltown/pressreleases/09fc854b-d8c2-4154-a0b7-8887975d89c8.jpg",
+   "body": 1,
+   "prio": 3,
+   "crawled": 1797731608680
   },
   {
    "id": "nd750dfe8523f",
@@ -11013,6 +11048,6 @@
    "crawled": 1794691573027
   }
  ],
- "updated": 1797711319813,
- "researchLast": "J Dent (ScienceDirect)"
+ "updated": 1797731608680,
+ "researchLast": "J Dent Res (JDR)"
 }
