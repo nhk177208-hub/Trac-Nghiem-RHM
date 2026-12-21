@@ -221,6 +221,78 @@
    "crawled": 1794191950461
   },
   {
+   "id": "ne6052aa54b50",
+   "type": "news",
+   "region": "intl",
+   "group": "Tin tức & thương mại",
+   "title": "Dr. Bob Unflavored Toothpaste Provides a Calm Clean",
+   "url": "https://www.dentistrytoday.com/dr-bob-unflavored-toothpaste-provides-a-calm-clean/",
+   "source": "Dentistry Today",
+   "date": "2026-12-21T20:39:56.000Z",
+   "summary": "Sensory-friendly fluoride toothpaste was developed by a board-certified pediatric dentist. Dr. Christopher Bob is a pediatric dentist in South Miami. He couldn’t find a toothpaste that his patients with sensory sensitivities could tolerate, so he made his own, Dr. Bob Toothpaste. It’s unflavored, fragrance-free, and SLS-free, and it contains fluoride and xylitol. The product has grown almost entirely by word of…",
+   "doi": "",
+   "image": "https://www.dentistrytoday.com/wp-content/uploads/2026/12/Dr.-Bobs.png",
+   "video": "",
+   "videoPoster": "",
+   "body": 1,
+   "prio": 2,
+   "crawled": 1797896120047
+  },
+  {
+   "id": "nd62c134c17e5",
+   "type": "news",
+   "region": "intl",
+   "group": "Tin tức & thương mại",
+   "title": "How We Earn Trust Back",
+   "url": "https://www.dentistrytoday.com/how-we-earn-trust-back/",
+   "source": "Dentistry Today",
+   "date": "2026-12-21T15:22:32.000Z",
+   "summary": "Part 3 of a Series on Rebuilding Trust in Dentistry This is Part 3 of our series exploring the erosion of trust in healthcare, the patient experience, and how dental professionals can rebuild meaningful relationships with their patients. Read the previous installments: CLICK HERE FOR PART 1 CLICK HERE FOR PART 2 How We Earn Trust Back Written by: Alan Stern, DDS We’ve talked about the erosion of trust in healthcare.…",
+   "doi": "",
+   "image": "https://www.dentistrytoday.com/wp-content/uploads/2026/12/shutterstock_1219870012.jpg",
+   "video": "",
+   "videoPoster": "",
+   "body": 1,
+   "prio": 2,
+   "crawled": 1797896120047
+  },
+  {
+   "id": "n6ec294a66e29",
+   "type": "news",
+   "region": "intl",
+   "group": "Tin tức & thương mại",
+   "title": "Dentist erased for practice Christmas party harassment",
+   "url": "https://dentistry.co.uk/2026/12/21/dentist-erased-for-practice-christmas-party-harassment/",
+   "source": "Dentistry.co.uk",
+   "date": "2026-12-21T15:07:18.000Z",
+   "summary": "A dentist has been erased from the General Dental Council (GDC) register after harassment of junior colleagues at a staff Christmas party left them feeling ‘disgusted, violated and uncomfortable’. At a December 2023 Christmas party for a practice in Warwickshire, the dentist in question behaved in an increasingly inappropriate manner towards his colleagues throughout the night. They described sexual comments…",
+   "doi": "",
+   "image": "https://dentistry.co.uk/app/uploads/2026/12/christmas_party_harasmment.jpg",
+   "video": "",
+   "videoPoster": "",
+   "body": 1,
+   "prio": 2,
+   "crawled": 1797896120047
+  },
+  {
+   "id": "n354ab992f270",
+   "type": "news",
+   "region": "intl",
+   "group": "Tin tức & thương mại",
+   "title": "Andau Medical and IDS Spa Partnership Brings BlancOne’s Innovative Whitening System to the U.S.",
+   "url": "https://www.dentistrytoday.com/andau-medical-and-ids-spa-partnership-brings-blancones-innovative-whitening-system-to-the-u-s/",
+   "source": "Dentistry Today",
+   "date": "2026-12-21T15:06:09.000Z",
+   "summary": "BlancOne Click+ introduces a simple 10-minute whitening experience designed to integrate into existing hygiene appointments, helping dental practices create new revenue opportunities. BlancOne’s innovative professional whitening technology is now available through Andau Medical Inc., and the fast whitening system is designed to transform how dental practices deliver whitening to patients and to generate new revenue…",
+   "doi": "",
+   "image": "https://www.dentistrytoday.com/wp-content/uploads/2026/12/ReducedAndau.png",
+   "video": "",
+   "videoPoster": "",
+   "body": 1,
+   "prio": 2,
+   "crawled": 1797896120047
+  },
+  {
    "id": "n0b8c0d0b0268",
    "type": "news",
    "region": "intl",
@@ -309,6 +381,21 @@
    "body": 1,
    "prio": 2,
    "crawled": 1797857777818
+  },
+  {
+   "id": "n99a3a0f4d713",
+   "type": "news",
+   "region": "intl",
+   "group": "Tin tức & thương mại",
+   "title": "Periodontal Salivary Microbe Ratio Linked to Higher Prediabetes Prevalence",
+   "url": "https://www.dentaltown.com/news/details/15686/periodontal-salivary-microbe-ratio-linked-to-higher-prediabetes-prevalence",
+   "source": "Dentaltown",
+   "date": "2026-12-21T00:00:00.000Z",
+   "summary": "In NHANES data, a saliva-based microbial indicator of periodontitis was tied to 11% higher prediabetes prevalence per unit in U.S. adults without diabetes.",
+   "image": "https://prod.cdn.dentaltown.com/images/dentaltown/pressreleases/6b23c7a0-63e2-4dd1-ab87-15a64d6ed5ac.jpg",
+   "body": 1,
+   "prio": 3,
+   "crawled": 1797896120047
   },
   {
    "id": "n48a3b7a6df0e",
@@ -550,6 +637,26 @@
    "prio": 1,
    "crawled": 1797818535972,
    "_imgTried": 1
+  },
+  {
+   "id": "n0d15cb6b3ddb",
+   "type": "research",
+   "region": "intl",
+   "group": "Tạp chí khoa học",
+   "title": "Inviting Translational Consideration of the Molar-Incisor Hypomineralization Literacy Dilemma",
+   "url": "https://jada.ada.org/article/S0002-8177(26)00779-8/fulltext?rss=yes",
+   "source": "JADA",
+   "date": "2026-12-18T00:00:00.000Z",
+   "summary": "The JADA article titled “Global Survey of Dentists’ Knowledge, Diagnostic Confidence, and Management of Molar Incisor Hypomineralization” (Baraka M, Sabbagh H, Al-Batayneh O, et al. JADA. 2026;157[12]:1435-1451. doi:10.1016/j.adaj.2026.03.030) is praiseworthy for its strong attention to standardization and social good. We write to applaud all those concerned in the preparation and publication of this timely article,…",
+   "doi": "10.1016/j.adaj.2026.10.024",
+   "image": "https://www.google.com/s2/favicons?sz=128&domain=jada.ada.org",
+   "video": "",
+   "videoPoster": "",
+   "imageKind": "logo",
+   "imageBg": "#ffffff",
+   "body": 1,
+   "prio": 1,
+   "crawled": 1797896120047
   },
   {
    "id": "ncbd0a36774da",
@@ -11313,6 +11420,6 @@
    "crawled": 1794691573027
   }
  ],
- "updated": 1797857777818,
- "researchLast": "J Prosthet Dent (JPD)"
+ "updated": 1797896120047,
+ "researchLast": "JADA"
 }
