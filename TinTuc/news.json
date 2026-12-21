@@ -406,6 +406,26 @@
    "crawled": 1797628061898
   },
   {
+   "id": "ndb48b7f86d43",
+   "type": "research",
+   "region": "intl",
+   "group": "Tạp chí khoa học",
+   "title": "Antibiotic prescription patterns after soft‐tissue grafting around teeth and implants: A survey study of periodontists",
+   "url": "https://aap.onlinelibrary.wiley.com/doi/10.1002/jper.70236?af=R",
+   "source": "J Periodontol (Wiley)",
+   "date": "2026-12-18T02:34:36.000Z",
+   "summary": "Abstract Background There is no established consensus on antibiotic use for soft-tissue grafting (STG) around teeth and implants. This survey aimed to investigate antibiotic prescription patterns among periodontists performing STG, identify factors influencing these patterns, and assess practitioners' willingness to follow evidence-based guidelines. Methods A total of 292 practicing periodontists in North America…",
+   "doi": "10.1002/jper.70236",
+   "image": "https://www.google.com/s2/favicons?sz=128&domain=aap.onlinelibrary.wiley.com",
+   "video": "",
+   "videoPoster": "",
+   "imageKind": "logo",
+   "imageBg": "#ffffff",
+   "body": 1,
+   "prio": 1,
+   "crawled": 1797818535972
+  },
+  {
    "id": "ncbd0a36774da",
    "type": "news",
    "region": "intl",
@@ -1594,6 +1614,21 @@
    "prio": 2,
    "crawled": 1797323962483,
    "_imgTried": 1
+  },
+  {
+   "id": "n6bf27c92451b",
+   "type": "news",
+   "region": "intl",
+   "group": "Tin tức & thương mại",
+   "title": "Missing Howard Dental Student Was Hit by a Car, Then Spent Two Days as a John Doe",
+   "url": "https://www.dentaltown.com/news/details/15651/missing-howard-dental-student-was-hit-by-a-car-then-spent-two-days-as-a-john-doe",
+   "source": "Dentaltown",
+   "date": "2026-12-14T00:00:00.000Z",
+   "summary": "A Howard dental student vanished before a fellowship trip to India. He'd been hit by a car and lay unidentified in a D.C. hospital while classmates searched.",
+   "image": "https://prod.cdn.dentaltown.com/images/dentaltown/pressreleases/eba06e39-789c-4ff8-aac4-23cdb4ffeeac.jpg",
+   "body": 1,
+   "prio": 3,
+   "crawled": 1797818535972
   },
   {
    "id": "ne87b934a4bc7",
@@ -11152,6 +11187,6 @@
    "crawled": 1794691573027
   }
  ],
- "updated": 1797798981220,
- "researchLast": "J Oral Rehabil (Wiley)"
+ "updated": 1797818535972,
+ "researchLast": "J Periodontol (Wiley)"
 }
