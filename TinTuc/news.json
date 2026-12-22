@@ -221,6 +221,21 @@
    "crawled": 1794191950461
   },
   {
+   "id": "n7e5e3559c79b",
+   "type": "news",
+   "region": "intl",
+   "group": "Tin tức & thương mại",
+   "title": "Detectable Lingual Bone Fell on Lower Incisors After Premolar",
+   "url": "https://www.dentaltown.com/news/details/15692/detectable-lingual-bone-fell-on-lower-incisors-after-premolar-extraction-orthodontics",
+   "source": "Dentaltown",
+   "date": "2026-12-22T00:00:00.000Z",
+   "summary": "A CBCT study of 141 adolescents found reduced detectable bone on the lingual side of lower incisors after orthodontic treatment with premolar extractions.",
+   "image": "https://prod.cdn.dentaltown.com/images/dentaltown/pressreleases/080e7b0c-f60a-4761-a352-208a01b217e6.jpg",
+   "body": 1,
+   "prio": 3,
+   "crawled": 1797943103682
+  },
+  {
    "id": "ne6052aa54b50",
    "type": "news",
    "region": "intl",
@@ -291,6 +306,42 @@
    "body": 1,
    "prio": 2,
    "crawled": 1797896120047
+  },
+  {
+   "id": "n170481930568",
+   "type": "news",
+   "region": "intl",
+   "group": "Tin tức & thương mại",
+   "title": "Parkell Introduces Predicta Sealant for Newly Erupted Molars",
+   "url": "https://www.dentistrytoday.com/parkell-introduces-predicta-sealant-for-newly-erupted-molars/",
+   "source": "Dentistry Today",
+   "date": "2026-12-21T15:04:22.000Z",
+   "summary": "Parkell , a recognized global leader in dental materials and equipment manufacturing for over 75 years, proudly announces the launch of the new Predicta® Sealant, an innovative advancement in preventive and restorative dentistry designed to help dental professionals protect vulnerable, newly erupted molars from the very beginning. Deep pits and fissures in newly erupted molars create an immediate risk to a child’s…",
+   "doi": "",
+   "image": "https://www.dentistrytoday.com/wp-content/uploads/2026/12/S650_media_01.jpg",
+   "video": "",
+   "videoPoster": "",
+   "body": 1,
+   "prio": 2,
+   "crawled": 1797943103682
+  },
+  {
+   "id": "n991ac56a0c2b",
+   "type": "news",
+   "region": "intl",
+   "group": "Tin tức & thương mại",
+   "title": "Dentsply Sirona Supports Dental Care Initiative in Brazil",
+   "url": "https://www.dentistrytoday.com/dentsply-sirona-supports-dental-care-initiative-in-brazil/",
+   "source": "Dentistry Today",
+   "date": "2026-12-21T14:45:09.000Z",
+   "summary": "Long-term partnership with NGO Project 32 reinforces the company’s commitment to improving oral health and supporting underserved communities. Dentsply Sirona, the world’s largest diversified manufacturer of professional dental products and technologies, reinforced its commitment to expanding access to oral healthcare through its support of Natal Sem Dor (Christmas Without Pain) , an initiative organized by the…",
+   "doi": "",
+   "image": "https://www.dentistrytoday.com/wp-content/uploads/2026/12/Christmas-without-pain-2026-1-2048x1536.jpg",
+   "video": "",
+   "videoPoster": "",
+   "body": 1,
+   "prio": 2,
+   "crawled": 1797943103682
   },
   {
    "id": "n0b8c0d0b0268",
@@ -431,6 +482,42 @@
    "body": 1,
    "prio": 1,
    "crawled": 1797857777818
+  },
+  {
+   "id": "n3baa2daa0a71",
+   "type": "news",
+   "region": "vn",
+   "group": "Bệnh viện",
+   "title": "NÂNG CAO NĂNG LỰC KHÁM, CHỮA BỆNH RĂNG HÀM MẶT VÀ DỰ PHÒNG RĂNG MIỆNG CỘNG ĐỒNG",
+   "url": "https://benhvienranghammat.vn/nang-cao-nang-luc-kham-chua-benh-rang-ham-mat-va-du-phong-rang-mieng-cong-dong/",
+   "source": "BV RHM Trung ương TP.HCM",
+   "date": "2026-12-20T12:42:06.000Z",
+   "summary": "Ngày 19/12, tại Đà Nẵng, Bệnh viện Răng Hàm Mặt Trung ương TP.HCM và Bệnh viện Răng Hàm Mặt Trung ương Hà Nội tổ chức Hội nghị tổng kết thực hiện Đề án “Nâng cao năng lực khám, chữa bệnh Răng Hàm Mặt và dự phòng bệnh răng miệng cộng đồng giai đoạn 2021–2030” (Đề án 5628) năm 2026, với sự chủ trì của Cục Quản lý Khám, chữa bệnh, Bộ Y tế. Phát biểu tại hội nghị, đồng chí Nguyễn Phước Lộc – Ủy viên Trung ương Đảng, Phó…",
+   "doi": "",
+   "image": "https://benhvienranghammat.vn/wp-content/uploads/2026/12/2-7.jpg",
+   "video": "",
+   "videoPoster": "",
+   "body": 1,
+   "prio": 1,
+   "crawled": 1797943103682
+  },
+  {
+   "id": "ndb0725e7136c",
+   "type": "news",
+   "region": "vn",
+   "group": "Bệnh viện",
+   "title": "NÂNG CAO CHẤT LƯỢNG VÀ AN TOÀN NGƯỜI BỆNH TRONG KHÁM, CHỮA BỆNH CHUYÊN KHOA RĂNG HÀM MẶT",
+   "url": "https://benhvienranghammat.vn/nang-cao-chat-luong-va-an-toan-nguoi-benh-trong-kham-chua-benh-chuyen-khoa-rang-ham-mat/",
+   "source": "BV RHM Trung ương TP.HCM",
+   "date": "2026-12-19T13:30:59.000Z",
+   "summary": "Ngày 18/12/2026, tại TP Đà Nẵng, Hội Răng Hàm Mặt Việt Nam, Bệnh viện Răng Hàm Mặt Trung ương Hà Nội và Bệnh viện Răng Hàm Mặt Trung ương TP.HCM tổ chức Hội nghị “Nâng cao chất lượng và an toàn người bệnh trong khám, chữa bệnh chuyên khoa Răng Hàm Mặt”, với sự chủ trì của Cục Quản lý Khám, chữa bệnh, Bộ Y tế. Hội nghị thu hút gần 150 đại biểu là đại diện các cơ quan quản lý, Sở Y tế, lãnh đạo các cơ sở khám, chữa…",
+   "doi": "",
+   "image": "https://benhvienranghammat.vn/wp-content/uploads/2026/12/1-7.jpg",
+   "video": "",
+   "videoPoster": "",
+   "body": 1,
+   "prio": 1,
+   "crawled": 1797943103682
   },
   {
    "id": "nb92544818a30",
@@ -656,7 +743,8 @@
    "imageBg": "#ffffff",
    "body": 1,
    "prio": 1,
-   "crawled": 1797896120047
+   "crawled": 1797896120047,
+   "_imgTried": 1
   },
   {
    "id": "ncbd0a36774da",
@@ -849,6 +937,26 @@
    "body": 1,
    "prio": 2,
    "crawled": 1797559833709
+  },
+  {
+   "id": "nadca7639bfaf",
+   "type": "research",
+   "region": "intl",
+   "group": "Tạp chí khoa học",
+   "title": "Patient‐centered perspectives and feelings on peri‐implantitis and its therapy",
+   "url": "https://onlinelibrary.wiley.com/doi/10.1111/prd.70067?af=R",
+   "source": "Periodontology 2000 (Wiley)",
+   "date": "2026-12-17T21:23:27.000Z",
+   "summary": "Abstract Objectives Peri-implantitis is a common biological complication of dental implant therapy that affects peri-implant tissues as well as patients' psychological well-being and oral health-related quality of life. This review summarizes patient-centered perspectives on peri-implantitis, focusing on patient perception at diagnosis, treatment experiences, and treatment-related discomfort. Materials and Methods A…",
+   "doi": "10.1111/prd.70067",
+   "image": "https://www.google.com/s2/favicons?sz=128&domain=onlinelibrary.wiley.com",
+   "video": "",
+   "videoPoster": "",
+   "imageKind": "logo",
+   "imageBg": "#ffffff",
+   "body": 1,
+   "prio": 2,
+   "crawled": 1797943103682
   },
   {
    "id": "n11fb9a2c54e1",
@@ -11420,6 +11528,6 @@
    "crawled": 1794691573027
   }
  ],
- "updated": 1797896120047,
- "researchLast": "JADA"
+ "updated": 1797943103682,
+ "researchLast": "Periodontology 2000 (Wiley)"
 }
