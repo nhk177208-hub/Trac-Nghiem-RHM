@@ -274,7 +274,8 @@
    "imageBg": "#000000",
    "body": 1,
    "prio": 2,
-   "crawled": 1797976607552
+   "crawled": 1797976607552,
+   "_imgTried": 1
   },
   {
    "id": "ncd8b526f15df",
@@ -540,6 +541,21 @@
    "body": 1,
    "prio": 2,
    "crawled": 1797857777818
+  },
+  {
+   "id": "n36877cee641e",
+   "type": "news",
+   "region": "intl",
+   "group": "Tin tức & thương mại",
+   "title": "AI Chatbots Fabricated 15% of Orthodontic References in Seven",
+   "url": "https://www.dentaltown.com/news/details/15690/ai-chatbots-fabricated-15-of-orthodontic-references-in-seven-platform-test",
+   "source": "Dentaltown",
+   "date": "2026-12-21T00:00:00.000Z",
+   "summary": "Seven free AI platforms produced 560 orthodontic references; 15% were fabricated and only 43.2% were fully accurate, with DOI errors the most common problem.",
+   "image": "https://prod.cdn.dentaltown.com/images/dentaltown/pressreleases/15ba904fcaf84dbb964ffec065f2f055.jpg",
+   "body": 1,
+   "prio": 3,
+   "crawled": 1797995973136
   },
   {
    "id": "n99a3a0f4d713",
@@ -1231,6 +1247,26 @@
    "body": 1,
    "prio": 2,
    "crawled": 1797541877689
+  },
+  {
+   "id": "nf79bbfa370f7",
+   "type": "research",
+   "region": "intl",
+   "group": "Tạp chí khoa học",
+   "title": "Clinicians’ perspectives on measuring orthodontic treatment quality: A global survey",
+   "url": "https://www.ajodo.org/article/S0889-5406(26)00589-5/fulltext?rss=yes",
+   "source": "AJODO",
+   "date": "2026-12-17T00:00:00.000Z",
+   "summary": "Evaluation of orthodontic outcomes is important for research and for monitoring the quality of care in clinical practice. The purpose of this study was to assess the global use and perceived effectiveness of orthodontic outcome indices.",
+   "doi": "10.1016/j.ajodo.2026.11.016",
+   "image": "https://ars.els-cdn.com/content/image/1-s2.0-S0889540626005895-gr1.jpg",
+   "video": "",
+   "videoPoster": "",
+   "imageKind": "",
+   "imageBg": "",
+   "body": 1,
+   "prio": 1,
+   "crawled": 1797995973136
   },
   {
    "id": "n568ccb3b9587",
@@ -11637,6 +11673,6 @@
    "crawled": 1794691573027
   }
  ],
- "updated": 1797976607552,
- "researchLast": "PubMed"
+ "updated": 1797995973136,
+ "researchLast": "AJODO"
 }
