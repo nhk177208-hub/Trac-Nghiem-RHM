@@ -241,6 +241,78 @@
    "crawled": 1794191950461
   },
   {
+   "id": "ne37ceb35efe6",
+   "type": "news",
+   "region": "intl",
+   "group": "Tin tức & thương mại",
+   "title": "The Big Floss Dispenser Designed for Long-lasting Easy Access",
+   "url": "https://www.dentistrytoday.com/the-big-floss-dispenser-designed-for-long-lasting-easy-access/",
+   "source": "Dentistry Today",
+   "date": "2026-12-23T15:35:56.000Z",
+   "summary": "The Big Floss Dispenser from Burst can sit in cabinets or sink counters to provide easy access to a running stock of the expandable floss. The Big Floss Dispenser holds 273 yards of Expanding Floss per spool, which swells on contact with saliva to remove 2x more plaque than standard unwaxed floss, according to data on file with Burst. Its sleek countertop or medicine cabinet design keeps floss within easy reach,…",
+   "doi": "",
+   "image": "https://www.dentistrytoday.com/wp-content/uploads/2026/12/00-BlackHERO-DESKTOP_718ea354-2ea1-4c26-8aae-8b8b59dc1c56.webp",
+   "video": "",
+   "videoPoster": "",
+   "body": 1,
+   "prio": 2,
+   "crawled": 1798063106545
+  },
+  {
+   "id": "nc3c83a7c4157",
+   "type": "news",
+   "region": "intl",
+   "group": "Tin tức & thương mại",
+   "title": "AAE Wins 2026 Award for Worth Saving Campaign",
+   "url": "https://www.dentistrytoday.com/aae-wins-2026-award-for-worth-saving-campaign/",
+   "source": "Dentistry Today",
+   "date": "2026-12-23T15:21:16.000Z",
+   "summary": "AAE’s Worth Saving campaign and annual Save Your Tooth Month initiative earn national recognition for advancing public awareness of the importance of saving natural teeth The American Association of Endodontists (AAE) has been named the winner of the 2026 Association Insights CommImpact Award for Best Media Relations Campaign, recognizing its ongoing Worth Saving public awareness campaign and annual Save Your Tooth…",
+   "doi": "",
+   "image": "https://www.dentistrytoday.com/wp-content/uploads/2024/10/AAE.png",
+   "video": "",
+   "videoPoster": "",
+   "body": 1,
+   "prio": 2,
+   "crawled": 1798063106545
+  },
+  {
+   "id": "n01529ed6c6d5",
+   "type": "news",
+   "region": "intl",
+   "group": "Tin tức & thương mại",
+   "title": "Mediaplanet Launches The Future of Oral Health Campaign",
+   "url": "https://www.dentistrytoday.com/mediaplanet-launches-the-future-of-oral-health-campaign/",
+   "source": "Dentistry Today",
+   "date": "2026-12-23T15:17:21.000Z",
+   "summary": "Featuring leading dental experts, healthcare organizations, and industry innovators, the campaign explores the future of preventive oral care and the innovations transforming how we protect our health. The cover of Mediaplanet’s Future of Oral Health campaign, which was distributed nationally in the Wednesday, Dec. 23 edition of USA Today Mediaplanet is proud to announce the launch of its The Future of Oral Health…",
+   "doi": "",
+   "image": "https://www.dentistrytoday.com/wp-content/uploads/2026/12/The-cover-of-Mediaplanets-Future-of-Oral-Health-campaign-which-was-distributed-nationally.jpg",
+   "video": "",
+   "videoPoster": "",
+   "body": 1,
+   "prio": 2,
+   "crawled": 1798063106545
+  },
+  {
+   "id": "n346e142fa23f",
+   "type": "news",
+   "region": "intl",
+   "group": "Hiệp hội",
+   "title": "American Association of Endodontists Wins CommImpact Award for Best Media Relations Campaign",
+   "url": "https://newsroom.aae.org/featured-stories/american-association-of-endodontists-wins-commimpact-award-for-best-media-relations-campaign/",
+   "source": "AAE",
+   "date": "2026-12-23T14:09:00.000Z",
+   "summary": "AAE’s Worth Saving campaign and annual Save Your Tooth Month initiative earn national recognition for advancing public awareness of the importance of saving natural teeth CHICAGO – The American Association of Endodontists (AAE) has been named the winner of the 2026 Association Insights CommImpact Award for Best Media Relations Campaign, recognizing its ongoing Worth Saving public awareness campaign and annual Save…",
+   "doi": "",
+   "image": "https://newsroom.aae.org/wp-content/uploads/2026/12/WS-Color-300x128@2x.png",
+   "video": "",
+   "videoPoster": "",
+   "body": 1,
+   "prio": 1,
+   "crawled": 1798063106545
+  },
+  {
    "id": "n53fc783c95be",
    "type": "news",
    "region": "vn",
@@ -311,6 +383,21 @@
    "body": 1,
    "prio": 2,
    "crawled": 1798028094639
+  },
+  {
+   "id": "nd3f7a87bee41",
+   "type": "news",
+   "region": "intl",
+   "group": "Tin tức & thương mại",
+   "title": "Henry Schein One's 2027 Dental Trends Outlook",
+   "url": "https://www.dentaltown.com/news/details/15707/henry-schein-ones-2027-dental-trends-outlook",
+   "source": "Dentaltown",
+   "date": "2026-12-23T00:00:00.000Z",
+   "summary": "American Fork, Utah—Henry Schein One, a global leader in dental technology, today launched two editions of its 2027 Dental Trends Outlook, a data-driven report on the forces shaping dentistry. The versions take a deeper look into the data surrounding two distinct segments of dentistry: solo and multi-location. Key findings: Across segments, the top 10% of practices reach a 75% case acceptance rate, though their…",
+   "image": "https://prod.cdn.dentaltown.com/images/dentaltown/pressreleases/76e5772eb2624cf7957110c2c7723ede.jpg",
+   "body": 1,
+   "prio": 3,
+   "crawled": 1798063106545
   },
   {
    "id": "ndcd7f67cd245",
@@ -955,6 +1042,26 @@
    "prio": 1,
    "crawled": 1797818535972,
    "_imgTried": 1
+  },
+  {
+   "id": "nb119deff518a",
+   "type": "research",
+   "region": "intl",
+   "group": "Tạp chí khoa học",
+   "title": "Amalgam vs composite: a cost-consequence analysis",
+   "url": "https://www.nature.com/articles/s41415-026-0488-8",
+   "source": "British Dental Journal",
+   "date": "2026-12-18T00:00:00.000Z",
+   "summary": "British Dental Journal, Published online: 18 December 2026; doi:10.1038/s41415-026-0488-8 Amalgam vs composite: a cost-consequence analysis",
+   "doi": "10.1038/s41415-026-0488-8",
+   "image": "https://media.springernature.com/full/nature-cms/uploads/product/nature/header-86f1267ea01eccd46b530284be10585e.svg",
+   "video": "",
+   "videoPoster": "",
+   "imageKind": "logo",
+   "imageBg": "#ffffff",
+   "body": 1,
+   "prio": 1,
+   "crawled": 1798063106545
   },
   {
    "id": "n0d15cb6b3ddb",
@@ -11780,6 +11887,6 @@
    "crawled": 1794691573027
   }
  ],
- "updated": 1798028094639,
- "researchLast": "Arch Oral Biol (ScienceDirect)"
+ "updated": 1798063106545,
+ "researchLast": "British Dental Journal"
 }
