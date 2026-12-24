@@ -737,6 +737,21 @@
    "crawled": 1797857777818
   },
   {
+   "id": "nc47151befcae",
+   "type": "news",
+   "region": "intl",
+   "group": "Tin tức & thương mại",
+   "title": "orthobrain Names New COO, Board Member and Board Observer",
+   "url": "https://www.dentaltown.com/news/details/15705/orthobrain-names-new-coo-board-member-and-board-observer",
+   "source": "Dentaltown",
+   "date": "2026-12-21T00:00:00.000Z",
+   "summary": "orthobrain has named Terry Kiwala chief operating officer, added Mark Censoprano to its board of directors and named Dr. Dipesh Patel a board observer.",
+   "image": "https://prod.cdn.dentaltown.com/images/dentaltown/pressreleases/430666ed70ac465f9bf02300223f476d.jpg",
+   "body": 1,
+   "prio": 3,
+   "crawled": 1798082002834
+  },
+  {
    "id": "n36877cee641e",
    "type": "news",
    "region": "intl",
@@ -818,6 +833,26 @@
    "body": 1,
    "prio": 1,
    "crawled": 1797943103682
+  },
+  {
+   "id": "n0b6ba6b5715a",
+   "type": "research",
+   "region": "intl",
+   "group": "Tạp chí khoa học",
+   "title": "Long‐Term Outcomes of Two Narrow‐Diameter Implants: A Retrospective Study With at Least 5 Years of Follow‐Up",
+   "url": "https://onlinelibrary.wiley.com/doi/10.1111/cid.70205?af=R",
+   "source": "Clin Implant Dent Relat Res (Wiley)",
+   "date": "2026-12-20T08:00:00.000Z",
+   "summary": "ABSTRACT Objectives To evaluate and compare the long-term clinical, radiographic, esthetic, and patient-reported outcomes, as well as biological and technical complications in patients treated with two narrow-diameter implants (NDIs). Methods All patients rehabilitated with fixed dental prostheses supported by either Ø 2.9 mm (Straumann BLT implant, Roxolid, SLActive, Straumann AG, Basel, Switzerland) or Ø 3.0 mm…",
+   "doi": "10.1111/cid.70205",
+   "image": "https://www.google.com/s2/favicons?sz=128&domain=onlinelibrary.wiley.com",
+   "video": "",
+   "videoPoster": "",
+   "imageKind": "logo",
+   "imageBg": "#ffffff",
+   "body": 1,
+   "prio": 2,
+   "crawled": 1798082002834
   },
   {
    "id": "ndb0725e7136c",
@@ -1061,7 +1096,8 @@
    "imageBg": "#ffffff",
    "body": 1,
    "prio": 1,
-   "crawled": 1798063106545
+   "crawled": 1798063106545,
+   "_imgTried": 1
   },
   {
    "id": "n0d15cb6b3ddb",
@@ -11887,6 +11923,6 @@
    "crawled": 1794691573027
   }
  ],
- "updated": 1798063106545,
- "researchLast": "British Dental Journal"
+ "updated": 1798082002834,
+ "researchLast": "Clin Implant Dent Relat Res (Wiley)"
 }
