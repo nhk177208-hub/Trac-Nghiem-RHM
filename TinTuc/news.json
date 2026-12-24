@@ -241,6 +241,78 @@
    "crawled": 1794191950461
   },
   {
+   "id": "n4ddf737b2dc6",
+   "type": "news",
+   "region": "intl",
+   "group": "Tin tức & thương mại",
+   "title": "Silent Night? Hardly. What Holiday Snoring Tells Dentists About the Airway",
+   "url": "https://www.dentistrytoday.com/silent-night-hardly-what-holiday-snoring-tells-dentists-about-the-airway/",
+   "source": "Dentistry Today",
+   "date": "2026-12-24T12:00:00.000Z",
+   "summary": "By Dentistry Today Staff Nothing exposes a family’s nighttime breathing habits like a week of shared guest rooms. Here is how to separate viral airway hype from real clinical red flags when patients return to your chair this January. Nothing brings a family together over the holidays quite like thin drywall. Between the pull-out sofa and",
+   "doi": "",
+   "image": "https://www.dentistrytoday.com/wp-content/uploads/2026/12/shutterstock_341814422.jpg",
+   "video": "",
+   "videoPoster": "",
+   "body": 1,
+   "prio": 2,
+   "crawled": 1798115006850
+  },
+  {
+   "id": "nfcb723b21ef2",
+   "type": "news",
+   "region": "intl",
+   "group": "Tin tức & thương mại",
+   "title": "Perry Lowe Discusses PerioStōm and BioArmor at Premier Dental",
+   "url": "https://www.dentistrytoday.com/perry-lowe-discusses-periostom-and-bioarmor-at-premier-dental/",
+   "source": "Dentistry Today",
+   "date": "2026-12-24T11:11:00.000Z",
+   "summary": "n this episode of Speaking of Dentistry… The Editor’s Cut , Stan Goff, Senior Managing Editor of Dentistry Today , talks with Perry Lowe, CEO of Premier Dental Products Company. They discuss Premier’s exclusive U.S. distribution partnership with Forward Science for PerioStōm®, a non-drug oral wound dressing used after periodontal procedures, and Premier’s BioArmor™ antimicrobial composite technology. Watch the…",
+   "doi": "",
+   "image": "https://www.dentistrytoday.com/wp-content/uploads/2026/11/a76c497d-dda9-4e18-b098-e81a4213639b.png",
+   "video": "https://www.youtube.com/embed/qguignYxIM8?feature=oembed&enablejsapi=1",
+   "videoPoster": "https://i.ytimg.com/vi/qguignYxIM8/hqdefault.jpg",
+   "body": 1,
+   "prio": 2,
+   "crawled": 1798115006850
+  },
+  {
+   "id": "na8bb67b62a13",
+   "type": "news",
+   "region": "intl",
+   "group": "Tin tức & thương mại",
+   "title": "Burnout and mental health in dentistry: where to get help",
+   "url": "https://dentistry.co.uk/2026/12/24/mental-health-support-for-dentists/",
+   "source": "Dentistry.co.uk",
+   "date": "2026-12-24T09:32:47.000Z",
+   "summary": "What happens if you feel unable to treat patients tomorrow? Who can you speak to confidentially? And could asking for help affect your registration? Dentistry explores the support available to dental professionals, what happens when you reach out and how to approach difficult conversations at work. It’s Sunday evening. Your diary is full tomorrow, you haven’t slept properly for days and the thought of walking back…",
+   "doi": "",
+   "image": "https://dentistry.co.uk/app/uploads/2026/12/mental_health.jpg",
+   "video": "",
+   "videoPoster": "",
+   "body": 1,
+   "prio": 2,
+   "crawled": 1798115006850
+  },
+  {
+   "id": "nf1354c239dc2",
+   "type": "news",
+   "region": "intl",
+   "group": "Tin tức & thương mại",
+   "title": "Study explores links between lifestyle habits, antidepressant use and bruxism",
+   "url": "https://www.dental-tribune.com/news/study-explores-links-between-lifestyle-habits-antidepressant-use-and-bruxism/",
+   "source": "Dental Tribune",
+   "date": "2026-12-24T08:09:21.000Z",
+   "summary": "ISTANBUL, Turkey: Identifying the factors contributing to signs and symptoms potentially related to bruxism can be challenging, owing to the complex interplay between behavioural, pharmacological and psychological factors. A recent study by researchers in Turkey has examined how lifestyle habits, antidepressant use and anxiety related to individual signs and symptoms in adults without a previous diagnosis of bruxism…",
+   "doi": "",
+   "image": "https://cdn.dental-tribune.com/dti/0001/ae55a8d2/cmVzaXplLWNyb3Aodz04MDA7aD04MDApOnNoYXJwZW4obGV2ZWw9MCk6b3V0cHV0KGZvcm1hdD1naWYp/wp-content/themes/dt/images/dt-user.gif",
+   "video": "",
+   "videoPoster": "",
+   "body": 1,
+   "prio": 2,
+   "crawled": 1798115006850
+  },
+  {
    "id": "ne37ceb35efe6",
    "type": "news",
    "region": "intl",
@@ -852,7 +924,8 @@
    "imageBg": "#ffffff",
    "body": 1,
    "prio": 2,
-   "crawled": 1798082002834
+   "crawled": 1798082002834,
+   "_imgTried": 1
   },
   {
    "id": "ndb0725e7136c",
@@ -2010,6 +2083,21 @@
    "crawled": 1797397408047
   },
   {
+   "id": "n5420c0fd13f5",
+   "type": "news",
+   "region": "vn",
+   "group": "Trường đại học",
+   "title": "Ngành Kỹ thuật Phục hình răng HIU: Thông tin xét tuyển 2026",
+   "url": "https://hiu.vn/khoa/khoa-rang-ham-mat/ky-thuat-phuc-hinh-rang/",
+   "source": "ĐH Quốc tế Hồng Bàng",
+   "date": "2026-12-15T10:35:20.000Z",
+   "summary": "Ngành Kỹ Thuật Phục Hình Răng là ngành đào tạo kiến thức về phục hình răng và thẩm mỹ nha khoa hiện đại.",
+   "image": "https://hiu.vn/wp-content/uploads/2026/04/IMG_6779.jpg",
+   "body": 1,
+   "prio": 2,
+   "crawled": 1798115006850
+  },
+  {
    "id": "nd32e4d31584c",
    "type": "news",
    "region": "intl",
@@ -2064,6 +2152,21 @@
    "crawled": 1797397408047
   },
   {
+   "id": "n10ee7eb9dc9e",
+   "type": "news",
+   "region": "vn",
+   "group": "Trường đại học",
+   "title": "Xét Tuyển Đại Học",
+   "url": "https://hiu.vn/xet-tuyen-dai-hoc/",
+   "source": "ĐH Quốc tế Hồng Bàng",
+   "date": "2026-12-15T08:36:03.000Z",
+   "summary": "Xét tuyển đại học 2026 tại Trường Đại học Quốc tế Hồng Bàng: phương thức xét tuyển, ngành đào tạo, học bổng, hướng dẫn nộp hồ sơ tuyển sinh.",
+   "image": "https://hiu.vn/wp-content/uploads/2026/11/1.png",
+   "body": 1,
+   "prio": 2,
+   "crawled": 1798115006850
+  },
+  {
    "id": "na44d4aed8448",
    "type": "news",
    "region": "intl",
@@ -2098,6 +2201,21 @@
    "body": 1,
    "prio": 2,
    "crawled": 1797323962483
+  },
+  {
+   "id": "na277ab7dbba1",
+   "type": "news",
+   "region": "vn",
+   "group": "Trường đại học",
+   "title": "Ngành Răng Hàm Mặt tại HIU: Thông tin xét tuyển 2026",
+   "url": "https://hiu.vn/khoa/khoa-rang-ham-mat/nganh-rang-ham-mat/",
+   "source": "ĐH Quốc tế Hồng Bàng",
+   "date": "2026-12-15T04:38:51.000Z",
+   "summary": "Răng Hàm Mặt là ngành đào tạo bác sĩ chuyên về khám, điều trị, chăm sóc và phục hồi sức khỏe răng miệng.",
+   "image": "https://hiu.vn/wp-content/uploads/2026/05/Dinh-Bui-Bao-Chung-2-1024x640.jpg",
+   "body": 1,
+   "prio": 2,
+   "crawled": 1798115006850
   },
   {
    "id": "n0a3d4a5d80f4",
@@ -2541,6 +2659,26 @@
    "crawled": 1797065113868
   },
   {
+   "id": "n2bdae6801234",
+   "type": "research",
+   "region": "intl",
+   "group": "Tạp chí khoa học",
+   "title": "Simultaneous Alveolar Ridge Preservation and Lateral Sinus Floor Augmentation for Early Implant Placement: A Retrospective Observational CBCT Study in 20 Patients",
+   "url": "https://onlinelibrary.wiley.com/doi/10.1111/clr.70211?af=R",
+   "source": "Clin Oral Implants Res",
+   "date": "2026-12-11T12:52:47.000Z",
+   "summary": "ABSTRACT Objective To evaluate simultaneous tooth extraction, alveolar ridge preservation and lateral sinus floor augmentation in maxillary posterior sites with severely reduced residual bone height (≤ 3 mm), followed by early implant placement after 3 months. Materials and Methods This retrospective study included 20 patients requiring extraction of maxillary second premolars or molars. Following minimally…",
+   "doi": "10.1111/clr.70211",
+   "image": "https://www.google.com/s2/favicons?sz=128&domain=onlinelibrary.wiley.com",
+   "video": "",
+   "videoPoster": "",
+   "imageKind": "logo",
+   "imageBg": "#ffffff",
+   "body": 1,
+   "prio": 1,
+   "crawled": 1798115006850
+  },
+  {
    "id": "n1023a4828a62",
    "type": "news",
    "region": "intl",
@@ -2695,6 +2833,24 @@
    "body": 1,
    "prio": 2,
    "crawled": 1796990571893
+  },
+  {
+   "id": "ne21a4da61873",
+   "type": "news",
+   "region": "intl",
+   "group": "Tin tức & thương mại",
+   "title": "Read between the stars: How to use AI to find what your Google reviews say needs fixing",
+   "url": "https://www.dentistryiq.com/business-management-leadership/technology-practice-software/article/55420706/read-between-the-stars-how-to-use-ai-to-find-what-your-google-reviews-say-needs-fixing",
+   "source": "DentistryIQ",
+   "date": "2026-12-10T19:25:00.000Z",
+   "summary": "Your Google reviews hold a free practice audit. Learn how an AI review audit sorts patient feedback into themes so your dental team knows what to fix first.",
+   "doi": "",
+   "image": "https://img.dentistryiq.com/files/base/ebm/diq/image/2026/11/6b009e3d9ef464dabed4c6a9-diqguestblog_3.png?auto=format,compress&fit=fill&fill=blur&q=45&w=250&width=250",
+   "video": "",
+   "videoPoster": "",
+   "body": 1,
+   "prio": 3,
+   "crawled": 1798115006850
   },
   {
    "id": "n4fcc65cd10cd",
@@ -9395,6 +9551,23 @@
    "crawled": 1794232374934
   },
   {
+   "id": "nd26ec94b1dff",
+   "type": "news",
+   "region": "vn",
+   "group": "Trường đại học",
+   "title": "45 Ngành Đào Tạo",
+   "url": "https://hiu.vn/nganh-dao-tao-hiu/",
+   "source": "ĐH Quốc tế Hồng Bàng",
+   "date": "2026-11-09T07:58:26.000Z",
+   "summary": "Tra cứu 45 ngành đào tạo tại Trường Đại học Quốc tế Hồng Bàng: Y khoa, Dược, Điều dưỡng, Kinh tế, Công nghệ thông tin, Ngôn ngữ; hệ đại học, liên thông, sau đại học.",
+   "image": "https://hiu.vn/wp-content/uploads/2026/03/Logo.svg",
+   "imageKind": "logo",
+   "imageBg": "#ffffff",
+   "body": 1,
+   "prio": 2,
+   "crawled": 1798115006850
+  },
+  {
    "id": "n2a93bf10e61a",
    "type": "news",
    "region": "intl",
@@ -11923,6 +12096,6 @@
    "crawled": 1794691573027
   }
  ],
- "updated": 1798082002834,
- "researchLast": "Clin Implant Dent Relat Res (Wiley)"
+ "updated": 1798115006850,
+ "researchLast": "Clin Oral Implants Res"
 }
