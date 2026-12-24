@@ -241,6 +241,24 @@
    "crawled": 1794191950461
   },
   {
+   "id": "nca1778039ab2",
+   "type": "news",
+   "region": "intl",
+   "group": "Tin tức & thương mại",
+   "title": "The Dentisphere Names Travis Rodgers Co-Founder and President",
+   "url": "https://www.dentistrytoday.com/the-dentisphere-names-travis-rodgers-co-founder-and-president/",
+   "source": "Dentistry Today",
+   "date": "2026-12-24T19:33:10.000Z",
+   "summary": "Technology veteran joins CEO Alicia Dieujuste to grow the dental industry’s marketplace for events, vendors, speakers, and consultants. PHOENIX, AZ — Travis Rodgers has joined The Dentisphere as co-founder and president, it was announced on Wednesday. The Dentisphere is an online marketplace connecting dental professionals with industry events, vendors, groups, speakers, consultants, and service providers. Rodgers,…",
+   "doi": "",
+   "image": "https://www.dentistrytoday.com/wp-content/uploads/2026/12/Reduced_travis-rodgers-and-alicia-dieuj-1.png",
+   "video": "",
+   "videoPoster": "",
+   "body": 1,
+   "prio": 2,
+   "crawled": 1798149653346
+  },
+  {
    "id": "n4ddf737b2dc6",
    "type": "news",
    "region": "intl",
@@ -455,6 +473,26 @@
    "body": 1,
    "prio": 2,
    "crawled": 1798028094639
+  },
+  {
+   "id": "n42a8acfc1e6b",
+   "type": "research",
+   "region": "intl",
+   "group": "Tạp chí khoa học",
+   "title": "Exploring Factors Influencing the Oral Health of Children in Care and Care Leavers: A Qualitative Study",
+   "url": "https://onlinelibrary.wiley.com/doi/10.1111/cdoe.70153?af=R",
+   "source": "Community Dent Oral Epidemiol (Wiley)",
+   "date": "2026-12-23T04:16:05.000Z",
+   "summary": "ABSTRACT Background Care-experienced children and young people (CYP), including children in care and care leavers, are a particularly disadvantaged population group experiencing significant oral health inequalities. They have poorer oral health than their peers and greater difficulty in accessing dental services. The study aimed to explore factors influencing their oral health behaviours, dental access and dental…",
+   "doi": "10.1111/cdoe.70153",
+   "image": "https://www.google.com/s2/favicons?sz=128&domain=onlinelibrary.wiley.com",
+   "video": "",
+   "videoPoster": "",
+   "imageKind": "logo",
+   "imageBg": "#ffffff",
+   "body": 1,
+   "prio": 2,
+   "crawled": 1798149653346
   },
   {
    "id": "nd3f7a87bee41",
@@ -2091,7 +2129,7 @@
    "url": "https://hiu.vn/khoa/khoa-rang-ham-mat/ky-thuat-phuc-hinh-rang/",
    "source": "ĐH Quốc tế Hồng Bàng",
    "date": "2026-12-15T10:35:20.000Z",
-   "summary": "Ngành Kỹ Thuật Phục Hình Răng là ngành đào tạo kiến thức về phục hình răng và thẩm mỹ nha khoa hiện đại.",
+   "summary": "",
    "image": "https://hiu.vn/wp-content/uploads/2026/04/IMG_6779.jpg",
    "body": 1,
    "prio": 2,
@@ -2676,7 +2714,8 @@
    "imageBg": "#ffffff",
    "body": 1,
    "prio": 1,
-   "crawled": 1798115006850
+   "crawled": 1798115006850,
+   "_imgTried": 1
   },
   {
    "id": "n1023a4828a62",
@@ -3068,6 +3107,24 @@
    "body": 1,
    "prio": 1,
    "crawled": 1796935759149
+  },
+  {
+   "id": "n8b6f66485102",
+   "type": "news",
+   "region": "intl",
+   "group": "Tin tức & thương mại",
+   "title": "What brings kids back to the dentist? A Utah study looks at how clinics are organized",
+   "url": "https://www.dentistryiq.com/clinical/article/55424231/what-brings-kids-back-to-the-dentist-a-utah-study-looks-at-how-clinics-are-organized",
+   "source": "DentistryIQ",
+   "date": "2026-12-09T21:05:14.000Z",
+   "summary": "Integrated medical-dental care may improve pediatric dental visit retention. A University of Utah study found higher odds of follow-up dental exams when medical and dental teams shared patient records and coordinated scheduling, highlighting opportunities for stronger referrals, better care continuity, and practice growth.",
+   "doi": "",
+   "image": "https://img.dentistryiq.com/files/base/ebm/diq/image/2026/12/6b19c233fd90506e1d950477-gettyimages1499259827.png?auto=format,compress&fit=fill&fill=blur&q=45&w=250&width=250",
+   "video": "",
+   "videoPoster": "",
+   "body": 1,
+   "prio": 3,
+   "crawled": 1798149653346
   },
   {
    "id": "ne8ea799565c0",
@@ -9565,7 +9622,8 @@
    "imageBg": "#ffffff",
    "body": 1,
    "prio": 2,
-   "crawled": 1798115006850
+   "crawled": 1798115006850,
+   "_imgTried": 1
   },
   {
    "id": "n2a93bf10e61a",
@@ -12096,6 +12154,6 @@
    "crawled": 1794691573027
   }
  ],
- "updated": 1798115006850,
- "researchLast": "Clin Oral Implants Res"
+ "updated": 1798149653346,
+ "researchLast": "Community Dent Oral Epidemiol (Wiley)"
 }
