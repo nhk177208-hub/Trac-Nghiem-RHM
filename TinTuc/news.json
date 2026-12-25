@@ -494,7 +494,8 @@
    "imageBg": "#ffffff",
    "body": 1,
    "prio": 1,
-   "crawled": 1798200468973
+   "crawled": 1798200468973,
+   "_imgTried": 1
   },
   {
    "id": "n53fc783c95be",
@@ -588,6 +589,26 @@
    "prio": 2,
    "crawled": 1798149653346,
    "_imgTried": 1
+  },
+  {
+   "id": "n625acecb4867",
+   "type": "research",
+   "region": "intl",
+   "group": "Tạp chí khoa học",
+   "title": "Are in-house splints comparable to outsourced splints in reproducing planned occlusion in orthognathic surgery?",
+   "url": "https://www.ijoms.com/article/S0901-5027(26)00553-9/fulltext?rss=yes",
+   "source": "Int J Oral Maxillofac Surg",
+   "date": "2026-12-23T00:00:00.000Z",
+   "summary": "The purpose of the current study was to compare how closely in-house (IH) and outsourced (OS) splints reproduce planned occlusion in orthognathic surgery. This in vitro retrospective study included subjects who underwent orthognathic surgery at Virginia Commonwealth University between 2023 and 2024. The IH splints were made using three-dimensional (3D) printing, and OS splints were fabricated by a third-party…",
+   "doi": "10.1016/j.ijom.2026.12.013",
+   "image": "https://ars.els-cdn.com/content/image/1-s2.0-S0901502726005539-gr1.jpg",
+   "video": "",
+   "videoPoster": "",
+   "imageKind": "",
+   "imageBg": "",
+   "body": 1,
+   "prio": 1,
+   "crawled": 1798235964523
   },
   {
    "id": "nd3f7a87bee41",
@@ -4019,6 +4040,21 @@
    "body": 1,
    "prio": 1,
    "crawled": 1796662517421
+  },
+  {
+   "id": "n4a1431ef571a",
+   "type": "news",
+   "region": "intl",
+   "group": "Tin tức & thương mại",
+   "title": "Lessons Learned From Complications in Maxillary Sinus Augmentation, Part 1 by Dr. Giacomo Tarquini",
+   "url": "https://www.dentaltown.com/magazine/article/10141/lessons-learned-from-complications-in-maxillary-sinus-augmentation-part-1",
+   "source": "Dentaltown",
+   "date": "2026-12-07T00:00:00.000Z",
+   "summary": "Dr. Giacomo Tarquini revisits three sinus lift cases—a torn membrane, a late graft infection, and a migrated implant—and the clinical lessons each one taught.",
+   "image": "https://prod.cdn.dentaltown.com/images/dentaltown/magimages/1226/201097cf-848a-4975-b09c-68c368324ff1.jpg",
+   "body": 1,
+   "prio": 3,
+   "crawled": 1798235964523
   },
   {
    "id": "n58c2fc08625b",
@@ -12282,6 +12318,6 @@
    "crawled": 1794691573027
   }
  ],
- "updated": 1798200468973,
- "researchLast": "Int Endod J (Wiley)"
+ "updated": 1798235964523,
+ "researchLast": "Int J Oral Maxillofac Surg"
 }
