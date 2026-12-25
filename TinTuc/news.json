@@ -261,6 +261,60 @@
    "crawled": 1794191950461
   },
   {
+   "id": "nb2ffa17248b3",
+   "type": "news",
+   "region": "intl",
+   "group": "Tin tức & thương mại",
+   "title": "DentiMax’s Alicia Dieujuste Discusses AI and Dental Software",
+   "url": "https://www.dentistrytoday.com/dentimaxs-alicia-dieujuste-discusses-ai-and-dental-software/",
+   "source": "Dentistry Today",
+   "date": "2026-12-25T11:11:00.000Z",
+   "summary": "In this episode of Speaking of Dentistry… The Editor’s Cut , Stan Goff, Senior Managing Editor of Dentistry Today , interviews Alicia Dieujuste, Managing Director of DentiMax. They discuss her path from dental consulting and software training to leading DentiMax, the company’s cloud-based DentiMax Flow practice management software, AI-powered voice charting, insurance eligibility and claims automation, and dental…",
+   "doi": "",
+   "image": "https://i.ytimg.com/vi/wPX7X87SHrw/hqdefault.jpg",
+   "video": "https://www.youtube.com/embed/wPX7X87SHrw?feature=oembed&enablejsapi=1",
+   "videoPoster": "https://i.ytimg.com/vi/wPX7X87SHrw/hqdefault.jpg",
+   "body": 1,
+   "prio": 2,
+   "crawled": 1798200468973
+  },
+  {
+   "id": "ne4a8ff7561f3",
+   "type": "news",
+   "region": "intl",
+   "group": "Tin tức & thương mại",
+   "title": "Dynamic virtual patient in full-mouth rehabilitation: Using a 3D-printed multifunctional intra-oral device",
+   "url": "https://www.dental-tribune.com/news/dynamic-virtual-patient-in-full-mouth-rehabilitation-using-a-3d-printed-multifunctional-intra-oral-device/",
+   "source": "Dental Tribune",
+   "date": "2026-12-25T07:46:01.000Z",
+   "summary": "Digital full-mouth rehabilitation increasingly relies on multiple datasets that have traditionally been acquired and interpreted separately. 1–4 Intra-oral scans or definitive impressions register the tissue–prosthesis interface, facial scans provide an aesthetic reference, jaw relation records establish the intended maxillomandibular relationship and jaw tracking systems add patient-specific mandibular movement…",
+   "doi": "",
+   "image": "https://cdn.dental-tribune.com/dti/0001/8f773149/cmVzaXplLWNyb3Aodz0zODQwO2g9MjE2MCk6c2hhcnBlbihsZXZlbD0wKTpvdXRwdXQoZm9ybWF0PWpwZWcp/up/dt/2026/12/Dynamic-virtual-patient-in-full-mouth-rehabilitation_header-image.jpg",
+   "video": "",
+   "videoPoster": "",
+   "body": 1,
+   "prio": 2,
+   "crawled": 1798200468973
+  },
+  {
+   "id": "nc29dd5b50037",
+   "type": "news",
+   "region": "intl",
+   "group": "Tin tức & thương mại",
+   "title": "Jobley Earns G2 Recognition as Dental Hiring Grows Fivefold",
+   "url": "https://www.dentistrytoday.com/jobley-earns-g2-recognition-as-dental-hiring-grows-fivefold/",
+   "source": "Dentistry Today",
+   "date": "2026-12-25T07:03:00.000Z",
+   "summary": "Dental hires through Jobley grew more than fivefold, while the platform’s hiring success rate nearly doubled. Jobley Named a G2 Leader for Fourth Straight Quarter—and a Momentum Leader for the First Time Jobley, a hiring platform for U.S. dental and healthcare professionals, has been named a Leader in G2’s Winter 2027 Grid® Report for Job Search Sites for the fourth consecutive quarter. Jobley was also named a…",
+   "doi": "",
+   "image": "https://www.dentistrytoday.com/wp-content/uploads/2026/12/Jobley-Named-a-G2-Leader.jpg",
+   "video": "",
+   "videoPoster": "",
+   "body": 1,
+   "prio": 2,
+   "crawled": 1798200468973
+  },
+  {
    "id": "nca1778039ab2",
    "type": "news",
    "region": "intl",
@@ -421,6 +475,26 @@
    "body": 1,
    "prio": 1,
    "crawled": 1798063106545
+  },
+  {
+   "id": "n7ee64b090042",
+   "type": "research",
+   "region": "intl",
+   "group": "Tạp chí khoa học",
+   "title": "The Growing Concept Factory in Endodontics: When Ideas Outpace Evidence",
+   "url": "https://onlinelibrary.wiley.com/doi/10.1111/iej.70339?af=R",
+   "source": "Int Endod J (Wiley)",
+   "date": "2026-12-23T09:59:41.000Z",
+   "summary": "International Endodontic Journal, EarlyView.",
+   "doi": "10.1111/iej.70339",
+   "image": "https://www.google.com/s2/favicons?sz=128&domain=onlinelibrary.wiley.com",
+   "video": "",
+   "videoPoster": "",
+   "imageKind": "logo",
+   "imageBg": "#ffffff",
+   "body": 1,
+   "prio": 1,
+   "crawled": 1798200468973
   },
   {
    "id": "n53fc783c95be",
@@ -3945,6 +4019,21 @@
    "body": 1,
    "prio": 1,
    "crawled": 1796662517421
+  },
+  {
+   "id": "n58c2fc08625b",
+   "type": "news",
+   "region": "intl",
+   "group": "Tin tức & thương mại",
+   "title": "Why AI Likes Your Bad Idea by Dr. Adam White",
+   "url": "https://www.dentaltown.com/magazine/article/10143/why-ai-likes-your-bad-idea",
+   "source": "Dentaltown",
+   "date": "2026-12-07T00:00:00.000Z",
+   "summary": "Dr. Adam White explains why chatbots tend to agree with you, and how the order and framing of a prompt can steer the answer, using a D7210 coding question as the test case.",
+   "image": "https://prod.cdn.dentaltown.com/images/dentaltown/magimages/1226/2944d970-8571-4798-b8a1-422859e8ea06.jpg",
+   "body": 1,
+   "prio": 3,
+   "crawled": 1798200468973
   },
   {
    "id": "neaae96fdd485",
@@ -12193,6 +12282,6 @@
    "crawled": 1794691573027
   }
  ],
- "updated": 1798167824886,
- "researchLast": "Dental Materials (ScienceDirect)"
+ "updated": 1798200468973,
+ "researchLast": "Int Endod J (Wiley)"
 }
