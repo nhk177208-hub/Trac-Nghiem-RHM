@@ -161,6 +161,26 @@
    "crawled": 1794523486448
   },
   {
+   "id": "n7347c66ecd39",
+   "type": "research",
+   "region": "intl",
+   "group": "Tạp chí khoa học",
+   "title": "Cytotoxicity of released monomers, additives, and ions from bioactive dental liners in human dental pulp stem cells",
+   "url": "https://www.sciencedirect.com/science/article/pii/S0109564126003945?dgcid=rss_sd_all",
+   "source": "Dental Materials (ScienceDirect)",
+   "date": "2027-01-01T00:00:00.000Z",
+   "summary": "Publication date: January 2027 Source: Dental Materials, Volume 43, Issue 1 Author(s): Florian Konstantin Stangl, Karin Christine Huth, Christof Högg",
+   "doi": "10.1016/j.dental.2026.07.021",
+   "image": "https://ars.els-cdn.com/content/image/1-s2.0-S0109564126003945-gr1.jpg",
+   "video": "",
+   "videoPoster": "",
+   "imageKind": "",
+   "imageBg": "",
+   "body": 1,
+   "prio": 1,
+   "crawled": 1798167824886
+  },
+  {
    "id": "n885857faa190",
    "type": "research",
    "region": "intl",
@@ -492,7 +512,8 @@
    "imageBg": "#ffffff",
    "body": 1,
    "prio": 2,
-   "crawled": 1798149653346
+   "crawled": 1798149653346,
+   "_imgTried": 1
   },
   {
    "id": "nd3f7a87bee41",
@@ -3367,6 +3388,24 @@
    "body": 1,
    "prio": 3,
    "crawled": 1796866157146
+  },
+  {
+   "id": "n937a657a276b",
+   "type": "news",
+   "region": "intl",
+   "group": "Tin tức & thương mại",
+   "title": "Final HIPAA rule cuts the time dental practices have to respond to records requests",
+   "url": "https://www.dentistryiq.com/newsworthy/article/55423775/final-hipaa-rule-cuts-the-time-dental-practices-have-to-respond-to-records-requests",
+   "source": "DentistryIQ",
+   "date": "2026-12-08T18:00:33.000Z",
+   "summary": "A new HIPAA rule is tightening the window for patient records requests. Here’s what dental practices should review now to avoid getting caught short.",
+   "doi": "",
+   "image": "https://img.dentistryiq.com/files/base/ebm/diq/image/2026/12/6b184572d6df9b83e724248a-gettyimages650097540.png?auto=format,compress&fit=fill&fill=blur&q=45&w=250&width=250",
+   "video": "",
+   "videoPoster": "",
+   "body": 1,
+   "prio": 3,
+   "crawled": 1798167824886
   },
   {
    "id": "n308f318cbd30",
@@ -12154,6 +12193,6 @@
    "crawled": 1794691573027
   }
  ],
- "updated": 1798149653346,
- "researchLast": "Community Dent Oral Epidemiol (Wiley)"
+ "updated": 1798167824886,
+ "researchLast": "Dental Materials (ScienceDirect)"
 }
