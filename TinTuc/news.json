@@ -1,6 +1,26 @@
 {
  "items": [
   {
+   "id": "nacdea1c1ca7b",
+   "type": "research",
+   "region": "intl",
+   "group": "Tạp chí khoa học",
+   "title": "Prosthetic evaluation of two methods for determining and recording centric relation: a clinical study",
+   "url": "https://www.sciencedirect.com/science/article/pii/S0300571226009346?dgcid=rss_sd_all",
+   "source": "J Dent (ScienceDirect)",
+   "date": "2027-03-01T00:00:00.000Z",
+   "summary": "Publication date: March 2027 Source: Journal of Dentistry, Volume 178 Author(s): Ece Selen Koçar, Kıvanç Akça",
+   "doi": "10.1016/j.jdent.2026.107265",
+   "image": "https://ars.els-cdn.com/content/image/1-s2.0-S0300571226009346-gr1.jpg",
+   "video": "",
+   "videoPoster": "",
+   "imageKind": "",
+   "imageBg": "",
+   "body": 1,
+   "prio": 1,
+   "crawled": 1798285203831
+  },
+  {
    "id": "nc113c61d9cd7",
    "type": "research",
    "region": "intl",
@@ -259,6 +279,24 @@
    "body": 1,
    "prio": 2,
    "crawled": 1794191950461
+  },
+  {
+   "id": "n074a9e78b18e",
+   "type": "news",
+   "region": "intl",
+   "group": "Tin tức & thương mại",
+   "title": "Avēsis Acquired by Enduring Ventures, Names New CEO",
+   "url": "https://www.dentistrytoday.com/avesis-acquired-by-enduring-ventures-names-new-ceo/",
+   "source": "Dentistry Today",
+   "date": "2026-12-26T06:11:00.000Z",
+   "summary": "Avēsis, a vision and dental benefits company serving health plans, employers, and their members, recently announced that an affiliate of Enduring Ventures, a long-term holding company, has completed its acquisition of Avēsis. The company also announced that Lukas Ruecker has been appointed Chief Executive Officer, effective December 2026. Ruecker brings more than 15 years of leadership experience in vision benefits,…",
+   "doi": "",
+   "image": "https://www.dentistrytoday.com/wp-content/uploads/2026/12/Screenshot-2026-12-23-at-12.23.20-PM.png",
+   "video": "",
+   "videoPoster": "",
+   "body": 1,
+   "prio": 2,
+   "crawled": 1798285203831
   },
   {
    "id": "nb2ffa17248b3",
@@ -1743,7 +1781,8 @@
    "imageBg": "#ffffff",
    "body": 1,
    "prio": 1,
-   "crawled": 1798253875520
+   "crawled": 1798253875520,
+   "_imgTried": 1
   },
   {
    "id": "nf79bbfa370f7",
@@ -12353,6 +12392,6 @@
    "crawled": 1794691573027
   }
  ],
- "updated": 1798253875520,
- "researchLast": "J Clin Periodontol"
+ "updated": 1798285203831,
+ "researchLast": "J Dent (ScienceDirect)"
 }
