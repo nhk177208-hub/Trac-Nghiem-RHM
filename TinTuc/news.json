@@ -1726,6 +1726,26 @@
    "crawled": 1797541877689
   },
   {
+   "id": "n7ba35de7a7df",
+   "type": "research",
+   "region": "intl",
+   "group": "Tạp chí khoa học",
+   "title": "Childhood Famine and Late‐Life Edentulism: Effects Above 3 Percentage Points Are Unlikely, Smaller Ones Remain Possible. Reply to Biswas and Uppin",
+   "url": "https://onlinelibrary.wiley.com/doi/10.1111/jcpe.70243?af=R",
+   "source": "J Clin Periodontol",
+   "date": "2026-12-17T01:20:43.000Z",
+   "summary": "Journal of Clinical Periodontology, EarlyView.",
+   "doi": "10.1111/jcpe.70243",
+   "image": "https://www.google.com/s2/favicons?sz=128&domain=onlinelibrary.wiley.com",
+   "video": "",
+   "videoPoster": "",
+   "imageKind": "logo",
+   "imageBg": "#ffffff",
+   "body": 1,
+   "prio": 1,
+   "crawled": 1798253875520
+  },
+  {
    "id": "nf79bbfa370f7",
    "type": "research",
    "region": "intl",
@@ -4040,6 +4060,21 @@
    "body": 1,
    "prio": 1,
    "crawled": 1796662517421
+  },
+  {
+   "id": "n37556762489a",
+   "type": "news",
+   "region": "intl",
+   "group": "Tin tức & thương mại",
+   "title": "Howard Speaks: AI Dental Labs and Robotic Crown Manufacturing by Dr. Howard Farran, DDS, MBA",
+   "url": "https://www.dentaltown.com/magazine/article/10135/howard-speaks-ai-dental-labs-and-robotic-crown-manufacturing",
+   "source": "Dentaltown",
+   "date": "2026-12-07T00:00:00.000Z",
+   "summary": "Dr. Howard Farran looks at whether AI design, robotic milling, and automated labs are producing crowns that actually seat better, and why dentists should compare labs on total cost per successful case.",
+   "image": "https://prod.cdn.dentaltown.com/images/dentaltown/magimages/1226/817ce7a2-06d7-495d-a884-9fed82593d84.jpg",
+   "body": 1,
+   "prio": 3,
+   "crawled": 1798253875520
   },
   {
    "id": "n4a1431ef571a",
@@ -12318,6 +12353,6 @@
    "crawled": 1794691573027
   }
  ],
- "updated": 1798235964523,
- "researchLast": "Int J Oral Maxillofac Surg"
+ "updated": 1798253875520,
+ "researchLast": "J Clin Periodontol"
 }
