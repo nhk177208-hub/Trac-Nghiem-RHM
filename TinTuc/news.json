@@ -1764,6 +1764,26 @@
    "crawled": 1797541877689
   },
   {
+   "id": "n666e015d5b2a",
+   "type": "research",
+   "region": "intl",
+   "group": "Tạp chí khoa học",
+   "title": "TNF–NFκB Signaling and Acinar Markers in Chimeric Salivary Organoids",
+   "url": "https://journals.sagepub.com/doi/abs/10.1177/00220345261510378?ai=2b4&mi=ehikzz&af=R",
+   "source": "J Dent Res (JDR)",
+   "date": "2026-12-17T05:01:21.000Z",
+   "summary": "Journal of Dental Research, Ahead of Print. Salivary gland organoids enable long-term epithelial expansion but lack the stromal compartments that regulate epithelial differentiation in vivo, limiting the analysis of stromal–epithelial signaling. We developed chimeric salivary gland organoids (cSGOs)...",
+   "doi": "10.1177/00220345261510378",
+   "image": "https://www.google.com/s2/favicons?sz=128&domain=journals.sagepub.com",
+   "video": "",
+   "videoPoster": "",
+   "imageKind": "logo",
+   "imageBg": "#ffffff",
+   "body": 1,
+   "prio": 1,
+   "crawled": 1798318305209
+  },
+  {
    "id": "n7ba35de7a7df",
    "type": "research",
    "region": "intl",
@@ -12392,6 +12412,6 @@
    "crawled": 1794691573027
   }
  ],
- "updated": 1798285203831,
- "researchLast": "J Dent (ScienceDirect)"
+ "updated": 1798318305209,
+ "researchLast": "J Dent Res (JDR)"
 }
