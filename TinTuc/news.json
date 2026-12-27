@@ -299,6 +299,26 @@
    "crawled": 1798285203831
   },
   {
+   "id": "n9c4521d045b3",
+   "type": "research",
+   "region": "intl",
+   "group": "Tạp chí khoa học",
+   "title": "Apical Periodontitis Burden in Rheumatoid Arthritis Across Alveolar Bone Loss and Serological Phenotypes: A Cross-sectional Study with Osteoarthritis Controls",
+   "url": "https://www.jendodon.com/article/S0099-2399(26)00682-5/fulltext?rss=yes",
+   "source": "J Endodontics (JOE)",
+   "date": "2026-12-26T00:00:00.000Z",
+   "summary": "Rheumatoid arthritis (RA) is immunologically heterogeneous and may influence host responses to periapical infection. We evaluated apical periodontitis (AP) burden in RA using osteoarthritis (OA) controls and examined variation across alveolar bone loss (ABL) and serological phenotypes.",
+   "doi": "10.1016/j.joen.2026.12.008",
+   "image": "https://ars.els-cdn.com/content/image/1-s2.0-S0099239926006825-gr1.jpg",
+   "video": "",
+   "videoPoster": "",
+   "imageKind": "",
+   "imageBg": "",
+   "body": 1,
+   "prio": 1,
+   "crawled": 1798338661154
+  },
+  {
    "id": "nb2ffa17248b3",
    "type": "news",
    "region": "intl",
@@ -1781,7 +1801,8 @@
    "imageBg": "#ffffff",
    "body": 1,
    "prio": 1,
-   "crawled": 1798318305209
+   "crawled": 1798318305209,
+   "_imgTried": 1
   },
   {
    "id": "n7ba35de7a7df",
@@ -12412,6 +12433,6 @@
    "crawled": 1794691573027
   }
  ],
- "updated": 1798318305209,
- "researchLast": "J Dent Res (JDR)"
+ "updated": 1798338661154,
+ "researchLast": "J Endodontics (JOE)"
 }
