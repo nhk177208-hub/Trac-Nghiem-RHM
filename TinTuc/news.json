@@ -317,6 +317,24 @@
    "crawled": 1798285203831
   },
   {
+   "id": "n85bafd2089df",
+   "type": "research",
+   "region": "intl",
+   "group": "Tạp chí khoa học",
+   "title": "Oral Health–Related Quality of Life in Older Adults Using Dental Prostheses: Associations With Prosthesis Type, Chewing Function, Appetite and Gastrointestinal Symptoms",
+   "url": "https://onlinelibrary.wiley.com/doi/10.1111/joor.70416?af=R",
+   "source": "J Oral Rehabil (Wiley)",
+   "date": "2026-12-26T04:10:09.000Z",
+   "summary": "Among 283 adults aged 60 years and older using dental prostheses, better self-reported chewing function and appetite were associated with lower OHIP-14 scores, whereas greater gastrointestinal symptom burden was associated with higher scores. The fully adjusted model explained 41.2% of the variance in OHIP-14 scores. Prosthesis-group estimates were imprecise and the cross-sectional design does not establish…",
+   "doi": "10.1111/joor.70416",
+   "image": "https://onlinelibrary.wiley.com/cms/asset/c8627ee7-c417-4379-995a-1ecb93308863/joor70416-toc-0001-m.png",
+   "video": "",
+   "videoPoster": "",
+   "body": 1,
+   "prio": 2,
+   "crawled": 1798406828436
+  },
+  {
    "id": "n9c4521d045b3",
    "type": "research",
    "region": "intl",
@@ -12471,6 +12489,6 @@
    "crawled": 1794691573027
   }
  ],
- "updated": 1798372017669,
- "researchLast": "J Oral Maxillofac Surg (ScienceDirect)"
+ "updated": 1798406828436,
+ "researchLast": "J Oral Rehabil (Wiley)"
 }
