@@ -317,6 +317,26 @@
    "crawled": 1798285203831
   },
   {
+   "id": "n62bf8454c09c",
+   "type": "research",
+   "region": "intl",
+   "group": "Tạp chí khoa học",
+   "title": "Educational approaches to teach the 2017 periodontal classification to dental healthcare professionals: A scoping review",
+   "url": "https://aap.onlinelibrary.wiley.com/doi/10.1002/jper.70180?af=R",
+   "source": "J Periodontol (Wiley)",
+   "date": "2026-12-26T05:55:19.000Z",
+   "summary": "Abstract Background Diagnostic errors are a major concern, particularly when long-standing diagnostic criteria are updated. Following the 2017 World Workshop on the Classification of Periodontal and Peri-implant Diseases and Conditions, a new classification was released in 2018. Subsequently, the dental community initiated steps to teach the updated classification to dental healthcare professionals. This scoping…",
+   "doi": "10.1002/jper.70180",
+   "image": "https://www.google.com/s2/favicons?sz=128&domain=aap.onlinelibrary.wiley.com",
+   "video": "",
+   "videoPoster": "",
+   "imageKind": "logo",
+   "imageBg": "#ffffff",
+   "body": 1,
+   "prio": 1,
+   "crawled": 1798426265308
+  },
+  {
    "id": "n85bafd2089df",
    "type": "research",
    "region": "intl",
@@ -12489,6 +12509,6 @@
    "crawled": 1794691573027
   }
  ],
- "updated": 1798406828436,
- "researchLast": "J Oral Rehabil (Wiley)"
+ "updated": 1798426265308,
+ "researchLast": "J Periodontol (Wiley)"
 }
