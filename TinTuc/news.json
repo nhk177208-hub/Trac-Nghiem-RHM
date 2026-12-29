@@ -903,6 +903,21 @@
    "_imgTried": 1
   },
   {
+   "id": "n4ce32688be59",
+   "type": "news",
+   "region": "intl",
+   "group": "Tin tức & thương mại",
+   "title": "The Dentisphere Names Travis Rodgers Co",
+   "url": "https://www.dentaltown.com/news/details/15708/the-dentisphere-names-travis-rodgers-co-founder-and-president",
+   "source": "Dentaltown",
+   "date": "2026-12-23T00:00:00.000Z",
+   "summary": "Dental technology entrepreneur Travis Rodgers has joined The Dentisphere, an online marketplace for dental events, vendors, speakers and consultants, as co-founder and president.",
+   "image": "https://prod.cdn.dentaltown.com/images/dentaltown/pressreleases/130c97fcf59e4e6faeac93adde2ff76b.jpg",
+   "body": 1,
+   "prio": 3,
+   "crawled": 1798506165619
+  },
+  {
    "id": "n625acecb4867",
    "type": "research",
    "region": "intl",
@@ -1636,6 +1651,26 @@
    "prio": 1,
    "crawled": 1797818535972,
    "_imgTried": 1
+  },
+  {
+   "id": "ncc8261525457",
+   "type": "research",
+   "region": "intl",
+   "group": "Tạp chí khoa học",
+   "title": "Nonstaining silver therapies for caries arrest",
+   "url": "https://jada.ada.org/article/S0002-8177(26)00702-6/fulltext?rss=yes",
+   "source": "JADA",
+   "date": "2026-12-18T00:00:00.000Z",
+   "summary": "Silver diamine fluoride (SDF) has transformed the management of caries by providing clinicians with an effective nonrestorative treatment option, particularly for pediatric and underserved populations.1 However, the black staining associated with SDF remains a limitation for some patients and caregivers, motivating continued interest in alternative silver-based therapies that maintain antimicrobial efficacy while…",
+   "doi": "10.1016/j.adaj.2026.10.007",
+   "image": "https://ars.els-cdn.com/content/image/1-s2.0-S0002817726007026-gr1.jpg",
+   "video": "",
+   "videoPoster": "",
+   "imageKind": "",
+   "imageBg": "",
+   "body": 1,
+   "prio": 1,
+   "crawled": 1798506165619
   },
   {
    "id": "nb119deff518a",
@@ -12707,6 +12742,6 @@
    "crawled": 1794691573027
   }
  ],
- "updated": 1798466976549,
- "researchLast": "J Prosthet Dent (JPD)"
+ "updated": 1798506165619,
+ "researchLast": "JADA"
 }
