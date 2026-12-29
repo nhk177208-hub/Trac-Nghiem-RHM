@@ -281,6 +281,25 @@
    "crawled": 1794191950461
   },
   {
+   "id": "pmid:43251906",
+   "type": "research",
+   "region": "intl",
+   "group": "Cơ sở dữ liệu",
+   "title": "Dental Coverage, Access, and Financial Protection Among Medicare Beneficiaries With and Without Dual Eligibility.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43251906/",
+   "source": "PubMed · Health services research",
+   "date": "2026-12-29T12:00:00.000Z",
+   "authors": "Elani HW, Fouad M, Sommers BD, et al.",
+   "doi": "10.1111/1475-6773.70202",
+   "summary": "Objective: To examine dental care access, utilization, oral health, and out-of-pocket spending by dental coverage source among Medicare beneficiaries with and without dual eligibility. Study setting and design: Pooled cross-sectional analysis using inverse probability weighting and regression adjustment. Coverage groups for non-dual beneficiaries were no dental coverage, traditional Medicare (TM) with private supplemental dental coverage, and Medicare Advantage (MA) with dental benefits; coverage groups for dual-eligible beneficiaries were no dental coverage, Medicaid dental only, Dual Eligible Special Needs Plans (D-SNPs), and conventional MA plans with dental benefits. Data sources and…",
+   "image": "https://cdn.ncbi.nlm.nih.gov/coreutils/nwds/img/logos/AgencyLogo.svg",
+   "imageKind": "logo",
+   "imageBg": "#ffffff",
+   "body": 1,
+   "prio": 1,
+   "crawled": 1798584275017
+  },
+  {
    "id": "n8f6207371621",
    "type": "news",
    "region": "vn",
@@ -317,6 +336,24 @@
    "crawled": 1798551061080
   },
   {
+   "id": "n22ef8aced590",
+   "type": "news",
+   "region": "intl",
+   "group": "Tin tức & thương mại",
+   "title": "DentiMax Flow Software Now Includes Voice Perio Charting",
+   "url": "https://www.dentistrytoday.com/dentimax-flow-software-now-includes-voice-perio-charting/",
+   "source": "Dentistry Today",
+   "date": "2026-12-29T06:56:05.000Z",
+   "summary": "DentiMax Flow, a cloud-based practice management platform, now includes voice perio charting in every package. DentiMax’s Flow cloud-based practice management platform now includes voice perio charting in every package. DentiMax, a leading provider of dental technology solutions, had earlier announced a major expansion of Flow, transforming it from a powerful management system into an intelligent, responsive…",
+   "doi": "",
+   "image": "https://www.dentistrytoday.com/wp-content/uploads/2026/12/DentiMax-Flow_Voice_perio_short.gif",
+   "video": "",
+   "videoPoster": "",
+   "body": 1,
+   "prio": 2,
+   "crawled": 1798584275017
+  },
+  {
    "id": "n5fa980f61c03",
    "type": "research",
    "region": "intl",
@@ -334,7 +371,8 @@
    "imageBg": "#ffffff",
    "body": 1,
    "prio": 2,
-   "crawled": 1798551061080
+   "crawled": 1798551061080,
+   "_imgTried": 1
   },
   {
    "id": "n7e089c4a58f9",
@@ -12816,6 +12854,6 @@
    "crawled": 1794691573027
   }
  ],
- "updated": 1798551061080,
- "researchLast": "Periodontology 2000 (Wiley)"
+ "updated": 1798584275017,
+ "researchLast": "PubMed"
 }
