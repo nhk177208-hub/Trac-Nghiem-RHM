@@ -337,6 +337,24 @@
    "crawled": 1798635260042
   },
   {
+   "id": "n0619d51c5352",
+   "type": "news",
+   "region": "intl",
+   "group": "Tin tức & thương mại",
+   "title": "Aseptico Portable Dental Equipment Selected for 2027 Everest Dental Expedition",
+   "url": "https://www.dentistrytoday.com/aseptico-portable-dental-equipment-selected-for-2027-everest-dental-expedition/",
+   "source": "Dentistry Today",
+   "date": "2026-12-30T06:12:57.000Z",
+   "summary": "Aseptico, Inc., a Washington State-based, family-owned American manufacturer of innovative dental equipment, announces that it has been selected as the exclusive portable dental equipment sponsor for the 2027 Everest Dental Expedition, a humanitarian initiative led by Dr. Aizhan Zhumabayeva and the Health & Development Society Nepal (HDSN) to provide free dental care at Mount Everest Base Camp in April 2027. The…",
+   "doi": "",
+   "image": "https://www.dentistrytoday.com/wp-content/uploads/2026/12/peteranta-mount-everest-3297562_640.jpg",
+   "video": "",
+   "videoPoster": "",
+   "body": 1,
+   "prio": 2,
+   "crawled": 1798670862691
+  },
+  {
    "id": "n4660ebc9e74c",
    "type": "news",
    "region": "intl",
@@ -389,6 +407,21 @@
    "body": 1,
    "prio": 2,
    "crawled": 1798635260042
+  },
+  {
+   "id": "nd39e9b3d29b8",
+   "type": "news",
+   "region": "intl",
+   "group": "Tin tức & thương mại",
+   "title": "Patient Sues Dental365 Over 348GB Data Theft Claim the Company Hasn't Confirmed",
+   "url": "https://www.dentaltown.com/news/details/15712/patient-sues-dental365-over-348gb-data-theft-claim-the-company-hasnt-confirmed",
+   "source": "Dentaltown",
+   "date": "2026-12-30T00:00:00.000Z",
+   "summary": "A proposed class action accuses DSO Premier Care Dental Management of failing to protect patient records after a ransomware group claimed a dental data breach.",
+   "image": "https://prod.cdn.dentaltown.com/images/dentaltown/pressreleases/5eed8a99-0064-44a9-8ef7-52d822d08f08.jpg",
+   "body": 1,
+   "prio": 3,
+   "crawled": 1798670862691
   },
   {
    "id": "pmid:43251906",
@@ -1873,6 +1906,26 @@
    "prio": 1,
    "crawled": 1797818535972,
    "_imgTried": 1
+  },
+  {
+   "id": "n3064ff8d5d2a",
+   "type": "research",
+   "region": "intl",
+   "group": "Tạp chí khoa học",
+   "title": "China: Toothbrush produces electricity to battle plaque-making bacteria",
+   "url": "https://www.nature.com/articles/s41415-026-0495-9",
+   "source": "British Dental Journal",
+   "date": "2026-12-18T00:00:00.000Z",
+   "summary": "British Dental Journal, Published online: 18 December 2026; doi:10.1038/s41415-026-0495-9 China: Toothbrush produces electricity to battle plaque-making bacteria",
+   "doi": "10.1038/s41415-026-0495-9",
+   "image": "https://media.springernature.com/full/nature-cms/uploads/product/nature/header-86f1267ea01eccd46b530284be10585e.svg",
+   "video": "",
+   "videoPoster": "",
+   "imageKind": "logo",
+   "imageBg": "#ffffff",
+   "body": 1,
+   "prio": 1,
+   "crawled": 1798670862691
   },
   {
    "id": "ncc8261525457",
@@ -12984,6 +13037,6 @@
    "crawled": 1794691573027
   }
  ],
- "updated": 1798635260042,
- "researchLast": "Arch Oral Biol (ScienceDirect)"
+ "updated": 1798670862691,
+ "researchLast": "British Dental Journal"
 }
