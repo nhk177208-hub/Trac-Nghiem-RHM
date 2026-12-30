@@ -2247,6 +2247,26 @@
    "_imgTried": 1
   },
   {
+   "id": "n899086958681",
+   "type": "research",
+   "region": "intl",
+   "group": "Tạp chí khoa học",
+   "title": "Effectiveness of 3-dimensional-printed customized miniscrew-assisted rapid palatal expansion in patients aged 30 years and older: A cone-beam computed tomography analysis",
+   "url": "https://www.ajodo.org/article/S0889-5406(26)00566-4/fulltext?rss=yes",
+   "source": "AJODO",
+   "date": "2026-12-17T00:00:00.000Z",
+   "summary": "Maxillary transverse deficiency is difficult to correct in skeletally mature patients. The success of prefabricated miniscrew-assisted rapid palatal expansion (MARPE) declines with age, and evidence for customized MARPE in adults aged ≥30 years remains limited. This study evaluated midpalatal suture separation and expansion patterns after customized MARPE in adults aged ≥30 years and identified factors associated…",
+   "doi": "10.1016/j.ajodo.2026.10.020",
+   "image": "https://ars.els-cdn.com/content/image/1-s2.0-S0889540626005664-gr1.jpg",
+   "video": "",
+   "videoPoster": "",
+   "imageKind": "",
+   "imageBg": "",
+   "body": 1,
+   "prio": 1,
+   "crawled": 1798601460131
+  },
+  {
    "id": "nf79bbfa370f7",
    "type": "research",
    "region": "intl",
@@ -12854,6 +12874,6 @@
    "crawled": 1794691573027
   }
  ],
- "updated": 1798584275017,
- "researchLast": "PubMed"
+ "updated": 1798601460131,
+ "researchLast": "AJODO"
 }
