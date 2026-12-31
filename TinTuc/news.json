@@ -391,6 +391,41 @@
    "crawled": 1798722235206
   },
   {
+   "id": "nce10e016f4f8",
+   "type": "research",
+   "region": "intl",
+   "group": "Tạp chí khoa học",
+   "title": "Whose Data, Whose Knowledge? Māori Data Sovereignty and Oral Health Equity",
+   "url": "https://onlinelibrary.wiley.com/doi/10.1111/cdoe.70165?af=R",
+   "source": "Community Dent Oral Epidemiol (Wiley)",
+   "date": "2026-12-31T04:40:20.000Z",
+   "summary": "ABSTRACT In this commentary for the Community Dentistry and Oral Epidemiology special issue Global Context of Indigenous Oral Health: Advancing Equity , I examine who holds authority over the data used to understand and address Indigenous oral health inequities. Drawing on Māori Data Sovereignty in Aotearoa New Zealand, I argue that advancing equity requires Māori decision-making authority over what is investigated,…",
+   "doi": "10.1111/cdoe.70165",
+   "image": "https://www.google.com/s2/favicons?sz=128&domain=onlinelibrary.wiley.com",
+   "video": "",
+   "videoPoster": "",
+   "imageKind": "logo",
+   "imageBg": "#ffffff",
+   "body": 1,
+   "prio": 2,
+   "crawled": 1798756885156
+  },
+  {
+   "id": "n303e8578cb3f",
+   "type": "news",
+   "region": "intl",
+   "group": "Tin tức & thương mại",
+   "title": "Pediatric Dental GA Cases Over 2 Hours Had More Postoperative Complications",
+   "url": "https://www.dentaltown.com/news/details/15713/pediatric-dental-ga-cases-over-2-hours-had-more-postoperative-complications",
+   "source": "Dentaltown",
+   "date": "2026-12-31T00:00:00.000Z",
+   "summary": "Children whose dental treatment under intubated general anesthesia ran longer than two hours had more postoperative complications, a 244-patient study found.",
+   "image": "https://prod.cdn.dentaltown.com/images/dentaltown/pressreleases/0cdbf3ae-d21f-4478-bad1-0078405a32cf.jpg",
+   "body": 1,
+   "prio": 3,
+   "crawled": 1798756885156
+  },
+  {
    "id": "n38821c2abe31",
    "type": "news",
    "region": "intl",
@@ -441,7 +476,8 @@
    "imageBg": "#ffffff",
    "body": 1,
    "prio": 1,
-   "crawled": 1798722235206
+   "crawled": 1798722235206,
+   "_imgTried": 1
   },
   {
    "id": "n7dcec22d4b48",
@@ -13196,6 +13232,6 @@
    "crawled": 1794691573027
   }
  ],
- "updated": 1798722235206,
- "researchLast": "Clin Oral Implants Res"
+ "updated": 1798756885156,
+ "researchLast": "Community Dent Oral Epidemiol (Wiley)"
 }
