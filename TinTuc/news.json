@@ -409,6 +409,21 @@
    "crawled": 1798635260042
   },
   {
+   "id": "n582f5692ccfe",
+   "type": "news",
+   "region": "intl",
+   "group": "Tin tức & thương mại",
+   "title": "CDT 2027 Takes Effect Jan. 1 With 67 Code Changes, Including 28 New Codes",
+   "url": "https://www.dentaltown.com/news/details/15722/cdt-2027-takes-effect-jan-1-with-67-code-changes-including-28-new-codes",
+   "source": "Dentaltown",
+   "date": "2026-12-30T00:00:00.000Z",
+   "summary": "CDT 2027 takes effect Jan. 1 with 28 new and 33 revised dental codes, covering implant healing caps, screw-retained restoration removal, and orofacial pain.",
+   "image": "https://prod.cdn.dentaltown.com/images/dentaltown/pressreleases/2310b461-f861-46da-9227-1b373508b589.jpg",
+   "body": 1,
+   "prio": 3,
+   "crawled": 1798688523934
+  },
+  {
    "id": "nd39e9b3d29b8",
    "type": "news",
    "region": "intl",
@@ -729,6 +744,24 @@
    "body": 1,
    "prio": 2,
    "crawled": 1798372017669
+  },
+  {
+   "id": "nb679992d788d",
+   "type": "research",
+   "region": "intl",
+   "group": "Tạp chí khoa học",
+   "title": "Is Alveolar Ridge Preservation Effective Even in Multiple Extraction Sites? A Retrospective Cohort Study",
+   "url": "https://onlinelibrary.wiley.com/doi/10.1111/cid.70208?af=R",
+   "source": "Clin Implant Dent Relat Res (Wiley)",
+   "date": "2026-12-26T08:44:57.000Z",
+   "summary": "In this retrospective cohort of 337 patients (538 implants), alveolar ridge preservation (ARP) was compared with spontaneous healing after extraction of ≥ 2 adjacent teeth. Implant survival and annual marginal bone loss did not differ significantly between groups. ARP was associated with lower adjusted odds of overall bone augmentation (aOR 0.56, p = 0.027) and vertical augmentation (aOR 0.17, p = 0.020). ABSTRACT…",
+   "doi": "10.1111/cid.70208",
+   "image": "https://onlinelibrary.wiley.com/cms/asset/3fed50e4-25e6-4f27-b654-1be371f72cfc/cid70208-toc-0001-m.png",
+   "video": "",
+   "videoPoster": "",
+   "body": 1,
+   "prio": 2,
+   "crawled": 1798688523934
   },
   {
    "id": "n074a9e78b18e",
@@ -1925,7 +1958,8 @@
    "imageBg": "#ffffff",
    "body": 1,
    "prio": 1,
-   "crawled": 1798670862691
+   "crawled": 1798670862691,
+   "_imgTried": 1
   },
   {
    "id": "ncc8261525457",
@@ -13037,6 +13071,6 @@
    "crawled": 1794691573027
   }
  ],
- "updated": 1798670862691,
- "researchLast": "British Dental Journal"
+ "updated": 1798688523934,
+ "researchLast": "Clin Implant Dent Relat Res (Wiley)"
 }
