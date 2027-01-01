@@ -41,6 +41,26 @@
    "crawled": 1797711319813
   },
   {
+   "id": "n548e4f715469",
+   "type": "research",
+   "region": "intl",
+   "group": "Tạp chí khoa học",
+   "title": "Gingival temperature rise and tissue injury associated with diode laser-based versus LED curing protocols in a swine model",
+   "url": "https://www.sciencedirect.com/science/article/pii/S0109564126004276?dgcid=rss_sd_all",
+   "source": "Dental Materials (ScienceDirect)",
+   "date": "2027-02-01T00:00:00.000Z",
+   "summary": "Publication date: February 2027 Source: Dental Materials, Volume 43, Issue 2 Author(s): Vinicius Borges Oliveira, Juliana Guarneri, Lucas Arrais Campos, Thiago Martins, Camila Falconi-Páez, Cristiane Maucoski, Leandro Cavalcante Lipinski, Cesar Augusto Galvão Arrais",
+   "doi": "10.1016/j.dental.2026.09.005",
+   "image": "https://ars.els-cdn.com/content/image/1-s2.0-S0109564126004276-gr1.jpg",
+   "video": "",
+   "videoPoster": "",
+   "imageKind": "",
+   "imageBg": "",
+   "body": 1,
+   "prio": 1,
+   "crawled": 1798775241469
+  },
+  {
    "id": "nff2402ab6ccf",
    "type": "research",
    "region": "intl",
@@ -199,6 +219,24 @@
    "body": 1,
    "prio": 1,
    "crawled": 1794523486448
+  },
+  {
+   "id": "n067152c928bc",
+   "type": "news",
+   "region": "vn",
+   "group": "Trường đại học",
+   "title": "Toàn cảnh Trường ĐH Nguyễn Tất Thành năm 2026",
+   "url": "https://ntt.edu.vn/toan-canh-truong-dh-nguyen-tat-thanh-nam-2026/",
+   "source": "ĐH Nguyễn Tất Thành",
+   "date": "2027-01-01T01:30:22.000Z",
+   "summary": "NTTU – Năm 2026 đánh dấu năm đầu tiên Trường ĐH Nguyễn Tất Thành thực hiện tầm nhìn, sứ mệnh giai đoạn mới 2026 – 2030 và tầm nhìn đến 2045. Nhìn lại 365 ngày qua, Nhà trường đã ghi dấu những bước tiến quan trọng trên nhiều lĩnh vực, từng bước hiện thực hóa các mục tiêu chiến lược, nâng cao năng lực cạnh tranh và khẳng định vị thế trong tiến trình hội nhập quốc tế Năm 2026 tiếp tục ghi nhận những bước tiến quan…",
+   "doi": "",
+   "image": "https://ntt.edu.vn/wp-content/uploads/2026/12/NTTU-Toan-canh-bookmark-1.jpg",
+   "video": "",
+   "videoPoster": "",
+   "body": 1,
+   "prio": 2,
+   "crawled": 1798775241469
   },
   {
    "id": "n7347c66ecd39",
@@ -408,7 +446,23 @@
    "imageBg": "#ffffff",
    "body": 1,
    "prio": 2,
-   "crawled": 1798756885156
+   "crawled": 1798756885156,
+   "_imgTried": 1
+  },
+  {
+   "id": "n1fdd3f0cb551",
+   "type": "news",
+   "region": "intl",
+   "group": "Tin tức & thương mại",
+   "title": "How Autonomous AI Could Reshape Dental Radiology and Dental Practice",
+   "url": "https://www.dentaltown.com/news/details/15736/how-autonomous-ai-could-reshape-dental-radiology-and-dental-practice",
+   "source": "Dentaltown",
+   "date": "2026-12-31T00:00:00.000Z",
+   "summary": "As the FDA weighs autonomous AI for mammography, dentists face questions about diagnostic accuracy, CBCT interpretation, liability and radiology economics.",
+   "image": "https://prod.cdn.dentaltown.com/images/dentaltown/pressreleases/b65f510e-1dee-43d8-bb13-7e5b95e16ccc.jpg",
+   "body": 1,
+   "prio": 3,
+   "crawled": 1798775241469
   },
   {
    "id": "n303e8578cb3f",
@@ -13232,6 +13286,6 @@
    "crawled": 1794691573027
   }
  ],
- "updated": 1798756885156,
- "researchLast": "Community Dent Oral Epidemiol (Wiley)"
+ "updated": 1798775241469,
+ "researchLast": "Dental Materials (ScienceDirect)"
 }
