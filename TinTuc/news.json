@@ -293,6 +293,21 @@
    "crawled": 1798775241469
   },
   {
+   "id": "nd0fce5f140d7",
+   "type": "news",
+   "region": "intl",
+   "group": "Tin tức & thương mại",
+   "title": "Endodontic Society Says Systemic Disease Links Don't Justify Treating Asymptomatic Lesions",
+   "url": "https://www.dentaltown.com/news/details/15727/endodontic-society-says-systemic-disease-links-dont-justify-treating-asymptomatic-lesions",
+   "source": "Dentaltown",
+   "date": "2027-01-01T00:00:00.000Z",
+   "summary": "The European Society of Endodontology says reported links to diabetes and heart disease don't by themselves justify treating asymptomatic endodontic disease.",
+   "image": "https://prod.cdn.dentaltown.com/images/dentaltown/pressreleases/ab41c0f3-42d4-40ae-8bac-0e6d90517eb4.jpg",
+   "body": 1,
+   "prio": 3,
+   "crawled": 1798843387858
+  },
+  {
    "id": "n818ee0a54e3a",
    "type": "news",
    "region": "intl",
@@ -599,7 +614,8 @@
    "imageBg": "#ffffff",
    "body": 1,
    "prio": 1,
-   "crawled": 1798810580385
+   "crawled": 1798810580385,
+   "_imgTried": 1
   },
   {
    "id": "n688704e6c604",
@@ -1493,6 +1509,26 @@
    "prio": 2,
    "crawled": 1798149653346,
    "_imgTried": 1
+  },
+  {
+   "id": "nccc402634c50",
+   "type": "research",
+   "region": "intl",
+   "group": "Tạp chí khoa học",
+   "title": "Preoperative optimization and risk stratification in orthognathic surgery: a scoping review of nutritional factors and laboratory parameters relevant to enhanced recovery",
+   "url": "https://www.ijoms.com/article/S0901-5027(26)00530-8/fulltext?rss=yes",
+   "source": "Int J Oral Maxillofac Surg",
+   "date": "2026-12-23T00:00:00.000Z",
+   "summary": "Optimizing nutritional status and correcting laboratory abnormalities before orthognathic surgery may reduce complications and promote faster recovery, but the evidence has not been systematically evaluated. This scoping review was part of the Framework for Orthognathic Recovery and Consensus-based Enhanced Recovery (FORCE), an international initiative aiming to develop the first evidence- and consensus-based…",
+   "doi": "10.1016/j.ijom.2026.12.006",
+   "image": "https://ars.els-cdn.com/content/image/1-s2.0-S0901502726005308-gr1.jpg",
+   "video": "",
+   "videoPoster": "",
+   "imageKind": "",
+   "imageBg": "",
+   "body": 1,
+   "prio": 1,
+   "crawled": 1798843387858
   },
   {
    "id": "n4ce32688be59",
@@ -13375,6 +13411,6 @@
    "crawled": 1794691573027
   }
  ],
- "updated": 1798810580385,
- "researchLast": "Int Endod J (Wiley)"
+ "updated": 1798843387858,
+ "researchLast": "Int J Oral Maxillofac Surg"
 }
