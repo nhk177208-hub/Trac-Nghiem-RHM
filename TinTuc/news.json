@@ -221,6 +221,60 @@
    "crawled": 1794523486448
   },
   {
+   "id": "nb3947824fbb9",
+   "type": "news",
+   "region": "intl",
+   "group": "Tin tức & thương mại",
+   "title": "New Year, Fresh Maximums: How to Turn the January Dental Insurance Reset Into a Packed Q1",
+   "url": "https://www.dentistrytoday.com/new-year-fresh-maximums-how-to-turn-the-january-dental-insurance-reset-into-a-packed-q1/",
+   "source": "Dentistry Today",
+   "date": "2027-01-01T07:42:00.000Z",
+   "summary": "By Dentistry Today Staff Most dental benefit plans wipe the slate clean on January 1. With smart front-desk choreography, clear benefit conversations, and a fresh look at last year’s unscheduled treatment plans, your practice can skip",
+   "doi": "",
+   "image": "https://www.dentistrytoday.com/wp-content/uploads/2026/12/shutterstock_2464711113.jpg",
+   "video": "",
+   "videoPoster": "",
+   "body": 1,
+   "prio": 2,
+   "crawled": 1798810580385
+  },
+  {
+   "id": "n1ab485a1bd24",
+   "type": "news",
+   "region": "intl",
+   "group": "Tin tức & thương mại",
+   "title": "Registration Is Open for the 2027 Pacific Dental Conference",
+   "url": "https://www.dentistrytoday.com/registration-is-open-for-the-2027-pacific-dental-conference/",
+   "source": "Dentistry Today",
+   "date": "2027-01-01T06:54:00.000Z",
+   "summary": "The Pacific Dental Conference (PDC) 2027 will take place from March 4, 2027, through March 6, 2027, at the Vancouver Convention Centre in Vancouver, British Columbia. The annual conference brings together thousands of oral health professionals for 3 days of continuing education, networking, exhibits, and opportunities to explore the latest advancements in dental technology and patient care. Attendees can explore a…",
+   "doi": "",
+   "image": "https://www.dentistrytoday.com/wp-content/uploads/2026/12/Pacific-Dental-Conference.png",
+   "video": "",
+   "videoPoster": "",
+   "body": 1,
+   "prio": 2,
+   "crawled": 1798810580385
+  },
+  {
+   "id": "nc8ec1cd4e3d0",
+   "type": "news",
+   "region": "intl",
+   "group": "Tin tức & thương mại",
+   "title": "Head to Chicago for the Chicago Dental Society Midwinter Meeting",
+   "url": "https://www.dentistrytoday.com/head-to-chicago-for-the-chicago-dental-society-midwinter-meeting/",
+   "source": "Dentistry Today",
+   "date": "2027-01-01T06:00:00.000Z",
+   "summary": "The Chicago Dental Society Midwinter Meeting 2027 will take place from February 25 through February 27, 2027, at McCormick Place West in Chicago. The annual meeting brings dental professionals together for continuing education, networking, exhibits, and access to the latest products, services, and innovations in dentistry . Attendees can explore educational programs led by industry experts, discover new dental…",
+   "doi": "",
+   "image": "https://www.dentistrytoday.com/wp-content/uploads/2026/12/Screenshot-2026-12-29-at-1.00.55-PM.png",
+   "video": "",
+   "videoPoster": "",
+   "body": 1,
+   "prio": 2,
+   "crawled": 1798810580385
+  },
+  {
    "id": "n067152c928bc",
    "type": "news",
    "region": "vn",
@@ -237,6 +291,21 @@
    "body": 1,
    "prio": 2,
    "crawled": 1798775241469
+  },
+  {
+   "id": "n818ee0a54e3a",
+   "type": "news",
+   "region": "intl",
+   "group": "Tin tức & thương mại",
+   "title": "Laypeople Rated Anterior Implant Crowns More Favorably Than Clinicians in Bern Study",
+   "url": "https://www.dentaltown.com/news/details/15728/laypeople-rated-anterior-implant-crowns-more-favorably-than-clinicians-in-bern-study",
+   "source": "Dentaltown",
+   "date": "2027-01-01T00:00:00.000Z",
+   "summary": "Clinicians judged single anterior implant crowns more critically than laypeople and recommended retreatment more often, despite high patient satisfaction.",
+   "image": "https://prod.cdn.dentaltown.com/images/dentaltown/pressreleases/0f7d4895-4047-4c1d-b9c6-770e274b7b70.jpg",
+   "body": 1,
+   "prio": 3,
+   "crawled": 1798810580385
   },
   {
    "id": "n7347c66ecd39",
@@ -511,6 +580,26 @@
    "body": 1,
    "prio": 2,
    "crawled": 1798635260042
+  },
+  {
+   "id": "ncde66b3b44c8",
+   "type": "research",
+   "region": "intl",
+   "group": "Tạp chí khoa học",
+   "title": "European Society of Endodontology Position Statement: The Interrelationships of Endodontic Disease and Systemic Disorders",
+   "url": "https://onlinelibrary.wiley.com/doi/10.1111/iej.70334?af=R",
+   "source": "Int Endod J (Wiley)",
+   "date": "2026-12-30T09:02:26.000Z",
+   "summary": "ABSTRACT Background Although numerous epidemiological studies have reported associations between endodontic disease and systemic disorders, these findings may be influenced by confounding, and causal relationships remain uncertain. Objectives This Position Statement was developed by an expert committee convened by the European Society of Endodontology (ESE) to address the interrelationship between endodontic disease…",
+   "doi": "10.1111/iej.70334",
+   "image": "https://www.google.com/s2/favicons?sz=128&domain=onlinelibrary.wiley.com",
+   "video": "",
+   "videoPoster": "",
+   "imageKind": "logo",
+   "imageBg": "#ffffff",
+   "body": 1,
+   "prio": 1,
+   "crawled": 1798810580385
   },
   {
    "id": "n688704e6c604",
@@ -13286,6 +13375,6 @@
    "crawled": 1794691573027
   }
  ],
- "updated": 1798775241469,
- "researchLast": "Dental Materials (ScienceDirect)"
+ "updated": 1798810580385,
+ "researchLast": "Int Endod J (Wiley)"
 }
