@@ -221,6 +221,24 @@
    "crawled": 1794523486448
   },
   {
+   "id": "n5208185c03ac",
+   "type": "news",
+   "region": "intl",
+   "group": "Tin tức & thương mại",
+   "title": "Mission Oral Fitness: MiCD Care to lifelong oral health",
+   "url": "https://www.dental-tribune.com/news/mission-oral-fitness-micd-care-to-lifelong-oral-health/",
+   "source": "Dental Tribune",
+   "date": "2027-01-02T00:42:40.000Z",
+   "summary": "Dentistry has traditionally focused on diagnosing and treating oral disease. People often seek care when pain, infection, discomfort, functional problems or aesthetic concerns arise. While treatment remains essential, this model can unintentionally reinforce the idea that dental care is needed only when a problem develops, rather than throughout life to maintain oral health. Health promotion increasingly emphasises…",
+   "doi": "",
+   "image": "https://cdn.dental-tribune.com/dti/0001/91437024/cmVzaXplLWNyb3Aodz0zODQwO2g9MjE2MCk6c2hhcnBlbihsZXZlbD0wKTpvdXRwdXQoZm9ybWF0PWpwZWcp/up/dt/2027/01/AdobeStock_212121603.jpg",
+   "video": "",
+   "videoPoster": "",
+   "body": 1,
+   "prio": 2,
+   "crawled": 1798860184290
+  },
+  {
    "id": "nb3947824fbb9",
    "type": "news",
    "region": "intl",
@@ -291,6 +309,21 @@
    "body": 1,
    "prio": 2,
    "crawled": 1798775241469
+  },
+  {
+   "id": "n5e5481898036",
+   "type": "news",
+   "region": "intl",
+   "group": "Tin tức & thương mại",
+   "title": "CBCT Rated Fewer Root Canal Treatments Successful Than Periapical Radiographs",
+   "url": "https://www.dentaltown.com/news/details/15726/cbct-rated-fewer-root-canal-treatments-successful-than-periapical-radiographs",
+   "source": "Dentaltown",
+   "date": "2027-01-01T00:00:00.000Z",
+   "summary": "CBCT classified 17 percentage points fewer root canal-treated teeth as healed or successful than periapicals under strict criteria in a 10-study meta-analysis.",
+   "image": "https://prod.cdn.dentaltown.com/images/dentaltown/pressreleases/a41f29f9-620e-413d-aa7d-c01a53f52675.jpg",
+   "body": 1,
+   "prio": 3,
+   "crawled": 1798860184290
   },
   {
    "id": "nd0fce5f140d7",
@@ -776,6 +809,26 @@
    "body": 1,
    "prio": 1,
    "crawled": 1798584275017
+  },
+  {
+   "id": "n18c606576efb",
+   "type": "research",
+   "region": "intl",
+   "group": "Tạp chí khoa học",
+   "title": "Comment on ‘Childhood Famine Exposure and Late‐Life Edentulism: Evidence From Natural Experiments’",
+   "url": "https://onlinelibrary.wiley.com/doi/10.1111/jcpe.70245?af=R",
+   "source": "J Clin Periodontol",
+   "date": "2026-12-29T09:50:19.000Z",
+   "summary": "Journal of Clinical Periodontology, EarlyView.",
+   "doi": "10.1111/jcpe.70245",
+   "image": "https://www.google.com/s2/favicons?sz=128&domain=onlinelibrary.wiley.com",
+   "video": "",
+   "videoPoster": "",
+   "imageKind": "logo",
+   "imageBg": "#ffffff",
+   "body": 1,
+   "prio": 1,
+   "crawled": 1798860184290
   },
   {
    "id": "n8f6207371621",
@@ -13411,6 +13464,6 @@
    "crawled": 1794691573027
   }
  ],
- "updated": 1798843387858,
- "researchLast": "Int J Oral Maxillofac Surg"
+ "updated": 1798860184290,
+ "researchLast": "J Clin Periodontol"
 }
