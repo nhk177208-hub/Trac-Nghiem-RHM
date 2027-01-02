@@ -1,6 +1,26 @@
 {
  "items": [
   {
+   "id": "n5e51b300fcf2",
+   "type": "research",
+   "region": "intl",
+   "group": "Tạp chí khoa học",
+   "title": "From tooth replacement to tooth regeneration: A scoping review of Anti-USAG-1 antibody therapy, stem cell-based approaches, and translational barriers",
+   "url": "https://www.sciencedirect.com/science/article/pii/S0300571226009280?dgcid=rss_sd_all",
+   "source": "J Dent (ScienceDirect)",
+   "date": "2027-03-01T00:00:00.000Z",
+   "summary": "Publication date: March 2027 Source: Journal of Dentistry, Volume 178 Author(s): Mustafa Alkhatib, Dana Alkhatib",
+   "doi": "10.1016/j.jdent.2026.107259",
+   "image": "https://ars.els-cdn.com/content/image/1-s2.0-S0300571226009280-gr1.jpg",
+   "video": "",
+   "videoPoster": "",
+   "imageKind": "",
+   "imageBg": "",
+   "body": 1,
+   "prio": 1,
+   "crawled": 1798891746625
+  },
+  {
    "id": "nacdea1c1ca7b",
    "type": "research",
    "region": "intl",
@@ -221,6 +241,42 @@
    "crawled": 1794523486448
   },
   {
+   "id": "nd69a8f0c2d1f",
+   "type": "news",
+   "region": "intl",
+   "group": "Tin tức & thương mại",
+   "title": "Registration Open for CDA Presents",
+   "url": "https://www.dentistrytoday.com/registration-open-for-cda-presents/",
+   "source": "Dentistry Today",
+   "date": "2027-01-02T08:00:00.000Z",
+   "summary": "Join us this spring in Anaheim, CA for three days of world-class education, networking and the latest innovations in dentistry ! CDA Presents: The Art and Science of Dentistry returns May 13-15, 2027, at the Anaheim Convention Center, featuring more than 200 courses and hands-on workshops led by 130+ speakers. Connect with thousands of dental professionals, explore the latest products and technologies from 450+…",
+   "doi": "",
+   "image": "https://www.dentistrytoday.com/wp-content/uploads/2024/02/CDA-2.jpg",
+   "video": "",
+   "videoPoster": "",
+   "body": 1,
+   "prio": 2,
+   "crawled": 1798891746625
+  },
+  {
+   "id": "ne43d4d2d1036",
+   "type": "news",
+   "region": "intl",
+   "group": "Tin tức & thương mại",
+   "title": "Viral TikTok Dental Hacks Dentists Will Face This January",
+   "url": "https://www.dentistrytoday.com/viral-tiktok-dental-hacks-dentists-will-face-this-january/",
+   "source": "Dentistry Today",
+   "date": "2027-01-02T07:50:00.000Z",
+   "summary": "By Dentistry Today Staff Holiday downtime and New Year resolutions are a risky mix when the algorithm hands out dental advice. Here is a clinician’s reality check—and practical talking points—for the wildest trends hitting January recall. Every January, patients settle into the hygiene chair with fresh resolutions, leftover holiday fudge haunting their molars, and a saved folder of 30-second health hacks. If your…",
+   "doi": "",
+   "image": "https://www.dentistrytoday.com/wp-content/uploads/2026/12/shutterstock_2326575003.jpg",
+   "video": "",
+   "videoPoster": "",
+   "body": 1,
+   "prio": 2,
+   "crawled": 1798891746625
+  },
+  {
    "id": "n5208185c03ac",
    "type": "news",
    "region": "intl",
@@ -309,6 +365,21 @@
    "body": 1,
    "prio": 2,
    "crawled": 1798775241469
+  },
+  {
+   "id": "n38b1f7d64e8c",
+   "type": "news",
+   "region": "intl",
+   "group": "Tin tức & thương mại",
+   "title": "Higher Endodontic Complexity Scores Tracked With More Complications in Residents' Cases",
+   "url": "https://www.dentaltown.com/news/details/15718/higher-endodontic-complexity-scores-tracked-with-more-complications-in-residents-cases",
+   "source": "Dentaltown",
+   "date": "2027-01-01T00:00:00.000Z",
+   "summary": "Root canal cases with higher Endodontic Complexity Assessment Tool scores had more intraoperative complications in a study of 300 cases treated by 30 residents.",
+   "image": "https://prod.cdn.dentaltown.com/images/dentaltown/pressreleases/e8afbb44-0b62-42ab-a355-aca4f319a652.jpg",
+   "body": 1,
+   "prio": 3,
+   "crawled": 1798891746625
   },
   {
    "id": "n5e5481898036",
@@ -762,6 +833,21 @@
    "crawled": 1798635260042
   },
   {
+   "id": "nd8c8e3459c6c",
+   "type": "news",
+   "region": "vn",
+   "group": "Trường đại học",
+   "title": "Học lực khá nên chọn ngành nào khối D? 41 ngành để bạn chọn",
+   "url": "https://hiu.vn/tin-tuc/hoc-luc-kha-nen-chon-nganh-nao-khoi-d/",
+   "source": "ĐH Quốc tế Hồng Bàng",
+   "date": "2026-12-30T02:20:00.000Z",
+   "summary": "Học lực khá nên chọn ngành nào khối D? Xem 41 ngành xét khối D tại HIU theo môn mạnh, điểm chuẩn 2026, phương thức xét tuyển và lưu ý cho thí sinh năm 2027.",
+   "image": "https://hiu.vn/wp-content/uploads/2026/12/thi-khoi-d-hoc-nganh-nao-hiu.webp",
+   "body": 1,
+   "prio": 2,
+   "crawled": 1798891746625
+  },
+  {
    "id": "n582f5692ccfe",
    "type": "news",
    "region": "intl",
@@ -828,7 +914,8 @@
    "imageBg": "#ffffff",
    "body": 1,
    "prio": 1,
-   "crawled": 1798860184290
+   "crawled": 1798860184290,
+   "_imgTried": 1
   },
   {
    "id": "n8f6207371621",
@@ -13464,6 +13551,6 @@
    "crawled": 1794691573027
   }
  ],
- "updated": 1798860184290,
- "researchLast": "J Clin Periodontol"
+ "updated": 1798891746625,
+ "researchLast": "J Dent (ScienceDirect)"
 }
